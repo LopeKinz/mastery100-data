@@ -1,12 +1,16 @@
 {
  "weapon": "astaroth-57",
- "asOf": "2026-12-08",
+ "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Only the optics so far. What they change was read on the Han 86.",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
  "sources": [
   {
-   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
-   "date": "2026-12-08"
+   "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/astaroth-57/stats",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://codcentral.net/mw4-weapons/m4/",
+   "date": "2026-12-19"
   },
   {
    "url": "https://github.com/toryuengine/mw4-data-analysis",
@@ -16,124 +20,285 @@
  "attachments": [
   {
    "id": "cronen-r808",
-   "level": 2,
-   "change": {
-    "accuracy": 6,
-    "mobility": -2,
-    "handling": -4
-   }
-  },
-  {
-   "id": "gl-k230",
-   "level": 30,
-   "change": {
-    "accuracy": 6,
-    "mobility": -2,
-    "handling": -4
-   }
-  },
-  {
-   "id": "schlager-night-view-pro",
-   "level": 22,
-   "change": {
-    "accuracy": 6,
-    "mobility": -3,
-    "handling": -6
-   }
-  },
-  {
-   "id": "sz-lonewolf-flip",
-   "level": 52,
-   "change": {
-    "accuracy": 6,
-    "mobility": -2,
-    "handling": -4
-   }
-  },
-  {
-   "id": "corio-bisect",
-   "level": 41,
-   "change": {
-    "accuracy": 6,
-    "mobility": -3,
-    "handling": -4
-   }
-  },
-  {
-   "id": "schlager-7x",
-   "level": 9,
-   "change": {
-    "accuracy": 9,
-    "mobility": -4,
-    "handling": -8
-   }
-  },
-  {
-   "id": "vlk-rize-40",
-   "level": 24,
-   "change": {
-    "accuracy": 9,
-    "mobility": -4,
-    "handling": -4
-   }
-  },
-  {
-   "id": "rvx9-thermo",
-   "level": 35,
-   "change": {
-    "accuracy": 9,
-    "mobility": -4,
-    "handling": -4
-   }
-  },
-  {
-   "id": "locus-px3-canted",
-   "level": 46,
-   "change": {
-    "accuracy": 9,
-    "mobility": -2,
-    "handling": -6
-   }
-  },
-  {
-   "id": "gw-lowe-55",
-   "level": 11
-  },
-  {
-   "id": "corio-d51-scope",
-   "level": 25
-  },
-  {
-   "id": "expedite-308-dr2",
-   "level": 38
-  },
-  {
-   "id": "luca-stormwatch",
-   "level": 47
-  },
-  {
-   "id": "corvus-avis-0",
-   "level": 53
+   "level": 2
   },
   {
    "id": "signal-50-11-2x-scope",
-   "level": 21
+   "level": 21,
+   "change": {}
+  },
+  {
+   "id": "schlager-indigo-rf",
+   "level": 18,
+   "change": {
+    "accuracy": -9
+   }
+  },
+  {
+   "id": "corvus-avis-0",
+   "level": 53,
+   "change": {
+    "accuracy": -9,
+    "handling": 3
+   }
+  },
+  {
+   "id": "luca-stormwatch",
+   "level": 47,
+   "change": {
+    "accuracy": -9
+   }
   },
   {
    "id": "kg-7-vulcan-11-2x-scope",
-   "level": 39
+   "level": 39,
+   "change": {}
+  },
+  {
+   "id": "bruen-maestro",
+   "level": 14,
+   "change": {}
   },
   {
    "id": "schlager-bigsky",
    "level": 49
   },
   {
-   "id": "bruen-maestro",
-   "level": 14
+   "id": "sz-castaway",
+   "change": {}
   },
   {
-   "id": "hanbit-3080-fireline",
-   "level": 36
+   "id": "hanbit-3080-fireline-astaroth-57",
+   "level": 36,
+   "change": {
+    "handling": 3
+   }
+  },
+  {
+   "id": "corio-bisect-kg-7-vulcan",
+   "level": 41
+  },
+  {
+   "id": "expedite-308-dr2",
+   "level": 38
+  },
+  {
+   "id": "gw-lowe-55",
+   "level": 11,
+   "change": {
+    "accuracy": -9
+   }
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "level": 22
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "level": 52
+  },
+  {
+   "id": "gl-k230",
+   "level": 30
+  },
+  {
+   "id": "corio-d51-scope",
+   "level": 25,
+   "change": {
+    "accuracy": -9
+   }
+  },
+  {
+   "id": "schlager-7x",
+   "level": 9
+  },
+  {
+   "id": "rvx9-thermo",
+   "level": 35
+  },
+  {
+   "id": "vlk-rize-40",
+   "level": 24
+  },
+  {
+   "id": "schlager-dogfight-gi"
+  },
+  {
+   "id": "locus-px3-canted-astaroth-57",
+   "level": 46
+  },
+  {
+   "id": "ta-honeypot-670",
+   "change": {
+    "accuracy": 6,
+    "handling": -1
+   }
+  },
+  {
+   "id": "fss-des-tac70",
+   "change": {
+    "accuracy": 2,
+    "handling": -3
+   }
+  },
+  {
+   "id": "usenko-900-bl-x",
+   "level": 34,
+   "change": {
+    "range": 10,
+    "accuracy": 1,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "cronen-jab-60",
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "fss-moodkiller",
+   "level": 5,
+   "change": {
+    "range": -3,
+    "accuracy": 1
+   }
+  },
+  {
+   "id": "lm-deadstop-99",
+   "level": 43,
+   "change": {
+    "accuracy": 7,
+    "handling": -1
+   }
+  },
+  {
+   "id": "bl-a5-comp",
+   "change": {
+    "accuracy": 7,
+    "handling": -1
+   }
+  },
+  {
+   "id": "ds-op-67m-flash",
+   "level": 13,
+   "change": {
+    "accuracy": 3
+   }
+  },
+  {
+   "id": "ftac-crosswind-30",
+   "level": 4,
+   "change": {
+    "range": -8,
+    "accuracy": -1,
+    "mobility": 7,
+    "handling": 6
+   }
+  },
+  {
+   "id": "ftac-harbinger-45",
+   "level": 23,
+   "change": {
+    "range": 13,
+    "accuracy": 2,
+    "mobility": -5,
+    "handling": -4
+   }
+  },
+  {
+   "id": "matuzek-monument-32",
+   "level": 40,
+   "change": {
+    "range": 3,
+    "accuracy": 10,
+    "mobility": -6,
+    "handling": -4
+   }
+  },
+  {
+   "id": "fss-centre-grip",
+   "level": 7,
+   "change": {
+    "accuracy": 4,
+    "handling": -2
+   }
+  },
+  {
+   "id": "fjx-s-tac-grip",
+   "level": 45,
+   "change": {
+    "accuracy": 8,
+    "mobility": -2,
+    "handling": -1
+   }
+  },
+  {
+   "id": "usenko-v8-lkr",
+   "level": 3,
+   "change": {
+    "accuracy": -3,
+    "handling": 4
+   }
+  },
+  {
+   "id": "cronen-strand-bg-stock",
+   "level": 29,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2
+   }
+  },
+  {
+   "id": "demo-ire-350",
+   "level": 12,
+   "change": {
+    "accuracy": 5,
+    "handling": -2
+   }
+  },
+  {
+   "id": "schlager-visiv-5",
+   "change": {
+    "accuracy": 2,
+    "handling": 5
+   }
+  },
+  {
+   "id": "xrk-clutch-ls",
+   "change": {
+    "handling": 2
+   }
+  },
+  {
+   "id": "fjx-evr7",
+   "change": {
+    "accuracy": 6,
+    "mobility": 2
+   }
+  },
+  {
+   "id": "57-cal-armor-piercing",
+   "level": 17,
+   "change": {
+    "damage": 5
+   }
+  },
+  {
+   "id": "57-cal-frangible",
+   "level": 8,
+   "change": {
+    "damage": -2
+   }
+  },
+  {
+   "id": "57-cal-high-velocity",
+   "level": 51,
+   "change": {
+    "range": 6
+   }
   }
  ]
 }

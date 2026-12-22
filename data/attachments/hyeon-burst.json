@@ -2,19 +2,19 @@
  "weapon": "hyeon-burst",
  "asOf": "2026-12-19",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there. For the others the gains and losses that the Gunsmith prints were turned into points, and checked with the totals of example builds: a whole build is off by about one point per bar.",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from what the Gunsmith prints under them. Checked with example builds of this weapon: a whole build is off by about one point per bar.",
  "sources": [
   {
    "url": "https://codcentral.net/mw4-weapons/hyeon-burst/",
    "date": "2026-12-19"
   },
   {
-   "url": "https://github.com/toryuengine/mw4-data-analysis",
-   "date": "2026-11-14"
+   "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/hyeon-burst/stats",
+   "date": "2026-12-15"
   },
   {
-   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
-   "date": "2026-12-08"
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
   }
  ],
  "attachments": [
@@ -22,122 +22,6 @@
    "id": "slimline-elite",
    "level": 18,
    "change": {}
-  },
-  {
-   "id": "cronen-r808",
-   "level": 12,
-   "change": {
-    "accuracy": 6,
-    "mobility": -2,
-    "handling": -4
-   }
-  },
-  {
-   "id": "fss-is300",
-   "change": {
-    "range": 10,
-    "accuracy": 5,
-    "mobility": -4,
-    "handling": -5
-   }
-  },
-  {
-   "id": "mugi-seungri-op-609mm",
-   "change": {
-    "range": 11,
-    "accuracy": 2,
-    "mobility": -3,
-    "handling": -5
-   }
-  },
-  {
-   "id": "60-round-drum-mag",
-   "change": {
-    "mobility": -4,
-    "handling": -4
-   }
-  },
-  {
-   "id": "hvy-80-stockpad",
-   "change": {
-    "accuracy": 6,
-    "mobility": -1
-   }
-  },
-  {
-   "id": "6-8x43mm-high-velocity",
-   "change": {
-    "range": 6
-   }
-  },
-  {
-   "id": "iota-d",
-   "level": 35,
-   "change": {}
-  },
-  {
-   "id": "zlr-type-c",
-   "level": 59,
-   "change": {}
-  },
-  {
-   "id": "sz-prima-4-dot",
-   "level": 31,
-   "change": {}
-  },
-  {
-   "id": "sz-micro-d-3",
-   "level": 39,
-   "change": {}
-  },
-  {
-   "id": "vlk-trimmer",
-   "level": 30,
-   "change": {}
-  },
-  {
-   "id": "sz-sre-7",
-   "level": 25,
-   "change": {}
-  },
-  {
-   "id": "fjx-708-pro",
-   "level": 61,
-   "change": {}
-  },
-  {
-   "id": "sz-lonewolf-holo",
-   "level": 27,
-   "change": {}
-  },
-  {
-   "id": "sz-echelon-holo",
-   "level": 6,
-   "change": {}
-  },
-  {
-   "id": "sz-helios-holo",
-   "level": 48,
-   "change": {}
-  },
-  {
-   "id": "kv-corsac-holo",
-   "level": 22,
-   "change": {}
-  },
-  {
-   "id": "bruen-thrm-60-optic",
-   "level": 37,
-   "change": {}
-  },
-  {
-   "id": "gl-k230",
-   "level": 63,
-   "change": {
-    "accuracy": 6,
-    "mobility": -2,
-    "handling": -4
-   }
   },
   {
    "id": "corio-bisect",
@@ -149,8 +33,8 @@
    }
   },
   {
-   "id": "sz-lonewolf-flip",
-   "level": 33,
+   "id": "gl-k230",
+   "level": 63,
    "change": {
     "accuracy": 6,
     "mobility": -2,
@@ -158,12 +42,26 @@
    }
   },
   {
-   "id": "schlager-night-view-pro",
-   "level": 57,
+   "id": "cronen-r808",
+   "level": 12,
    "change": {
     "accuracy": 6,
-    "mobility": -3,
-    "handling": -6
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "level": 37,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "level": 33,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
    }
   },
   {
@@ -176,8 +74,17 @@
    }
   },
   {
-   "id": "vlk-rize-40",
-   "level": 24,
+   "id": "schlager-night-view-pro",
+   "level": 57,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "rvx9-thermo",
+   "level": 34,
    "change": {
     "accuracy": 9,
     "mobility": -4,
@@ -185,8 +92,8 @@
    }
   },
   {
-   "id": "rvx9-thermo",
-   "level": 34,
+   "id": "vlk-rize-40",
+   "level": 24,
    "change": {
     "accuracy": 9,
     "mobility": -4,
@@ -201,6 +108,61 @@
     "mobility": -2,
     "handling": -6
    }
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 22,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 6,
+   "change": {}
+  },
+  {
+   "id": "sz-prima-4-dot",
+   "level": 31,
+   "change": {}
+  },
+  {
+   "id": "zlr-type-c",
+   "level": 59,
+   "change": {}
+  },
+  {
+   "id": "iota-d",
+   "level": 35,
+   "change": {}
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 48,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 39,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 25,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 30,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 27,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 61,
+   "change": {}
   },
   {
    "id": "schlager-dogfight-gi",
@@ -218,31 +180,19 @@
    }
   },
   {
-   "id": "corvus-lvl-40",
-   "change": {
-    "accuracy": 7,
-    "handling": -2
-   }
-  },
-  {
-   "id": "ftac-dominion",
-   "change": {
-    "accuracy": 8,
-    "handling": -2
-   }
-  },
-  {
-   "id": "fss-is40",
-   "change": {
-    "range": -3,
-    "accuracy": 2
-   }
-  },
-  {
    "id": "xrk-mil-tac-suppressor",
    "change": {
     "accuracy": 3,
     "handling": -3
+   }
+  },
+  {
+   "id": "fss-is300",
+   "change": {
+    "range": 10,
+    "accuracy": 5,
+    "mobility": -4,
+    "handling": -5
    }
   },
   {
@@ -253,6 +203,29 @@
    }
   },
   {
+   "id": "fss-is40",
+   "level": 21,
+   "change": {
+    "range": -3,
+    "accuracy": 2
+   }
+  },
+  {
+   "id": "corvus-lvl-40",
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "ftac-dominion",
+   "level": 2,
+   "change": {
+    "accuracy": 8,
+    "handling": -2
+   }
+  },
+  {
    "id": "tzl-110-v1",
    "change": {
     "accuracy": 2
@@ -260,6 +233,7 @@
   },
   {
    "id": "mugi-nullifier-482mm",
+   "level": 14,
    "change": {
     "range": -8,
     "accuracy": -2,
@@ -268,7 +242,18 @@
    }
   },
   {
+   "id": "mugi-seungri-op-609mm",
+   "level": 36,
+   "change": {
+    "range": 11,
+    "accuracy": 2,
+    "mobility": -3,
+    "handling": -5
+   }
+  },
+  {
    "id": "mugi-hwando-z3-521mm",
+   "level": 3,
    "change": {
     "accuracy": -7,
     "mobility": 8,
@@ -277,11 +262,12 @@
   },
   {
    "id": "mugi-ingoem-559mm",
+   "level": 46,
    "change": {
     "range": 2,
     "accuracy": 10,
     "mobility": -5,
-    "handling": -6
+    "handling": -5
    }
   },
   {
@@ -289,12 +275,6 @@
    "change": {
     "accuracy": 7,
     "handling": -4
-   }
-  },
-  {
-   "id": "fss-tac90-grip",
-   "change": {
-    "accuracy": 6
    }
   },
   {
@@ -306,28 +286,46 @@
    }
   },
   {
+   "id": "fss-tac90-grip",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
    "id": "gw-domi-9",
    "change": {
     "accuracy": 7
    }
   },
   {
-   "id": "miri-40mm",
+   "id": "miri-40mm-hyeon-burst",
+   "level": 54,
    "change": {}
   },
   {
-   "id": "tv-judicator",
+   "id": "tv-judicator-hyeon-burst",
+   "level": 44,
    "change": {}
   },
   {
-   "id": "40-round-mag",
+   "id": "40-round-mag-hyeon-burst",
+   "level": 10,
    "change": {
     "mobility": -2,
     "handling": -2
    }
   },
   {
+   "id": "60-round-drum-mag",
+   "level": 62,
+   "change": {
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
    "id": "x-vector-799-grip",
+   "level": 28,
    "change": {
     "accuracy": -4,
     "handling": 7
@@ -335,6 +333,7 @@
   },
   {
    "id": "mugi-un-r5-grip",
+   "level": 43,
    "change": {
     "accuracy": -2,
     "handling": 3
@@ -342,12 +341,14 @@
   },
   {
    "id": "hyn-meipeul",
+   "level": 8,
    "change": {
     "accuracy": 5
    }
   },
   {
    "id": "mugi-bal-202-stock",
+   "level": 19,
    "change": {
     "accuracy": -3,
     "mobility": 8
@@ -355,9 +356,18 @@
   },
   {
    "id": "hyeon-stockpad-tac",
+   "level": 58,
    "change": {
     "accuracy": -2,
     "handling": 5
+   }
+  },
+  {
+   "id": "hvy-80-stockpad",
+   "level": 5,
+   "change": {
+    "accuracy": 6,
+    "mobility": -1
    }
   },
   {
@@ -365,25 +375,6 @@
    "change": {
     "accuracy": 1,
     "handling": 7
-   }
-  },
-  {
-   "id": "sa-laz-500",
-   "change": {
-    "handling": 3
-   }
-  },
-  {
-   "id": "bruen-22-lpw",
-   "change": {
-    "accuracy": 7,
-    "handling": 2
-   }
-  },
-  {
-   "id": "stovl-irx-6",
-   "change": {
-    "accuracy": 6
    }
   },
   {
@@ -397,6 +388,26 @@
    }
   },
   {
+   "id": "stovl-irx-6",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
+   "id": "sa-laz-500",
+   "change": {
+    "handling": 3
+   }
+  },
+  {
+   "id": "bruen-22-lpw",
+   "level": 16,
+   "change": {
+    "accuracy": 7,
+    "handling": 2
+   }
+  },
+  {
    "id": "corio-4dv-3",
    "change": {
     "accuracy": 4,
@@ -405,22 +416,33 @@
   },
   {
    "id": "6-8x43mm-armor-piercing",
+   "level": 23,
    "change": {
     "damage": 5
    }
   },
   {
+   "id": "6-8x43mm-high-velocity",
+   "level": 53,
+   "change": {
+    "range": 6
+   }
+  },
+  {
+   "id": "6-8x43mm-hollow-point",
+   "level": 66,
+   "change": {}
+  },
+  {
    "id": "6-8x43mm-frangible",
+   "level": 9,
    "change": {
     "damage": -3
    }
   },
   {
-   "id": "6-8x43mm-hollow-point",
-   "change": {}
-  },
-  {
    "id": "6-8x43mm-overpressured",
+   "level": 40,
    "change": {
     "damage": 2
    }

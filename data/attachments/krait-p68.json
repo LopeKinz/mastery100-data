@@ -1,12 +1,16 @@
 {
  "weapon": "krait-p68",
- "asOf": "2026-12-08",
+ "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Only the optics so far. What they change was read on the Han 86.",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
  "sources": [
   {
-   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
-   "date": "2026-12-08"
+   "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/krait-p68/stats",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://codcentral.net/mw4-weapons/m4/",
+   "date": "2026-12-19"
   },
   {
    "url": "https://github.com/toryuengine/mw4-data-analysis",
@@ -28,6 +32,215 @@
    "id": "z-dot-9",
    "level": 17,
    "change": {}
+  },
+  {
+   "id": "xrk-intra-k",
+   "level": 11,
+   "change": {
+    "accuracy": 6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "expedite-drill-l4",
+   "level": 36,
+   "change": {
+    "accuracy": 2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "sfo-proto-33",
+   "level": 29,
+   "change": {
+    "range": 10,
+    "accuracy": 4,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
+   "id": "kp68-flash",
+   "level": 13,
+   "change": {
+    "accuracy": 3
+   }
+  },
+  {
+   "id": "ftac-lonestar",
+   "change": {
+    "range": -6,
+    "accuracy": 1
+   }
+  },
+  {
+   "id": "i-comp-45-auto",
+   "level": 20,
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "xrk-severance-68",
+   "level": 2,
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "demo-mallet-68",
+   "level": 22,
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "sa-omni-5-5",
+   "level": 15,
+   "change": {
+    "accuracy": -6,
+    "mobility": 8,
+    "handling": 4
+   }
+  },
+  {
+   "id": "ballistarc-gma6-6",
+   "level": 4,
+   "change": {
+    "range": 13,
+    "accuracy": 2,
+    "mobility": -3,
+    "handling": -7
+   }
+  },
+  {
+   "id": "xrk-doc-40-6",
+   "level": 24,
+   "change": {
+    "range": 3,
+    "accuracy": 10,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
+   "id": "15-round-mag-krait-p68",
+   "level": 8,
+   "change": {
+    "mobility": -2,
+    "handling": -2
+   }
+  },
+  {
+   "id": "20-round-mag-krait-p68",
+   "level": 30,
+   "change": {
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "shonay-r-wrap",
+   "level": 35,
+   "change": {
+    "accuracy": -3,
+    "handling": 3
+   }
+  },
+  {
+   "id": "ftac-gridlock-45",
+   "level": 16,
+   "change": {
+    "accuracy": 5
+   }
+  },
+  {
+   "id": "xrk-response-grip",
+   "level": 27,
+   "change": {
+    "accuracy": 4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "magtac-45",
+   "level": 5,
+   "change": {}
+  },
+  {
+   "id": "corvus-aves-3",
+   "change": {
+    "accuracy": 2,
+    "handling": 6
+   }
+  },
+  {
+   "id": "fss-phosphor-40",
+   "change": {
+    "accuracy": 5
+   }
+  },
+  {
+   "id": "gw-mdl-2",
+   "level": 3,
+   "change": {
+    "accuracy": 7,
+    "handling": 2
+   }
+  },
+  {
+   "id": "gw-700-v",
+   "level": 21,
+   "change": {
+    "handling": 3
+   }
+  },
+  {
+   "id": "xt-100",
+   "change": {
+    "accuracy": 5,
+    "mobility": 2
+   }
+  },
+  {
+   "id": "45-auto-armor-piercing",
+   "level": 37,
+   "change": {
+    "damage": 5
+   }
+  },
+  {
+   "id": "45-auto-hollow-point",
+   "level": 6,
+   "change": {}
+  },
+  {
+   "id": "45-auto-frangible",
+   "level": 28,
+   "change": {
+    "damage": -3
+   }
+  },
+  {
+   "id": "45-auto-overpressured",
+   "level": 19,
+   "change": {
+    "damage": 2
+   }
+  },
+  {
+   "id": "p68-tapper-9",
+   "level": 33
+  },
+  {
+   "id": "kp68-curve-h",
+   "level": 9,
+   "change": {
+    "handling": 3
+   }
   }
  ]
 }

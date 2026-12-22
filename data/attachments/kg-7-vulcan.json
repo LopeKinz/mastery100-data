@@ -1,12 +1,16 @@
 {
  "weapon": "kg-7-vulcan",
- "asOf": "2026-12-08",
+ "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Only the optics so far. What they change was read on the Han 86.",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
  "sources": [
   {
-   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
-   "date": "2026-12-08"
+   "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/kg-7-vulcan/stats",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://codcentral.net/mw4-weapons/m4/",
+   "date": "2026-12-19"
   },
   {
    "url": "https://github.com/toryuengine/mw4-data-analysis",
@@ -16,189 +20,410 @@
  "attachments": [
   {
    "id": "slimline-elite",
-   "level": 30,
-   "change": {}
-  },
-  {
-   "id": "iota-d",
-   "level": 42,
-   "change": {}
-  },
-  {
-   "id": "zlr-type-c",
-   "level": 52,
-   "change": {}
-  },
-  {
-   "id": "sz-prima-4-dot",
-   "level": 67,
-   "change": {}
-  },
-  {
-   "id": "sz-micro-d-3",
-   "level": 25,
-   "change": {}
-  },
-  {
-   "id": "vlk-trimmer",
-   "level": 39,
-   "change": {}
-  },
-  {
-   "id": "sz-sre-7",
-   "level": 50,
-   "change": {}
-  },
-  {
-   "id": "fjx-708-pro",
-   "level": 70,
-   "change": {}
-  },
-  {
-   "id": "sz-lonewolf-holo",
-   "level": 16,
-   "change": {}
-  },
-  {
-   "id": "sz-echelon-holo",
-   "level": 28,
-   "change": {}
-  },
-  {
-   "id": "sz-helios-holo",
-   "level": 41,
-   "change": {}
-  },
-  {
-   "id": "kv-corsac-holo",
-   "level": 56,
-   "change": {}
-  },
-  {
-   "id": "bruen-thrm-60-optic",
-   "level": 68,
-   "change": {}
-  },
-  {
-   "id": "cronen-r808",
-   "level": 3,
-   "change": {
-    "accuracy": 6,
-    "mobility": -2,
-    "handling": -4
-   }
-  },
-  {
-   "id": "gl-k230",
-   "level": 33,
-   "change": {
-    "accuracy": 6,
-    "mobility": -2,
-    "handling": -4
-   }
-  },
-  {
-   "id": "schlager-night-view-pro",
-   "level": 60,
-   "change": {
-    "accuracy": 6,
-    "mobility": -3,
-    "handling": -6
-   }
-  },
-  {
-   "id": "sz-lonewolf-flip",
-   "level": 44,
-   "change": {
-    "accuracy": 6,
-    "mobility": -2,
-    "handling": -4
-   }
-  },
-  {
-   "id": "corio-bisect",
-   "level": 15,
-   "change": {
-    "accuracy": 6,
-    "mobility": -3,
-    "handling": -4
-   }
-  },
-  {
-   "id": "schlager-7x",
-   "level": 19,
-   "change": {
-    "accuracy": 9,
-    "mobility": -4,
-    "handling": -8
-   }
-  },
-  {
-   "id": "vlk-rize-40",
-   "level": 40,
-   "change": {
-    "accuracy": 9,
-    "mobility": -4,
-    "handling": -4
-   }
-  },
-  {
-   "id": "rvx9-thermo",
-   "level": 35,
-   "change": {
-    "accuracy": 9,
-    "mobility": -4,
-    "handling": -4
-   }
-  },
-  {
-   "id": "locus-px3-canted",
-   "level": 49,
-   "change": {
-    "accuracy": 9,
-    "mobility": -2,
-    "handling": -6
-   }
+   "level": 30
   },
   {
    "id": "gw-lowe-55",
-   "level": 12
+   "level": 12,
+   "change": {
+    "accuracy": -9,
+    "handling": 1
+   }
   },
   {
    "id": "corio-d51-scope",
-   "level": 24
+   "level": 24,
+   "change": {
+    "accuracy": -9,
+    "handling": 1
+   }
   },
   {
    "id": "expedite-308-dr2",
    "level": 36
   },
   {
+   "id": "schlager-dogfight-gi"
+  },
+  {
+   "id": "rvx9-thermo",
+   "level": 35
+  },
+  {
+   "id": "locus-px3-canted-astaroth-57",
+   "level": 49
+  },
+  {
+   "id": "vlk-rize-40",
+   "level": 40
+  },
+  {
+   "id": "schlager-7x",
+   "level": 19
+  },
+  {
    "id": "luca-stormwatch",
-   "level": 46
+   "level": 46,
+   "change": {
+    "accuracy": -9,
+    "handling": 1
+   }
+  },
+  {
+   "id": "schlager-indigo-rf",
+   "change": {
+    "accuracy": -9,
+    "handling": 1
+   }
+  },
+  {
+   "id": "bruen-maestro",
+   "level": 73,
+   "change": {}
+  },
+  {
+   "id": "hanbit-3080-fireline",
+   "level": 14,
+   "change": {
+    "handling": 3
+   }
   },
   {
    "id": "corvus-avis-0",
-   "level": 62
-  },
-  {
-   "id": "signal-50-11-2x-scope",
-   "level": 23
-  },
-  {
-   "id": "astaroth-57-11-2x-scope",
-   "level": 21
+   "level": 62,
+   "change": {
+    "accuracy": -9,
+    "handling": 3
+   }
   },
   {
    "id": "schlager-bigsky",
    "level": 57
   },
   {
-   "id": "bruen-maestro",
-   "level": 73
+   "id": "signal-50-11-2x-scope",
+   "level": 23,
+   "change": {}
   },
   {
-   "id": "hanbit-3080-fireline",
-   "level": 14
+   "id": "astaroth-57-11-2x-scope",
+   "level": 21,
+   "change": {}
+  },
+  {
+   "id": "sz-castaway",
+   "change": {}
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "level": 60
+  },
+  {
+   "id": "corio-bisect-kg-7-vulcan",
+   "level": 15
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 25
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 39
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 50
+  },
+  {
+   "id": "sz-prima-4-dot",
+   "level": 67
+  },
+  {
+   "id": "iota-d",
+   "level": 42
+  },
+  {
+   "id": "zlr-type-c",
+   "level": 52
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "level": 44
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 70
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 28
+  },
+  {
+   "id": "cronen-r808",
+   "level": 3
+  },
+  {
+   "id": "gl-k230",
+   "level": 33
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 16
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "level": 68
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 41
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 56
+  },
+  {
+   "id": "custom-ironsights",
+   "level": 17
+  },
+  {
+   "id": "exp-r3000-v",
+   "change": {
+    "accuracy": 6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "gauge-12-mono",
+   "change": {
+    "range": 10,
+    "accuracy": 2,
+    "mobility": -4,
+    "handling": -3
+   }
+  },
+  {
+   "id": "770-underbite",
+   "level": 18,
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "usenko-308-1l",
+   "change": {
+    "accuracy": 3
+   }
+  },
+  {
+   "id": "ds-rkt-90",
+   "level": 4,
+   "change": {
+    "accuracy": 1,
+    "handling": -3
+   }
+  },
+  {
+   "id": "field-tac-1-4-comp",
+   "change": {
+    "accuracy": 5,
+    "handling": -2
+   }
+  },
+  {
+   "id": "ivanov-qr600",
+   "change": {
+    "range": -4,
+    "accuracy": -5
+   }
+  },
+  {
+   "id": "ft-hyperport-408",
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "tt-solgae-f7",
+   "level": 38,
+   "change": {
+    "range": 10,
+    "accuracy": 4,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "tt-baem-12",
+   "level": 5,
+   "change": {
+    "range": -8,
+    "accuracy": -1,
+    "mobility": 7,
+    "handling": 6
+   }
+  },
+  {
+   "id": "haebang-rmt762-29",
+   "level": 43,
+   "change": {
+    "range": 13,
+    "accuracy": 2,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "haebang-naseon-v-5-26",
+   "level": 22,
+   "change": {
+    "accuracy": -6,
+    "mobility": 10,
+    "handling": 4
+   }
+  },
+  {
+   "id": "tt-x541-2-26",
+   "level": 58,
+   "change": {
+    "accuracy": 11,
+    "mobility": -4,
+    "handling": -1
+   }
+  },
+  {
+   "id": "kg-7-bipod",
+   "level": 8,
+   "change": {}
+  },
+  {
+   "id": "6-round-mag",
+   "level": 11,
+   "change": {
+    "mobility": 4,
+    "handling": 6
+   }
+  },
+  {
+   "id": "15-round-mag",
+   "level": 69,
+   "change": {
+    "mobility": -6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "haebang-ync-45",
+   "level": 34,
+   "change": {
+    "accuracy": -2,
+    "handling": 3
+   }
+  },
+  {
+   "id": "tt-type-40-comb",
+   "level": 6,
+   "change": {
+    "accuracy": 5,
+    "mobility": -2
+   }
+  },
+  {
+   "id": "hanbit-chk-1",
+   "level": 51,
+   "change": {
+    "accuracy": 5,
+    "handling": -2
+   }
+  },
+  {
+   "id": "kt76-light-bolt",
+   "level": 64
+  },
+  {
+   "id": "twist76-heavy-bolt",
+   "level": 10
+  },
+  {
+   "id": "hanbit-rtr-mk-i",
+   "level": 2,
+   "change": {
+    "accuracy": -3,
+    "mobility": 10
+   }
+  },
+  {
+   "id": "tt-g76-rp-stock",
+   "level": 47,
+   "change": {
+    "accuracy": -3,
+    "handling": 4
+   }
+  },
+  {
+   "id": "bruen-kg-7-mk-iv",
+   "level": 27,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2
+   }
+  },
+  {
+   "id": "schlager-visiv-5",
+   "change": {
+    "accuracy": 2,
+    "handling": 5
+   }
+  },
+  {
+   "id": "expedite-21-cfr",
+   "change": {
+    "accuracy": -3
+   }
+  },
+  {
+   "id": "xrk-clutch-ls",
+   "change": {
+    "handling": 2
+   }
+  },
+  {
+   "id": "fjx-evr7",
+   "change": {
+    "accuracy": 6,
+    "mobility": 2
+   }
+  },
+  {
+   "id": "7-62x54mmr-armor-piercing",
+   "change": {
+    "damage": 4
+   }
+  },
+  {
+   "id": "7-62x54mmr-high-velocity",
+   "change": {
+    "range": 6
+   }
+  },
+  {
+   "id": "7-62x54mmr-hollow-point",
+   "change": {}
+  },
+  {
+   "id": "7-62x54mmr-frangible",
+   "change": {
+    "damage": -2
+   }
+  },
+  {
+   "id": "7-62x54mmr-overpressured",
+   "level": 9,
+   "change": {
+    "damage": 2
+   }
   }
  ]
 }

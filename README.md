@@ -64,10 +64,12 @@ A single value can have its own standing under `values`, which then counts more 
 The 66 attachments of the Han 86 were read in the game. Everything else is **calculated**, and the files say so (`"standing": "estimated"`):
 
 1. The same attachment does the same on every weapon, give or take a point. So a value of the Han 86 counts wherever that attachment fits.
-2. For attachments that the Han 86 does not have, the gains and losses that the Gunsmith prints (one to three marks each) are turned into points. How much a mark is worth was learnt from the Han 86 and from the totals of published example builds.
-3. Builds that were left out of the calculation were then predicted: on average a whole build of five attachments is off by 0.3 points in range, 1.4 in accuracy, 0.6 in mobility and 0.9 in handling.
+2. For the others, what the game prints about them (gains and losses, or a percentage) is turned into points. How much each of these is worth was learnt from the Han 86 and from the totals of published example builds.
+3. Then builds that had been left out were predicted. On the twelve weapons with example builds, a whole build of five attachments is off by 0.3 points in range, 1.4 in accuracy, 0.6 in mobility and 0.9 in handling on average. On weapons without any, it is about 0.9, 1.9, 1.0 and 1.5.
 
-Names of attachments on 19 weapons are still missing except for their optics. An entry without `change` means that nobody knows it yet, `"change": {}` means that it changes nothing.
+An entry without `change` means that nobody knows it yet, mostly a sight on a sniper rifle. `"change": {}` means that it changes nothing. `level` is the weapon level that opens an attachment there; for many only the weapon that opens it first is known. `blocks` and `needs` say what does not go together.
+
+Names, slots and levels were compared between [COD Central](https://codcentral.net), [ggranked](https://ggranked.com) and the [community workbook by Axolwaffles](https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit). Their own tables of values are not copied here: for those, visit them.
 
 ## Files
 

@@ -1,12 +1,16 @@
 {
  "weapon": "50-gs",
- "asOf": "2026-12-08",
+ "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Only the optics so far. What they change was read on the Han 86.",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
  "sources": [
   {
-   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
-   "date": "2026-12-08"
+   "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/50-gs/stats",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://codcentral.net/mw4-weapons/m4/",
+   "date": "2026-12-19"
   },
   {
    "url": "https://github.com/toryuengine/mw4-data-analysis",
@@ -20,14 +24,312 @@
    "change": {}
   },
   {
-   "id": "bruen-clash-40",
-   "level": 12,
+   "id": "cronen-r808",
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "change": {}
+  },
+  {
+   "id": "kv-corsac-holo",
+   "change": {}
+  },
+  {
+   "id": "gl-k230",
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "bruen-field-op"
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "sz-helios-holo",
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
    "change": {}
   },
   {
    "id": "z-dot-9",
    "level": 18,
    "change": {}
+  },
+  {
+   "id": "bruen-clash-40",
+   "level": 12,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "change": {}
+  },
+  {
+   "id": "zlr-igni-p5",
+   "level": 21,
+   "change": {
+    "accuracy": 6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "bruen-retort-50",
+   "level": 16,
+   "change": {
+    "accuracy": 2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "ftac-hvy-s50",
+   "level": 26,
+   "change": {
+    "range": 10,
+    "accuracy": 4,
+    "mobility": -4,
+    "handling": -6
+   }
+  },
+  {
+   "id": "lm-tenderizer",
+   "level": 11,
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "ta-svg-50k",
+   "level": 2,
+   "change": {
+    "range": -3,
+    "accuracy": 1
+   }
+  },
+  {
+   "id": "mugi-g30-tac",
+   "level": 13,
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "xrk-portmaster-v2",
+   "level": 19,
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "pcr90-flash-hider",
+   "level": 35,
+   "change": {
+    "accuracy": 3
+   }
+  },
+  {
+   "id": "ta-warlord",
+   "level": 8,
+   "change": {
+    "range": -8,
+    "accuracy": -1,
+    "mobility": 5,
+    "handling": 7
+   }
+  },
+  {
+   "id": "ft-reckoner",
+   "level": 33,
+   "change": {
+    "range": 13,
+    "accuracy": 2,
+    "mobility": -3,
+    "handling": -8
+   }
+  },
+  {
+   "id": "matuzek-monarch",
+   "level": 23,
+   "change": {
+    "range": 9,
+    "accuracy": 7,
+    "mobility": -6,
+    "handling": -8
+   }
+  },
+  {
+   "id": "mire-50-tac-grip",
+   "change": {
+    "accuracy": 5,
+    "mobility": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "gw-domi-9",
+   "level": 7,
+   "change": {
+    "accuracy": 7
+   }
+  },
+  {
+   "id": "14-round-mag",
+   "level": 10,
+   "change": {
+    "mobility": -3,
+    "handling": -4
+   }
+  },
+  {
+   "id": "25-round-drum-mag",
+   "level": 29,
+   "change": {
+    "mobility": -5,
+    "handling": -7
+   }
+  },
+  {
+   "id": "tt-bulkkot-grip",
+   "level": 31,
+   "change": {
+    "accuracy": -3,
+    "handling": 2
+   }
+  },
+  {
+   "id": "zlr-tact-99-grip",
+   "level": 20,
+   "change": {
+    "accuracy": 5
+   }
+  },
+  {
+   "id": "bruen-operator-50-grip",
+   "level": 4,
+   "change": {
+    "accuracy": 4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "tt-iron-guard-kit"
+  },
+  {
+   "id": "corvus-aves-3",
+   "level": 22,
+   "change": {
+    "accuracy": 2,
+    "handling": 6
+   }
+  },
+  {
+   "id": "fss-phosphor-40",
+   "change": {
+    "accuracy": 5
+   }
+  },
+  {
+   "id": "gw-mdl-2",
+   "change": {
+    "accuracy": 7,
+    "handling": 2
+   }
+  },
+  {
+   "id": "gw-700-v",
+   "change": {
+    "handling": 3
+   }
+  },
+  {
+   "id": "xt-100",
+   "level": 15,
+   "change": {
+    "accuracy": 5,
+    "mobility": 2
+   }
+  },
+  {
+   "id": "50-pistol-armor-piercing",
+   "level": 17,
+   "change": {
+    "damage": 4
+   }
+  },
+  {
+   "id": "50-pistol-high-velocity",
+   "level": 36,
+   "change": {
+    "range": 6
+   }
+  },
+  {
+   "id": "50-pistol-hollow-point",
+   "level": 3,
+   "change": {}
+  },
+  {
+   "id": "50-pistol-frangible",
+   "level": 14,
+   "change": {
+    "damage": -2
+   }
+  },
+  {
+   "id": "50-pistol-overpressured",
+   "level": 25,
+   "change": {
+    "damage": 2
+   }
+  },
+  {
+   "id": "corio-lightning-n6",
+   "level": 32
+  },
+  {
+   "id": "rcn-7x-light",
+   "level": 28
+  },
+  {
+   "id": "schlager-gs-match",
+   "level": 6,
+   "change": {
+    "handling": 3
+   }
   }
  ]
 }

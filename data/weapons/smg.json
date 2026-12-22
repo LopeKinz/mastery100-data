@@ -639,7 +639,7 @@
     "magazine",
     "stock",
     "laser",
-    "fire-mods"
+    "ammunition"
    ],
    "picture": {
     "url": "https://clan.steamstatic.com/images/42501705/a9c2c4437c4806509eb244414363abd125e795a2.jpg",
@@ -791,6 +791,16 @@
       }
      ]
     },
+    "slots": {
+     "standing": "one-source",
+     "note": "In the game the slot is called Ammunition. Activision's text says Fire Mods.",
+     "sources": [
+      {
+       "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/ppsh-41/stats",
+       "date": "2026-12-15"
+      }
+     ]
+    },
     "unlockLevel": {
      "standing": "official",
      "note": "From the table in Activision's post. The text about the weapon in the same post says 27."
@@ -831,7 +841,6 @@
    },
    "slots": [
     "optic",
-    "muzzle",
     "barrel",
     "underbarrel",
     "magazine",
@@ -1007,6 +1016,16 @@
       }
      ]
     },
+    "slots": {
+     "standing": "one-source",
+     "note": "It is silenced by itself and takes no muzzle. Activision's text lists one.",
+     "sources": [
+      {
+       "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/x-58-nyx/stats",
+       "date": "2026-12-15"
+      }
+     ]
+    },
     "unlockLevel": {
      "standing": "official",
      "note": "From the table in Activision's post. The text about the weapon in the same post says 34."
@@ -1050,13 +1069,13 @@
    "slots": [
     "optic",
     "muzzle",
-    "guard",
     "underbarrel",
     "magazine",
     "rear-grip",
     "stock",
     "laser",
-    "ammunition"
+    "ammunition",
+    "guard"
    ],
    "picture": {
     "url": "https://clan.steamstatic.com/images/42501705/1af8adc3ff1745c69bb13c696a7b713d3d109333.jpg",
@@ -1212,9 +1231,13 @@
      ]
     },
     "slots": {
-     "standing": "one-source",
+     "standing": "two-sources",
      "note": "In the game it also has a guard. Activision's page lists the magazine twice instead.",
      "sources": [
+      {
+       "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/csg-35/stats",
+       "date": "2026-12-15"
+      },
       {
        "url": "https://codcentral.net/mw4-weapons/csg-35/",
        "date": "2026-12-19"

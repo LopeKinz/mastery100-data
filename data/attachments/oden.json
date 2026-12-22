@@ -2,93 +2,33 @@
  "weapon": "oden",
  "asOf": "2026-12-19",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there. For the others the gains and losses that the Gunsmith prints were turned into points, and checked with the totals of example builds: a whole build is off by about one point per bar.",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from what the Gunsmith prints under them. Checked with example builds of this weapon: a whole build is off by about one point per bar.",
  "sources": [
   {
    "url": "https://codcentral.net/mw4-weapons/oden/",
    "date": "2026-12-19"
   },
   {
-   "url": "https://github.com/toryuengine/mw4-data-analysis",
-   "date": "2026-11-14"
+   "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/oden/stats",
+   "date": "2026-12-15"
   },
   {
-   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
-   "date": "2026-12-08"
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
   }
  ],
  "attachments": [
   {
-   "id": "slimline-elite",
+   "id": "slimline-elite-oden",
    "level": 13,
    "change": {}
   },
   {
-   "id": "iota-d",
-   "level": 30,
-   "change": {}
-  },
-  {
-   "id": "zlr-type-c",
-   "level": 34,
-   "change": {}
-  },
-  {
-   "id": "sz-prima-4-dot",
-   "level": 57,
-   "change": {}
-  },
-  {
-   "id": "sz-micro-d-3",
-   "level": 27,
-   "change": {}
-  },
-  {
-   "id": "vlk-trimmer",
-   "level": 60,
-   "change": {}
-  },
-  {
-   "id": "sz-sre-7",
-   "level": 52,
-   "change": {}
-  },
-  {
-   "id": "fjx-708-pro",
-   "level": 35,
-   "change": {}
-  },
-  {
-   "id": "sz-lonewolf-holo",
-   "level": 15,
-   "change": {}
-  },
-  {
-   "id": "sz-echelon-holo",
-   "level": 24,
-   "change": {}
-  },
-  {
-   "id": "sz-helios-holo",
-   "level": 43,
-   "change": {}
-  },
-  {
-   "id": "kv-corsac-holo",
-   "level": 64,
-   "change": {}
-  },
-  {
-   "id": "bruen-thrm-60-optic",
-   "level": 55,
-   "change": {}
-  },
-  {
-   "id": "cronen-r808",
-   "level": 22,
+   "id": "corio-bisect",
+   "level": 32,
    "change": {
     "accuracy": 6,
-    "mobility": -2,
+    "mobility": -3,
     "handling": -4
    }
   },
@@ -102,13 +42,18 @@
    }
   },
   {
-   "id": "corio-bisect",
-   "level": 32,
+   "id": "cronen-r808",
+   "level": 22,
    "change": {
     "accuracy": 6,
-    "mobility": -3,
+    "mobility": -2,
     "handling": -4
    }
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "level": 55,
+   "change": {}
   },
   {
    "id": "sz-lonewolf-flip",
@@ -117,15 +62,6 @@
     "accuracy": 6,
     "mobility": -2,
     "handling": -4
-   }
-  },
-  {
-   "id": "schlager-night-view-pro",
-   "level": 19,
-   "change": {
-    "accuracy": 6,
-    "mobility": -3,
-    "handling": -6
    }
   },
   {
@@ -138,8 +74,17 @@
    }
   },
   {
-   "id": "vlk-rize-40",
-   "level": 40,
+   "id": "schlager-night-view-pro",
+   "level": 19,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "rvx9-thermo",
+   "level": 47,
    "change": {
     "accuracy": 9,
     "mobility": -4,
@@ -147,8 +92,8 @@
    }
   },
   {
-   "id": "rvx9-thermo",
-   "level": 47,
+   "id": "vlk-rize-40",
+   "level": 40,
    "change": {
     "accuracy": 9,
     "mobility": -4,
@@ -163,6 +108,61 @@
     "mobility": -2,
     "handling": -6
    }
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 64,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 24,
+   "change": {}
+  },
+  {
+   "id": "sz-prima-4-dot-oden",
+   "level": 57,
+   "change": {}
+  },
+  {
+   "id": "zlr-type-c-oden",
+   "level": 34,
+   "change": {}
+  },
+  {
+   "id": "iota-d-oden",
+   "level": 30,
+   "change": {}
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 43,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 27,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 52,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 60,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 15,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 35,
+   "change": {}
   },
   {
    "id": "schlager-dogfight-gi",
@@ -180,28 +180,8 @@
    }
   },
   {
-   "id": "oden-thunder-s",
-   "change": {
-    "accuracy": 7,
-    "handling": -2
-   }
-  },
-  {
-   "id": "k41a2-comp",
-   "change": {
-    "accuracy": 7,
-    "handling": -2
-   }
-  },
-  {
-   "id": "vlk-sh-s12",
-   "change": {
-    "range": -3,
-    "accuracy": 2
-   }
-  },
-  {
    "id": "schlager-operator-s70",
+   "level": 28,
    "change": {
     "accuracy": 1,
     "handling": -3
@@ -218,9 +198,33 @@
   },
   {
    "id": "brch-9-v-2",
+   "level": 42,
    "change": {
     "damage": 6,
     "range": 2
+   }
+  },
+  {
+   "id": "vlk-sh-s12",
+   "level": 17,
+   "change": {
+    "range": -3,
+    "accuracy": 2
+   }
+  },
+  {
+   "id": "oden-thunder-s",
+   "level": 14,
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "k41a2-comp",
+   "change": {
+    "accuracy": 7,
+    "handling": -2
    }
   },
   {
@@ -231,6 +235,7 @@
   },
   {
    "id": "stonewall-12-barrel",
+   "level": 33,
    "change": {
     "range": -8,
     "accuracy": -1,
@@ -240,6 +245,7 @@
   },
   {
    "id": "gl-block-12",
+   "level": 56,
    "change": {
     "range": 11,
     "accuracy": 2,
@@ -249,6 +255,7 @@
   },
   {
    "id": "rockfall-900-barrel",
+   "level": 5,
    "change": {
     "range": 11,
     "accuracy": 8,
@@ -261,20 +268,6 @@
    "change": {
     "accuracy": 7,
     "handling": -4
-   }
-  },
-  {
-   "id": "fss-tac90-grip",
-   "change": {
-    "accuracy": 6
-   }
-  },
-  {
-   "id": "mire-50-tac-grip",
-   "change": {
-    "accuracy": 5,
-    "mobility": 3,
-    "handling": -2
    }
   },
   {
@@ -292,19 +285,36 @@
    }
   },
   {
+   "id": "mire-50-tac-grip",
+   "change": {
+    "accuracy": 5,
+    "mobility": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "fss-tac90-grip",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
    "id": "aa54-v-3-bipod",
    "change": {}
   },
   {
-   "id": "miri-40mm",
+   "id": "miri-40mm-oden",
+   "level": 20,
    "change": {}
   },
   {
-   "id": "tv-judicator",
+   "id": "tv-judicator-oden",
+   "level": 45,
    "change": {}
   },
   {
-   "id": "30-round-mag",
+   "id": "30-round-mag-oden",
+   "level": 10,
    "change": {
     "mobility": -3,
     "handling": -2
@@ -312,6 +322,7 @@
   },
   {
    "id": "kv-r98-comb",
+   "level": 25,
    "change": {
     "accuracy": -2,
     "handling": 3
@@ -319,6 +330,7 @@
   },
   {
    "id": "nxk-9f-comb",
+   "level": 2,
    "change": {
     "accuracy": 6,
     "mobility": -1
@@ -326,6 +338,7 @@
   },
   {
    "id": "gl-hox-20-stock",
+   "level": 44,
    "change": {
     "accuracy": -4,
     "mobility": 6
@@ -333,6 +346,7 @@
   },
   {
    "id": "vlk-nvs-32-pad",
+   "level": 36,
    "change": {
     "accuracy": -3,
     "handling": 5
@@ -340,6 +354,7 @@
   },
   {
    "id": "haebang-stal-w5",
+   "level": 3,
    "change": {
     "accuracy": 6,
     "mobility": -2
@@ -353,15 +368,15 @@
    }
   },
   {
-   "id": "xrk-clutch-ls",
-   "change": {
-    "handling": 2
-   }
-  },
-  {
    "id": "expedite-21-cfr",
    "change": {
     "accuracy": -3
+   }
+  },
+  {
+   "id": "xrk-clutch-ls",
+   "change": {
+    "handling": 2
    }
   },
   {
@@ -373,28 +388,33 @@
   },
   {
    "id": "12-7x55mm-armor-piercing",
+   "level": 7,
    "change": {
     "damage": 5
    }
   },
   {
-   "id": "12-7x55mm-frangible",
-   "change": {
-    "damage": -3
-   }
-  },
-  {
-   "id": "12-7x55mm-hollow-point",
-   "change": {}
-  },
-  {
    "id": "12-7x55mm-high-velocity",
+   "level": 62,
    "change": {
     "range": 6
    }
   },
   {
+   "id": "12-7x55mm-hollow-point",
+   "level": 29,
+   "change": {}
+  },
+  {
+   "id": "12-7x55mm-frangible",
+   "level": 41,
+   "change": {
+    "damage": -3
+   }
+  },
+  {
    "id": "12-7x55mm-overpressured",
+   "level": 50,
    "change": {
     "damage": 2
    }

@@ -1,12 +1,16 @@
 {
  "weapon": "warlord",
- "asOf": "2026-12-08",
+ "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Only the optics so far. What they change was read on the Han 86.",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
  "sources": [
   {
-   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
-   "date": "2026-12-08"
+   "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/warlord/stats",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://codcentral.net/mw4-weapons/m4/",
+   "date": "2026-12-19"
   },
   {
    "url": "https://github.com/toryuengine/mw4-data-analysis",
@@ -20,53 +24,8 @@
    "change": {}
   },
   {
-   "id": "iota-d",
-   "level": 58,
-   "change": {}
-  },
-  {
-   "id": "zlr-type-c",
-   "level": 31,
-   "change": {}
-  },
-  {
-   "id": "sz-prima-4-dot",
-   "level": 48,
-   "change": {}
-  },
-  {
-   "id": "sz-micro-d-3",
-   "level": 3,
-   "change": {}
-  },
-  {
-   "id": "vlk-trimmer",
-   "level": 34,
-   "change": {}
-  },
-  {
-   "id": "sz-sre-7",
-   "level": 36,
-   "change": {}
-  },
-  {
-   "id": "fjx-708-pro",
-   "level": 52,
-   "change": {}
-  },
-  {
-   "id": "sz-lonewolf-holo",
-   "level": 54,
-   "change": {}
-  },
-  {
-   "id": "sz-echelon-holo",
-   "level": 40,
-   "change": {}
-  },
-  {
-   "id": "sz-helios-holo",
-   "level": 26,
+   "id": "bruen-thrm-60-optic",
+   "level": 22,
    "change": {}
   },
   {
@@ -75,22 +34,13 @@
    "change": {}
   },
   {
-   "id": "bruen-thrm-60-optic",
-   "level": 22,
+   "id": "sz-helios-holo",
+   "level": 26,
    "change": {}
   },
   {
    "id": "cronen-r808",
    "level": 50,
-   "change": {
-    "accuracy": 6,
-    "mobility": -2,
-    "handling": -4
-   }
-  },
-  {
-   "id": "gl-k230",
-   "level": 20,
    "change": {
     "accuracy": 6,
     "mobility": -2,
@@ -104,6 +54,15 @@
     "accuracy": 6,
     "mobility": -3,
     "handling": -6
+   }
+  },
+  {
+   "id": "gl-k230",
+   "level": 20,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
    }
   },
   {
@@ -125,8 +84,281 @@
    }
   },
   {
+   "id": "sz-echelon-holo",
+   "level": 40,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 52,
+   "change": {}
+  },
+  {
+   "id": "zlr-type-c",
+   "level": 31,
+   "change": {}
+  },
+  {
+   "id": "iota-d",
+   "level": 58,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 54,
+   "change": {}
+  },
+  {
+   "id": "sz-prima-4-dot",
+   "level": 48,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 34,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 3,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 36,
+   "change": {}
+  },
+  {
    "id": "zlr-swordfish",
-   "level": 17
+   "level": 17,
+   "change": {
+    "accuracy": 8,
+    "mobility": -3,
+    "handling": -5
+   }
+  },
+  {
+   "id": "wx-600-choke",
+   "level": 45,
+   "change": {
+    "range": 3,
+    "accuracy": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "mugi-kalnal-t-12g",
+   "level": 47,
+   "change": {
+    "accuracy": 2,
+    "handling": -3
+   }
+  },
+  {
+   "id": "mugi-kalnal-h-12g",
+   "level": 35,
+   "change": {
+    "range": 10,
+    "accuracy": 4,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
+   "id": "mugi-x-viro-xl",
+   "level": 16,
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "mugi-kalnal-l-12g",
+   "level": 57,
+   "change": {
+    "range": -3,
+    "accuracy": 1
+   }
+  },
+  {
+   "id": "gw-slashtop-lb-v6",
+   "level": 27,
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "ta-ribcage-l-gen-4",
+   "level": 11,
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "xrk-spine-ripper-xl",
+   "level": 21,
+   "change": {
+    "accuracy": 6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "sa-one-tap-v-3",
+   "level": 2,
+   "change": {
+    "accuracy": 3
+   }
+  },
+  {
+   "id": "mugi-chujeok-800",
+   "level": 6,
+   "change": {
+    "accuracy": -6,
+    "mobility": 8,
+    "handling": 4
+   }
+  },
+  {
+   "id": "nk-gangta-12g",
+   "level": 41,
+   "change": {
+    "range": 13,
+    "accuracy": 2,
+    "mobility": -3,
+    "handling": -5
+   }
+  },
+  {
+   "id": "nk-retribution-x-barrel",
+   "level": 23,
+   "change": {
+    "range": 3,
+    "accuracy": 10,
+    "mobility": -5,
+    "handling": -5
+   }
+  },
+  {
+   "id": "fss-fireline-grip",
+   "change": {
+    "accuracy": 7,
+    "handling": -4
+   }
+  },
+  {
+   "id": "mire-50-tac-grip",
+   "change": {
+    "accuracy": 5,
+    "mobility": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "fss-tac90-grip",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
+   "id": "gw-domi-9",
+   "change": {
+    "accuracy": 7
+   }
+  },
+  {
+   "id": "dv3-sinsok-grip",
+   "level": 8,
+   "change": {
+    "accuracy": -3,
+    "handling": 3
+   }
+  },
+  {
+   "id": "simpan-7-grip",
+   "level": 39,
+   "change": {
+    "accuracy": 5
+   }
+  },
+  {
+   "id": "l-strike-bolt",
+   "level": 53
+  },
+  {
+   "id": "nk-hev-3-bolt",
+   "level": 4
+  },
+  {
+   "id": "mugi-d40-stock",
+   "level": 5,
+   "change": {
+    "accuracy": -3,
+    "mobility": 7
+   }
+  },
+  {
+   "id": "mugi-tac-717-stock",
+   "level": 32,
+   "change": {
+    "accuracy": -3,
+    "handling": 4
+   }
+  },
+  {
+   "id": "mx-mae-iv-stock",
+   "level": 51,
+   "change": {
+    "accuracy": 5,
+    "handling": -3
+   }
+  },
+  {
+   "id": "sz-gen-6-peq",
+   "change": {
+    "accuracy": 1,
+    "handling": 7
+   }
+  },
+  {
+   "id": "expedite-intra-5b"
+  },
+  {
+   "id": "corio-odspr",
+   "change": {
+    "accuracy": -1
+   }
+  },
+  {
+   "id": "stovl-irx-6",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
+   "id": "sa-laz-500",
+   "change": {
+    "handling": 3
+   }
+  },
+  {
+   "id": "bruen-22-lpw",
+   "change": {
+    "accuracy": 7,
+    "handling": 3
+   }
+  },
+  {
+   "id": "corio-4dv-3",
+   "change": {
+    "accuracy": 4,
+    "mobility": 2
+   }
+  },
+  {
+   "id": "12g-slug-rounds-warlord",
+   "level": 10
   }
  ]
 }

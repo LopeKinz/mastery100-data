@@ -250,7 +250,6 @@
     "muzzle",
     "barrel",
     "underbarrel",
-    "magazine",
     "rear-grip",
     "stock",
     "laser",
@@ -401,6 +400,16 @@
       {
        "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
+      }
+     ]
+    },
+    "slots": {
+     "standing": "one-source",
+     "note": "Activision's text also lists a magazine, but there is none to choose.",
+     "sources": [
+      {
+       "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/warlord/stats",
+       "date": "2026-12-15"
       }
      ]
     }

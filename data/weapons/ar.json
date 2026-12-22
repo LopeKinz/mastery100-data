@@ -1555,8 +1555,8 @@
     "barrel",
     "underbarrel",
     "magazine",
-    "rear-grip",
     "comb",
+    "rear-grip",
     "laser",
     "ammunition"
    ],
@@ -1709,9 +1709,13 @@
      ]
     },
     "slots": {
-     "standing": "one-source",
+     "standing": "two-sources",
      "note": "In the game it has a comb. Activision's text says stock.",
      "sources": [
+      {
+       "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/cronen-squall/stats",
+       "date": "2026-12-15"
+      },
       {
        "url": "https://codcentral.net/mw4-weapons/cronen-squall/",
        "date": "2026-12-19"

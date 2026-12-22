@@ -505,16 +505,31 @@
    }
   },
   {
-   "id": "type-light-short-barrel",
-   "name": "Light Short Barrel",
+   "id": "type-slug",
+   "name": "Slug",
+   "slot": "ammunition",
+   "text": "One heavy projectile instead of pellets."
+  },
+  {
+   "id": "type-snake-shot",
+   "name": "Snake Shot",
+   "slot": "ammunition",
+   "text": "Pellets instead of a bullet, for short distances."
+  },
+  {
+   "id": "type-bipod-barrel",
+   "name": "Bipod Barrel",
    "slot": "barrel",
-   "text": "The quickest barrel. Costs range and control.",
+   "text": "A little more range, with a bipod built in.",
    "change": {
-    "range": -4,
-    "accuracy": -4,
-    "mobility": 6,
-    "handling": 6
-   }
+    "range": 4,
+    "accuracy": 1,
+    "mobility": -2,
+    "handling": -2
+   },
+   "traits": [
+    "bipod"
+   ]
   },
   {
    "id": "type-heavy-short-barrel",
@@ -526,6 +541,56 @@
     "accuracy": 1,
     "mobility": 3,
     "handling": 1
+   }
+  },
+  {
+   "id": "type-light-short-barrel",
+   "name": "Light Short Barrel",
+   "slot": "barrel",
+   "text": "The quickest barrel. Costs range and control.",
+   "change": {
+    "range": -4,
+    "accuracy": -4,
+    "mobility": 6,
+    "handling": 7
+   }
+  },
+  {
+   "id": "type-reinforced-barrel",
+   "name": "Reinforced Barrel",
+   "slot": "barrel",
+   "text": "Much less recoil, a little slower. Takes no muzzle.",
+   "change": {
+    "accuracy": 11,
+    "mobility": -4,
+    "handling": -2
+   }
+  },
+  {
+   "id": "type-heavy-bolt",
+   "name": "Heavy Bolt",
+   "slot": "bolt",
+   "text": "Keeps the weapon on target between two shots, a little slower."
+  },
+  {
+   "id": "type-light-bolt",
+   "name": "Light Bolt",
+   "slot": "bolt",
+   "text": "The next shot comes sooner, but the rifle needs longer to settle."
+  },
+  {
+   "id": "type-speed-bolt",
+   "name": "Speed Bolt",
+   "slot": "bolt",
+   "text": "Loads two shells at a time."
+  },
+  {
+   "id": "type-ammo-comb",
+   "name": "Ammo Comb",
+   "slot": "comb",
+   "text": "More rounds in reserve.",
+   "change": {
+    "mobility": 1
    }
   },
   {
@@ -559,6 +624,27 @@
    }
   },
   {
+   "id": "type-heavy-cylinder",
+   "name": "Heavy Cylinder",
+   "slot": "cylinder",
+   "text": "More rounds in reserve."
+  },
+  {
+   "id": "type-light-cylinder",
+   "name": "Light Cylinder",
+   "slot": "cylinder",
+   "text": "A quicker reload, a little more recoil.",
+   "change": {
+    "accuracy": -3
+   }
+  },
+  {
+   "id": "type-heavy-guard",
+   "name": "Heavy Guard",
+   "slot": "guard",
+   "text": "Less kick with every shot."
+  },
+  {
    "id": "type-light-guard",
    "name": "Light Guard",
    "slot": "guard",
@@ -573,11 +659,21 @@
    "id": "type-tactical-guard",
    "name": "Tactical Guard",
    "slot": "guard",
-   "text": "Much less recoil, slower.",
+   "text": "Comes with a sight or a laser of its own.",
    "change": {
-    "accuracy": 9,
-    "mobility": -4,
-    "handling": -4
+    "accuracy": 8,
+    "mobility": -2,
+    "handling": -2
+   }
+  },
+  {
+   "id": "type-small-magazine",
+   "name": "Small Magazine",
+   "slot": "magazine",
+   "text": "Fewer rounds, but a quicker reload.",
+   "change": {
+    "mobility": 3,
+    "handling": 6
    }
   },
   {
@@ -592,6 +688,83 @@
    }
   },
   {
+   "id": "type-custom-silencer",
+   "name": "Custom Silencer",
+   "slot": "muzzle",
+   "text": "A silencer made for one weapon.",
+   "traits": [
+    "suppressor"
+   ]
+  },
+  {
+   "id": "type-iron-sights",
+   "name": "Iron Sights",
+   "slot": "optic",
+   "text": "No scope at all. Quicker, but every shot kicks far more."
+  },
+  {
+   "id": "type-marksman-scope",
+   "name": "Marksman Scope",
+   "slot": "optic",
+   "text": "Strong zoom, made for marksman and sniper rifles.",
+   "traits": [
+    "scope"
+   ]
+  },
+  {
+   "id": "type-pistol-scope",
+   "name": "Pistol Scope",
+   "slot": "optic",
+   "text": "4x zoom for a pistol.",
+   "traits": [
+    "scope"
+   ]
+  },
+  {
+   "id": "type-shotgun-scope",
+   "name": "Shotgun Scope",
+   "slot": "optic",
+   "text": "Zoom and less kick, slower to aim.",
+   "change": {
+    "accuracy": 8,
+    "mobility": -3,
+    "handling": -5
+   },
+   "traits": [
+    "scope"
+   ]
+  },
+  {
+   "id": "type-sniper-scope",
+   "name": "Sniper Scope",
+   "slot": "optic",
+   "text": "The strongest zoom, for sniper rifles.",
+   "change": {
+    "handling": 1
+   },
+   "traits": [
+    "scope"
+   ]
+  },
+  {
+   "id": "type-akimbo",
+   "name": "Akimbo",
+   "slot": "rear-grip",
+   "text": "One pistol in each hand. More fire, no aiming.",
+   "change": {
+    "handling": -9
+   },
+   "traits": [
+    "akimbo"
+   ]
+  },
+  {
+   "id": "type-conversion-kit",
+   "name": "Conversion Kit",
+   "slot": "rear-grip",
+   "text": "Rebuilds the pistol into a small carbine with a stock."
+  },
+  {
    "id": "type-ergonomic-grip",
    "name": "Ergonomic Grip",
    "slot": "rear-grip",
@@ -600,6 +773,13 @@
     "accuracy": 3,
     "mobility": 1
    }
+  },
+  {
+   "id": "type-flared-grip",
+   "name": "Flared Grip",
+   "slot": "rear-grip",
+   "text": "A quicker reload while there is a round left.",
+   "change": {}
   },
   {
    "id": "type-skeleton-grip",
@@ -618,8 +798,19 @@
    "text": "Hits you take shake the aim far less.",
    "change": {
     "accuracy": 8,
-    "mobility": -1,
-    "handling": -2
+    "mobility": -2,
+    "handling": -1
+   }
+  },
+  {
+   "id": "type-chainsaw-grip",
+   "name": "Chainsaw Grip",
+   "slot": "stock",
+   "text": "Steady from the hip and quick. Kicks while aiming.",
+   "change": {
+    "accuracy": 4,
+    "mobility": 6,
+    "handling": 6
    }
   },
   {
@@ -634,13 +825,45 @@
    }
   },
   {
+   "id": "type-heavy-short-stock",
+   "name": "Heavy Short Stock",
+   "slot": "stock",
+   "text": "A little steadier, a little slower.",
+   "change": {
+    "accuracy": 3,
+    "mobility": -2,
+    "handling": -3
+   }
+  },
+  {
+   "id": "type-light-rifle-stock",
+   "name": "Light Rifle Stock",
+   "slot": "stock",
+   "text": "Faster on foot. Takes no rear grip.",
+   "change": {
+    "accuracy": -1,
+    "mobility": 6
+   }
+  },
+  {
+   "id": "type-light-tactical-stock",
+   "name": "Light Tactical Stock",
+   "slot": "stock",
+   "text": "Quicker on foot and to aim, more recoil.",
+   "change": {
+    "accuracy": -5,
+    "mobility": 5,
+    "handling": 4
+   }
+  },
+  {
    "id": "type-no-stock",
    "name": "No Stock",
    "slot": "stock",
    "text": "The quickest choice, with the most recoil while aiming.",
    "change": {
     "accuracy": -9,
-    "mobility": 9,
+    "mobility": 8,
     "handling": 7
    },
    "traits": [
@@ -659,25 +882,35 @@
    }
   },
   {
-   "id": "type-light-tactical-stock",
-   "name": "Light Tactical Stock",
-   "slot": "stock",
-   "text": "Quicker on foot and to aim, more recoil.",
+   "id": "type-hair-trigger",
+   "name": "Hair Trigger",
+   "slot": "trigger-action",
+   "text": "The highest rate of fire, with the least control."
+  },
+  {
+   "id": "type-heavy-trigger",
+   "name": "Heavy Trigger",
+   "slot": "trigger-action",
+   "text": "Steadier and quicker to aim, a lower rate of fire.",
    "change": {
-    "accuracy": -5,
-    "mobility": 5,
-    "handling": 4
+    "handling": 3
    }
   },
   {
-   "id": "type-chainsaw-grip",
-   "name": "Chainsaw Grip",
-   "slot": "stock",
-   "text": "Steady from the hip and quick. Kicks while aiming.",
+   "id": "type-light-trigger",
+   "name": "Light Trigger",
+   "slot": "trigger-action",
+   "text": "A higher rate of fire, less control."
+  },
+  {
+   "id": "type-assault-foregrip",
+   "name": "Assault Foregrip",
+   "slot": "underbarrel",
+   "text": "Steadier from the hip and faster on foot, slower to aim.",
    "change": {
     "accuracy": 4,
-    "mobility": 6,
-    "handling": 6
+    "mobility": 3,
+    "handling": -3
    }
   },
   {
@@ -698,70 +931,6 @@
    "change": {
     "accuracy": 7
    }
-  },
-  {
-   "id": "type-assault-foregrip",
-   "name": "Assault Foregrip",
-   "slot": "underbarrel",
-   "text": "Steadier from the hip and faster on foot, slower to aim.",
-   "change": {
-    "accuracy": 4,
-    "mobility": 3,
-    "handling": -3
-   }
-  },
-  {
-   "id": "type-shotgun-scope",
-   "name": "Shotgun Scope",
-   "slot": "optic",
-   "text": "Zoom and less kick, slower to aim.",
-   "change": {
-    "accuracy": 8,
-    "mobility": -3,
-    "handling": -5
-   },
-   "traits": [
-    "scope"
-   ]
-  },
-  {
-   "id": "type-marksman-scope",
-   "name": "Marksman Scope",
-   "slot": "optic",
-   "text": "Strong zoom, made for marksman and sniper rifles.",
-   "traits": [
-    "scope"
-   ]
-  },
-  {
-   "id": "type-sniper-scope",
-   "name": "Sniper Scope",
-   "slot": "optic",
-   "text": "The strongest zoom, for sniper rifles.",
-   "traits": [
-    "scope"
-   ]
-  },
-  {
-   "id": "type-slug",
-   "name": "Slug",
-   "slot": "ammunition",
-   "text": "One heavy projectile instead of pellets."
-  },
-  {
-   "id": "type-small-magazine",
-   "name": "Small Magazine",
-   "slot": "magazine",
-   "text": "Fewer rounds, but a quicker reload."
-  },
-  {
-   "id": "type-custom-silencer",
-   "name": "Custom Silencer",
-   "slot": "muzzle",
-   "text": "A silencer made for one weapon. What else it does differs.",
-   "traits": [
-    "suppressor"
-   ]
   }
  ],
  "measuredOn": "han-86",
@@ -780,15 +949,15 @@
  "values": {
   "types": {
    "standing": "one-source",
-   "note": "25 kinds do not exist on the Han 86. For 20 of them the change is calculated from other weapons. The other five differ too much from weapon to weapon, or nobody has published enough about them.",
+   "note": "45 kinds do not exist on the Han 86. Theirs is the average of what was calculated for the weapons that have them, or nothing if that differs too much.",
    "sources": [
     {
      "url": "https://codcentral.net/mw4-weapons/m4/",
      "date": "2026-12-19"
     },
     {
-     "url": "https://github.com/toryuengine/mw4-data-analysis",
-     "date": "2026-11-14"
+     "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/m4/stats",
+     "date": "2026-12-15"
     }
    ]
   }

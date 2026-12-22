@@ -1,12 +1,16 @@
 {
  "weapon": "mosin-nagant",
- "asOf": "2026-12-08",
+ "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Only the optics so far. What they change was read on the Han 86.",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
  "sources": [
   {
-   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
-   "date": "2026-12-08"
+   "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/mosin-nagant/stats",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://codcentral.net/mw4-weapons/m4/",
+   "date": "2026-12-19"
   },
   {
    "url": "https://github.com/toryuengine/mw4-data-analysis",
@@ -20,13 +24,62 @@
    "change": {}
   },
   {
-   "id": "iota-d",
-   "level": 68,
-   "change": {}
+   "id": "vlk-rize-40",
+   "level": 15
   },
   {
-   "id": "zlr-type-c",
-   "level": 44,
+   "id": "rvx9-thermo",
+   "level": 48
+  },
+  {
+   "id": "schlager-7x",
+   "level": 34
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "level": 39
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "level": 49
+  },
+  {
+   "id": "gl-k230",
+   "level": 24
+  },
+  {
+   "id": "schlager-dogfight-gi"
+  },
+  {
+   "id": "corio-d51-scope",
+   "level": 37
+  },
+  {
+   "id": "schlager-indigo-rf"
+  },
+  {
+   "id": "gw-lowe-55",
+   "level": 56
+  },
+  {
+   "id": "luca-stormwatch",
+   "level": 53
+  },
+  {
+   "id": "expedite-308-dr2",
+   "level": 60
+  },
+  {
+   "id": "vlk-1940-r-9x",
+   "level": 19
+  },
+  {
+   "id": "cronen-r808",
+   "level": 9
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 23,
    "change": {}
   },
   {
@@ -40,38 +93,13 @@
    "change": {}
   },
   {
-   "id": "vlk-trimmer",
-   "level": 16,
+   "id": "zlr-type-c",
+   "level": 44,
    "change": {}
   },
   {
-   "id": "sz-sre-7",
-   "level": 51,
-   "change": {}
-  },
-  {
-   "id": "fjx-708-pro",
-   "level": 64,
-   "change": {}
-  },
-  {
-   "id": "sz-lonewolf-holo",
-   "level": 67,
-   "change": {}
-  },
-  {
-   "id": "sz-echelon-holo",
-   "level": 54,
-   "change": {}
-  },
-  {
-   "id": "sz-helios-holo",
-   "level": 12,
-   "change": {}
-  },
-  {
-   "id": "kv-corsac-holo",
-   "level": 23,
+   "id": "iota-d",
+   "level": 68,
    "change": {}
   },
   {
@@ -80,91 +108,288 @@
    "change": {}
   },
   {
-   "id": "cronen-r808",
-   "level": 9,
-   "change": {
-    "accuracy": 6,
-    "mobility": -2,
-    "handling": -4
-   }
+   "id": "vlk-trimmer",
+   "level": 16,
+   "change": {}
   },
   {
-   "id": "gl-k230",
-   "level": 24,
-   "change": {
-    "accuracy": 6,
-    "mobility": -2,
-    "handling": -4
-   }
+   "id": "fjx-708-pro",
+   "level": 64,
+   "change": {}
   },
   {
-   "id": "schlager-night-view-pro",
-   "level": 39,
-   "change": {
-    "accuracy": 6,
-    "mobility": -3,
-    "handling": -6
-   }
+   "id": "sz-helios-holo",
+   "level": 12,
+   "change": {}
   },
   {
-   "id": "sz-lonewolf-flip",
-   "level": 49,
-   "change": {
-    "accuracy": 6,
-    "mobility": -2,
-    "handling": -4
-   }
+   "id": "sz-sre-7",
+   "level": 51,
+   "change": {}
   },
   {
-   "id": "schlager-7x",
-   "level": 34,
-   "change": {
-    "accuracy": 9,
-    "mobility": -4,
-    "handling": -8
-   }
+   "id": "sz-echelon-holo",
+   "level": 54,
+   "change": {}
   },
   {
-   "id": "vlk-rize-40",
-   "level": 15,
-   "change": {
-    "accuracy": 9,
-    "mobility": -4,
-    "handling": -4
-   }
-  },
-  {
-   "id": "rvx9-thermo",
-   "level": 48,
-   "change": {
-    "accuracy": 9,
-    "mobility": -4,
-    "handling": -4
-   }
-  },
-  {
-   "id": "gw-lowe-55",
-   "level": 56
-  },
-  {
-   "id": "corio-d51-scope",
-   "level": 37
-  },
-  {
-   "id": "expedite-308-dr2",
-   "level": 60
-  },
-  {
-   "id": "luca-stormwatch",
-   "level": 53
-  },
-  {
-   "id": "vlk-1940-r-9x",
-   "level": 19
+   "id": "sz-lonewolf-holo",
+   "level": 67,
+   "change": {}
   },
   {
    "id": "sz-mn-scout-9x",
    "level": 45
+  },
+  {
+   "id": "exp-r3000-v",
+   "level": 2,
+   "change": {
+    "accuracy": 6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "ds-rkt-90-mosin-nagant",
+   "level": 22,
+   "change": {
+    "accuracy": 1,
+    "handling": -3
+   }
+  },
+  {
+   "id": "ftac-silent-recon-mosin-nagant",
+   "level": 35,
+   "change": {
+    "range": 10,
+    "accuracy": 4,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
+   "id": "770-underbite",
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "330tc2-gridlock-mosin-nagant",
+   "level": 38,
+   "change": {
+    "range": -3,
+    "accuracy": 1
+   }
+  },
+  {
+   "id": "usenko-kd-l2",
+   "level": 65,
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "field-tac-1-4-comp",
+   "level": 11,
+   "change": {
+    "accuracy": 5,
+    "handling": -2
+   }
+  },
+  {
+   "id": "usenko-308-1l",
+   "change": {
+    "accuracy": 3
+   }
+  },
+  {
+   "id": "mosin-s762-barrel",
+   "level": 61,
+   "change": {
+    "range": -8,
+    "accuracy": -1,
+    "mobility": 6,
+    "handling": 6
+   }
+  },
+  {
+   "id": "mosin-k025-barrel",
+   "level": 3,
+   "change": {
+    "range": 13,
+    "accuracy": 2,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
+   "id": "762-dozor-barrel",
+   "level": 42,
+   "change": {
+    "accuracy": -6,
+    "mobility": 9,
+    "handling": 4
+   }
+  },
+  {
+   "id": "sa-lyr-762-barrel",
+   "level": 14,
+   "change": {
+    "accuracy": 11,
+    "mobility": -4,
+    "handling": -2
+   }
+  },
+  {
+   "id": "fss-fireline-grip",
+   "change": {
+    "accuracy": 7,
+    "handling": -4
+   }
+  },
+  {
+   "id": "gw-domi-9",
+   "change": {
+    "accuracy": 7
+   }
+  },
+  {
+   "id": "fss-beargrip",
+   "level": 7,
+   "change": {
+    "accuracy": 6,
+    "mobility": 2,
+    "handling": -3
+   }
+  },
+  {
+   "id": "mire-50-tac-grip",
+   "change": {
+    "accuracy": 5,
+    "mobility": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "fss-tac90-grip",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
+   "id": "aa54-v-3-bipod",
+   "change": {}
+  },
+  {
+   "id": "7-round-mag",
+   "level": 52,
+   "change": {
+    "mobility": -2,
+    "handling": -1
+   }
+  },
+  {
+   "id": "10-round-mag-mosin-nagant",
+   "level": 10,
+   "change": {
+    "mobility": -3,
+    "handling": -1
+   }
+  },
+  {
+   "id": "tv-light-7-bolt",
+   "level": 58
+  },
+  {
+   "id": "mn-bch3-heavy-bolt",
+   "level": 8
+  },
+  {
+   "id": "no-stock-mosin-nagant",
+   "level": 50,
+   "change": {
+    "accuracy": -10,
+    "mobility": 8,
+    "handling": 8
+   }
+  },
+  {
+   "id": "lockwood-eagle-stock",
+   "level": 28,
+   "change": {
+    "accuracy": 6,
+    "handling": -3
+   }
+  },
+  {
+   "id": "usenko-shturm-76",
+   "level": 6,
+   "change": {
+    "accuracy": -3,
+    "handling": 4
+   }
+  },
+  {
+   "id": "mosin-pistol-stock",
+   "level": 31
+  },
+  {
+   "id": "schlager-visiv-5",
+   "change": {
+    "accuracy": 2,
+    "handling": 5
+   }
+  },
+  {
+   "id": "expedite-21-cfr",
+   "change": {
+    "accuracy": -3
+   }
+  },
+  {
+   "id": "xrk-clutch-ls",
+   "change": {
+    "handling": 2
+   }
+  },
+  {
+   "id": "fjx-evr7",
+   "change": {
+    "accuracy": 6,
+    "mobility": 2
+   }
+  },
+  {
+   "id": "7-62x54mmr-armor-piercing",
+   "change": {
+    "damage": 3
+   }
+  },
+  {
+   "id": "7-62x54mmr-high-velocity",
+   "level": 18,
+   "change": {
+    "range": 6
+   }
+  },
+  {
+   "id": "7-62x54mmr-hollow-point",
+   "level": 4,
+   "change": {}
+  },
+  {
+   "id": "7-62x54mmr-frangible",
+   "change": {
+    "damage": -2
+   }
+  },
+  {
+   "id": "7-62x54mmr-overpressured",
+   "change": {
+    "damage": 2
+   }
   }
  ]
 }

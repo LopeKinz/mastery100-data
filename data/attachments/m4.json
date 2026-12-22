@@ -2,19 +2,19 @@
  "weapon": "m4",
  "asOf": "2026-12-19",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there. For the others the gains and losses that the Gunsmith prints were turned into points, and checked with the totals of example builds: a whole build is off by about one point per bar.",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from what the Gunsmith prints under them. Checked with example builds of this weapon: a whole build is off by about one point per bar.",
  "sources": [
   {
    "url": "https://codcentral.net/mw4-weapons/m4/",
    "date": "2026-12-19"
   },
   {
-   "url": "https://github.com/toryuengine/mw4-data-analysis",
-   "date": "2026-11-14"
+   "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/m4/stats",
+   "date": "2026-12-15"
   },
   {
-   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
-   "date": "2026-12-08"
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
   }
  ],
  "attachments": [
@@ -24,133 +24,11 @@
    "change": {}
   },
   {
-   "id": "bruen-thrm-60-optic",
-   "level": 37,
-   "change": {}
-  },
-  {
-   "id": "fss-is300",
-   "change": {
-    "range": 10,
-    "accuracy": 5,
-    "mobility": -4,
-    "handling": -5
-   }
-  },
-  {
-   "id": "zlr-drift-16-5",
-   "change": {
-    "accuracy": -6,
-    "mobility": 9,
-    "handling": 3
-   }
-  },
-  {
-   "id": "18-le-crosswind",
-   "change": {
-    "range": 13,
-    "accuracy": 2,
-    "mobility": -3,
-    "handling": -6
-   }
-  },
-  {
-   "id": "fss-fireline-grip",
-   "change": {
-    "accuracy": 7,
-    "handling": -4
-   }
-  },
-  {
-   "id": "45-round-mag",
-   "change": {
-    "mobility": -2,
-    "handling": -3
-   }
-  },
-  {
-   "id": "60-round-drum",
-   "change": {
-    "mobility": -5,
-    "handling": -6
-   }
-  },
-  {
-   "id": "brace-dx-grip",
-   "change": {
-    "accuracy": 4,
-    "handling": -3
-   }
-  },
-  {
-   "id": "no-stock",
-   "change": {
-    "accuracy": -10,
-    "mobility": 11,
-    "handling": 7
-   }
-  },
-  {
-   "id": "iota-d",
-   "level": 66,
-   "change": {}
-  },
-  {
-   "id": "zlr-type-c",
-   "level": 52,
-   "change": {}
-  },
-  {
-   "id": "sz-prima-4-dot",
-   "level": 33,
-   "change": {}
-  },
-  {
-   "id": "sz-micro-d-3",
-   "level": 43,
-   "change": {}
-  },
-  {
-   "id": "vlk-trimmer",
-   "level": 21,
-   "change": {}
-  },
-  {
-   "id": "sz-sre-7",
-   "level": 15,
-   "change": {}
-  },
-  {
-   "id": "fjx-708-pro",
-   "level": 58,
-   "change": {}
-  },
-  {
-   "id": "sz-lonewolf-holo",
-   "level": 56,
-   "change": {}
-  },
-  {
-   "id": "sz-echelon-holo",
-   "level": 29,
-   "change": {}
-  },
-  {
-   "id": "sz-helios-holo",
-   "level": 19,
-   "change": {}
-  },
-  {
-   "id": "kv-corsac-holo",
-   "level": 69,
-   "change": {}
-  },
-  {
-   "id": "cronen-r808",
-   "level": 70,
+   "id": "corio-bisect",
+   "level": 8,
    "change": {
     "accuracy": 6,
-    "mobility": -2,
+    "mobility": -3,
     "handling": -4
    }
   },
@@ -164,13 +42,18 @@
    }
   },
   {
-   "id": "corio-bisect",
-   "level": 8,
+   "id": "cronen-r808",
+   "level": 70,
    "change": {
     "accuracy": 6,
-    "mobility": -3,
+    "mobility": -2,
     "handling": -4
    }
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "level": 37,
+   "change": {}
   },
   {
    "id": "sz-lonewolf-flip",
@@ -179,15 +62,6 @@
     "accuracy": 6,
     "mobility": -2,
     "handling": -4
-   }
-  },
-  {
-   "id": "schlager-night-view-pro",
-   "level": 63,
-   "change": {
-    "accuracy": 6,
-    "mobility": -3,
-    "handling": -6
    }
   },
   {
@@ -200,8 +74,17 @@
    }
   },
   {
-   "id": "vlk-rize-40",
-   "level": 61,
+   "id": "schlager-night-view-pro",
+   "level": 63,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "rvx9-thermo",
+   "level": 31,
    "change": {
     "accuracy": 9,
     "mobility": -4,
@@ -209,8 +92,8 @@
    }
   },
   {
-   "id": "rvx9-thermo",
-   "level": 31,
+   "id": "vlk-rize-40",
+   "level": 61,
    "change": {
     "accuracy": 9,
     "mobility": -4,
@@ -225,6 +108,61 @@
     "mobility": -2,
     "handling": -6
    }
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 69,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 29,
+   "change": {}
+  },
+  {
+   "id": "sz-prima-4-dot",
+   "level": 33,
+   "change": {}
+  },
+  {
+   "id": "zlr-type-c",
+   "level": 52,
+   "change": {}
+  },
+  {
+   "id": "iota-d",
+   "level": 66,
+   "change": {}
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 19,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 43,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 15,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 21,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 56,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 58,
+   "change": {}
   },
   {
    "id": "schlager-dogfight-gi",
@@ -242,6 +180,37 @@
    }
   },
   {
+   "id": "xrk-mil-tac-suppressor",
+   "change": {
+    "accuracy": 3,
+    "handling": -3
+   }
+  },
+  {
+   "id": "fss-is300",
+   "level": 4,
+   "change": {
+    "range": 10,
+    "accuracy": 5,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
+   "id": "b16-helical",
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "fss-is40",
+   "change": {
+    "range": -3,
+    "accuracy": 2
+   }
+  },
+  {
    "id": "corvus-lvl-40",
    "change": {
     "accuracy": 7,
@@ -256,43 +225,23 @@
    }
   },
   {
-   "id": "fss-is40",
-   "change": {
-    "range": -3,
-    "accuracy": 2
-   }
-  },
-  {
-   "id": "xrk-mil-tac-suppressor",
-   "change": {
-    "accuracy": 3,
-    "handling": -3
-   }
-  },
-  {
-   "id": "b16-helical",
-   "change": {
-    "damage": 6,
-    "range": 2
-   }
-  },
-  {
    "id": "tzl-110-v1",
    "change": {
     "accuracy": 2
    }
   },
   {
-   "id": "11-5-shortline-barrel",
+   "id": "zlr-drift-16-5",
+   "level": 68,
    "change": {
-    "range": -3,
-    "accuracy": -3,
-    "mobility": 7,
-    "handling": 6
+    "accuracy": -6,
+    "mobility": 9,
+    "handling": 3
    }
   },
   {
    "id": "16-highmark-barrel",
+   "level": 18,
    "change": {
     "range": 4,
     "accuracy": 9,
@@ -301,12 +250,58 @@
    }
   },
   {
+   "id": "18-le-crosswind",
+   "level": 32,
+   "change": {
+    "range": 13,
+    "accuracy": 2,
+    "mobility": -3,
+    "handling": -5
+   }
+  },
+  {
+   "id": "11-5-shortline-barrel",
+   "level": 48,
+   "change": {
+    "range": -3,
+    "accuracy": -3,
+    "mobility": 7,
+    "handling": 7
+   }
+  },
+  {
    "id": "ft-cannonade-7",
+   "level": 7,
    "change": {
     "range": -9,
     "accuracy": 1,
     "mobility": 3,
     "handling": 1
+   }
+  },
+  {
+   "id": "fss-fireline-grip",
+   "change": {
+    "accuracy": 7,
+    "handling": -4
+   }
+  },
+  {
+   "id": "fss-beargrip",
+   "change": {
+    "accuracy": 6,
+    "mobility": 2,
+    "handling": -3
+   }
+  },
+  {
+   "id": "aa54-v-3-bipod",
+   "change": {}
+  },
+  {
+   "id": "gw-domi-9",
+   "change": {
+    "accuracy": 7
    }
   },
   {
@@ -324,40 +319,50 @@
    }
   },
   {
-   "id": "gw-domi-9",
-   "change": {
-    "accuracy": 7
-   }
+   "id": "miri-40mm-m4",
+   "level": 30,
+   "change": {}
   },
   {
-   "id": "fss-beargrip",
+   "id": "tv-judicator-m4",
+   "level": 62,
+   "change": {}
+  },
+  {
+   "id": "45-round-mag-m4",
+   "level": 9,
    "change": {
-    "accuracy": 6,
-    "mobility": 2,
+    "mobility": -2,
     "handling": -3
    }
   },
   {
-   "id": "aa54-v-3-bipod",
-   "change": {}
-  },
-  {
-   "id": "miri-40mm",
-   "change": {}
-  },
-  {
-   "id": "tv-judicator",
-   "change": {}
+   "id": "60-round-drum-m4",
+   "level": 39,
+   "change": {
+    "mobility": -5,
+    "handling": -6
+   }
   },
   {
    "id": "zlr-phase-grip",
+   "level": 55,
    "change": {
     "accuracy": -4,
     "handling": 5
    }
   },
   {
+   "id": "brace-dx-grip",
+   "level": 10,
+   "change": {
+    "accuracy": 4,
+    "handling": -3
+   }
+  },
+  {
    "id": "schlager-stb-grip",
+   "level": 22,
    "change": {
     "accuracy": 8,
     "mobility": -1,
@@ -365,21 +370,17 @@
    }
   },
   {
-   "id": "zlr-asp50-stock",
+   "id": "no-stock-m4",
+   "level": 64,
    "change": {
-    "accuracy": -3,
-    "mobility": 8
-   }
-  },
-  {
-   "id": "demo-dozer-stock",
-   "change": {
-    "accuracy": -3,
-    "handling": 3
+    "accuracy": -10,
+    "mobility": 11,
+    "handling": 7
    }
   },
   {
    "id": "demo-hvr2-stock",
+   "level": 6,
    "change": {
     "accuracy": 6,
     "mobility": -1
@@ -387,16 +388,50 @@
   },
   {
    "id": "pf1-fixed-stock",
+   "level": 14,
    "change": {
     "accuracy": 6,
     "handling": -3
    }
   },
   {
+   "id": "demo-dozer-stock",
+   "level": 28,
+   "change": {
+    "accuracy": -3,
+    "handling": 3
+   }
+  },
+  {
+   "id": "zlr-asp50-stock",
+   "level": 44,
+   "change": {
+    "accuracy": -3,
+    "mobility": 8
+   }
+  },
+  {
    "id": "sz-gen-6-peq",
+   "level": 2,
    "change": {
     "accuracy": 1,
-    "handling": 8
+    "handling": 7
+   }
+  },
+  {
+   "id": "expedite-intra-5b",
+   "change": {}
+  },
+  {
+   "id": "corio-odspr",
+   "change": {
+    "accuracy": -1
+   }
+  },
+  {
+   "id": "stovl-irx-6",
+   "change": {
+    "accuracy": 6
    }
   },
   {
@@ -409,23 +444,7 @@
    "id": "bruen-22-lpw",
    "change": {
     "accuracy": 6,
-    "handling": 3
-   }
-  },
-  {
-   "id": "stovl-irx-6",
-   "change": {
-    "accuracy": 6
-   }
-  },
-  {
-   "id": "expedite-intra-5b",
-   "change": {}
-  },
-  {
-   "id": "corio-odspr",
-   "change": {
-    "accuracy": -1
+    "handling": 2
    }
   },
   {
@@ -442,9 +461,10 @@
    }
   },
   {
-   "id": "5-56-nato-frangible",
+   "id": "5-56-nato-overpressured",
+   "level": 3,
    "change": {
-    "damage": -3
+    "damage": 2
    }
   },
   {
@@ -458,9 +478,9 @@
    }
   },
   {
-   "id": "5-56-nato-overpressured",
+   "id": "5-56-nato-frangible",
    "change": {
-    "damage": 2
+    "damage": -3
    }
   }
  ]

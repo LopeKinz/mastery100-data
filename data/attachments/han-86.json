@@ -13,8 +13,8 @@
    "date": "2026-12-19"
   },
   {
-   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
-   "date": "2026-12-08"
+   "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/han-86/stats",
+   "date": "2026-12-15"
   }
  ],
  "attachments": [
@@ -24,71 +24,11 @@
    "change": {}
   },
   {
-   "id": "iota-d",
-   "level": 44,
-   "change": {}
-  },
-  {
-   "id": "zlr-type-c",
-   "level": 27,
-   "change": {}
-  },
-  {
-   "id": "sz-prima-4-dot",
-   "level": 38,
-   "change": {}
-  },
-  {
-   "id": "sz-micro-d-3",
-   "level": 5,
-   "change": {}
-  },
-  {
-   "id": "vlk-trimmer",
-   "level": 33,
-   "change": {}
-  },
-  {
-   "id": "sz-sre-7",
-   "level": 52,
-   "change": {}
-  },
-  {
-   "id": "fjx-708-pro",
-   "level": 66,
-   "change": {}
-  },
-  {
-   "id": "sz-lonewolf-holo",
-   "level": 63,
-   "change": {}
-  },
-  {
-   "id": "sz-echelon-holo",
-   "level": 13,
-   "change": {}
-  },
-  {
-   "id": "sz-helios-holo",
-   "level": 36,
-   "change": {}
-  },
-  {
-   "id": "kv-corsac-holo",
-   "level": 48,
-   "change": {}
-  },
-  {
-   "id": "bruen-thrm-60-optic",
-   "level": 67,
-   "change": {}
-  },
-  {
-   "id": "cronen-r808",
-   "level": 19,
+   "id": "corio-bisect",
+   "level": 26,
    "change": {
     "accuracy": 6,
-    "mobility": -2,
+    "mobility": -3,
     "handling": -4
    }
   },
@@ -102,13 +42,18 @@
    }
   },
   {
-   "id": "corio-bisect",
-   "level": 26,
+   "id": "cronen-r808",
+   "level": 19,
    "change": {
     "accuracy": 6,
-    "mobility": -3,
+    "mobility": -2,
     "handling": -4
    }
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "level": 67,
+   "change": {}
   },
   {
    "id": "sz-lonewolf-flip",
@@ -117,15 +62,6 @@
     "accuracy": 6,
     "mobility": -2,
     "handling": -4
-   }
-  },
-  {
-   "id": "schlager-night-view-pro",
-   "level": 71,
-   "change": {
-    "accuracy": 6,
-    "mobility": -3,
-    "handling": -6
    }
   },
   {
@@ -138,8 +74,17 @@
    }
   },
   {
-   "id": "vlk-rize-40",
-   "level": 12,
+   "id": "schlager-night-view-pro",
+   "level": 71,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "rvx9-thermo",
+   "level": 40,
    "change": {
     "accuracy": 9,
     "mobility": -4,
@@ -147,8 +92,8 @@
    }
   },
   {
-   "id": "rvx9-thermo",
-   "level": 40,
+   "id": "vlk-rize-40",
+   "level": 12,
    "change": {
     "accuracy": 9,
     "mobility": -4,
@@ -165,6 +110,61 @@
    }
   },
   {
+   "id": "kv-corsac-holo",
+   "level": 48,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 13,
+   "change": {}
+  },
+  {
+   "id": "sz-prima-4-dot",
+   "level": 38,
+   "change": {}
+  },
+  {
+   "id": "zlr-type-c",
+   "level": 27,
+   "change": {}
+  },
+  {
+   "id": "iota-d",
+   "level": 44,
+   "change": {}
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 36,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 5,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 52,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 33,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 63,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 66,
+   "change": {}
+  },
+  {
    "id": "schlager-dogfight-gi",
    "change": {
     "accuracy": 9,
@@ -177,27 +177,6 @@
    "change": {
     "accuracy": 6,
     "handling": -2
-   }
-  },
-  {
-   "id": "corvus-lvl-40",
-   "change": {
-    "accuracy": 7,
-    "handling": -2
-   }
-  },
-  {
-   "id": "ftac-dominion",
-   "change": {
-    "accuracy": 8,
-    "handling": -2
-   }
-  },
-  {
-   "id": "fss-is40",
-   "change": {
-    "range": -3,
-    "accuracy": 2
    }
   },
   {
@@ -224,6 +203,27 @@
    }
   },
   {
+   "id": "fss-is40",
+   "change": {
+    "range": -3,
+    "accuracy": 2
+   }
+  },
+  {
+   "id": "corvus-lvl-40",
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "ftac-dominion",
+   "change": {
+    "accuracy": 8,
+    "handling": -2
+   }
+  },
+  {
    "id": "tzl-110-v1",
    "change": {
     "accuracy": 2
@@ -231,6 +231,7 @@
   },
   {
    "id": "hanbit-combat-s-264mm",
+   "level": 39,
    "change": {
     "range": -8,
     "accuracy": -1,
@@ -239,24 +240,8 @@
    }
   },
   {
-   "id": "sa-k556-16",
-   "change": {
-    "accuracy": -7,
-    "mobility": 8,
-    "handling": 3
-   }
-  },
-  {
-   "id": "sa-h86-465mm",
-   "change": {
-    "range": 12,
-    "accuracy": 2,
-    "mobility": -4,
-    "handling": -5
-   }
-  },
-  {
    "id": "hanbit-rk8-406mm",
+   "level": 7,
    "change": {
     "range": 3,
     "accuracy": 9,
@@ -266,6 +251,7 @@
   },
   {
    "id": "hanbit-lightning-7-465mm",
+   "level": 18,
    "change": {
     "range": 10,
     "accuracy": 6,
@@ -274,7 +260,27 @@
    }
   },
   {
+   "id": "sa-h86-465mm",
+   "level": 68,
+   "change": {
+    "range": 12,
+    "accuracy": 2,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
+   "id": "sa-k556-16",
+   "level": 21,
+   "change": {
+    "accuracy": -7,
+    "mobility": 8,
+    "handling": 3
+   }
+  },
+  {
    "id": "han-86-silenced-413mm",
+   "level": 57,
    "change": {
     "range": 7,
     "accuracy": 5,
@@ -286,20 +292,6 @@
    "change": {
     "accuracy": 7,
     "handling": -4
-   }
-  },
-  {
-   "id": "fss-tac90-grip",
-   "change": {
-    "accuracy": 6
-   }
-  },
-  {
-   "id": "mire-50-tac-grip",
-   "change": {
-    "accuracy": 5,
-    "mobility": 3,
-    "handling": -2
    }
   },
   {
@@ -317,39 +309,54 @@
    }
   },
   {
+   "id": "mire-50-tac-grip",
+   "change": {
+    "accuracy": 5,
+    "mobility": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "fss-tac90-grip",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
    "id": "aa54-v-3-bipod",
    "change": {}
   },
   {
    "id": "miri-40mm",
+   "level": 28,
    "change": {}
   },
   {
    "id": "tv-judicator",
+   "level": 9,
    "change": {}
   },
   {
    "id": "45-round-mag",
+   "level": 53,
    "change": {
     "accuracy": 1,
     "mobility": -3,
     "handling": -3
-   },
-   "rounds": 45,
-   "reserve": 135
+   }
   },
   {
    "id": "60-round-drum",
+   "level": 10,
    "change": {
     "accuracy": 1,
     "mobility": -5,
     "handling": -4
-   },
-   "rounds": 60,
-   "reserve": 120
+   }
   },
   {
    "id": "xrk-justice-ii-grip",
+   "level": 14,
    "change": {
     "accuracy": -2,
     "handling": 3
@@ -357,6 +364,7 @@
   },
   {
    "id": "hanbit-h86-grip",
+   "level": 34,
    "change": {
     "accuracy": 5,
     "handling": -2
@@ -364,33 +372,38 @@
   },
   {
    "id": "ftac-griplord-80",
+   "level": 2,
    "change": {
     "accuracy": 4
    }
   },
   {
    "id": "meiko-l9p-fold",
+   "level": 46,
    "change": {
     "accuracy": -3,
     "mobility": 7
    }
   },
   {
-   "id": "fr4-retractable-stock",
-   "change": {
-    "accuracy": -3,
-    "handling": 4
-   }
-  },
-  {
    "id": "xrk-firewrath-stock",
+   "level": 30,
    "change": {
     "accuracy": 6,
     "mobility": -1
    }
   },
   {
+   "id": "fr4-retractable-stock",
+   "level": 4,
+   "change": {
+    "accuracy": -3,
+    "handling": 4
+   }
+  },
+  {
    "id": "exp-umbral-pro-7",
+   "level": 61,
    "change": {
     "accuracy": 5,
     "handling": -3
@@ -401,25 +414,6 @@
    "change": {
     "accuracy": 2,
     "handling": 5
-   }
-  },
-  {
-   "id": "xrk-clutch-ls",
-   "change": {
-    "handling": 2
-   }
-  },
-  {
-   "id": "qfl-s4-5",
-   "change": {
-    "accuracy": 7,
-    "handling": 2
-   }
-  },
-  {
-   "id": "pulse-mw-laser",
-   "change": {
-    "accuracy": 4
    }
   },
   {
@@ -435,7 +429,28 @@
    }
   },
   {
+   "id": "pulse-mw-laser",
+   "change": {
+    "accuracy": 4
+   }
+  },
+  {
+   "id": "xrk-clutch-ls",
+   "level": 3,
+   "change": {
+    "handling": 2
+   }
+  },
+  {
+   "id": "qfl-s4-5",
+   "change": {
+    "accuracy": 7,
+    "handling": 2
+   }
+  },
+  {
    "id": "fjx-evr7",
+   "level": 11,
    "change": {
     "accuracy": 6,
     "mobility": 2
@@ -448,9 +463,9 @@
    }
   },
   {
-   "id": "5-56-nato-frangible",
+   "id": "5-56-nato-high-velocity",
    "change": {
-    "damage": -3
+    "range": 6
    }
   },
   {
@@ -458,9 +473,10 @@
    "change": {}
   },
   {
-   "id": "5-56-nato-high-velocity",
+   "id": "5-56-nato-frangible",
+   "level": 8,
    "change": {
-    "range": 6
+    "damage": -3
    }
   },
   {

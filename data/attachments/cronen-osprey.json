@@ -2,19 +2,19 @@
  "weapon": "cronen-osprey",
  "asOf": "2026-12-19",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there. For the others the gains and losses that the Gunsmith prints were turned into points, and checked with the totals of example builds: a whole build is off by about one point per bar.",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from what the Gunsmith prints under them. Checked with example builds of this weapon: a whole build is off by about one point per bar.",
  "sources": [
   {
    "url": "https://codcentral.net/mw4-weapons/cronen-osprey/",
    "date": "2026-12-19"
   },
   {
-   "url": "https://github.com/toryuengine/mw4-data-analysis",
-   "date": "2026-11-14"
+   "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/cronen-osprey/stats",
+   "date": "2026-12-15"
   },
   {
-   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
-   "date": "2026-12-08"
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
   }
  ],
  "attachments": [
@@ -24,132 +24,10 @@
    "change": {}
   },
   {
-   "id": "ftac-dominion",
-   "change": {
-    "accuracy": 8,
-    "handling": -2
-   }
-  },
-  {
-   "id": "fss-is300",
-   "change": {
-    "range": 10,
-    "accuracy": 5,
-    "mobility": -4,
-    "handling": -5
-   }
-  },
-  {
-   "id": "gkl-700-14",
-   "change": {
-    "accuracy": -7,
-    "mobility": 8,
-    "handling": 2
-   }
-  },
-  {
-   "id": "io-556-tac-18",
-   "change": {
-    "range": 13,
-    "accuracy": 2,
-    "mobility": -4,
-    "handling": -7
-   }
-  },
-  {
-   "id": "fss-fireline-grip",
-   "change": {
-    "accuracy": 7,
-    "handling": -4
-   }
-  },
-  {
-   "id": "60-round-mag",
-   "change": {
-    "mobility": -4,
-    "handling": -3
-   }
-  },
-  {
-   "id": "100-round-drum",
-   "change": {
-    "mobility": -7,
-    "handling": -13
-   }
-  },
-  {
-   "id": "a56-stout",
-   "change": {
-    "accuracy": 5,
-    "handling": -2
-   }
-  },
-  {
-   "id": "iota-d",
-   "level": 18,
-   "change": {}
-  },
-  {
-   "id": "zlr-type-c",
-   "level": 43,
-   "change": {}
-  },
-  {
-   "id": "sz-prima-4-dot",
-   "level": 63,
-   "change": {}
-  },
-  {
-   "id": "sz-micro-d-3",
-   "level": 57,
-   "change": {}
-  },
-  {
-   "id": "vlk-trimmer",
-   "level": 39,
-   "change": {}
-  },
-  {
-   "id": "sz-sre-7",
-   "level": 10,
-   "change": {}
-  },
-  {
-   "id": "fjx-708-pro",
-   "level": 70,
-   "change": {}
-  },
-  {
-   "id": "sz-lonewolf-holo",
-   "level": 68,
-   "change": {}
-  },
-  {
-   "id": "sz-echelon-holo",
-   "level": 35,
-   "change": {}
-  },
-  {
-   "id": "sz-helios-holo",
-   "level": 50,
-   "change": {}
-  },
-  {
-   "id": "kv-corsac-holo",
-   "level": 21,
-   "change": {}
-  },
-  {
-   "id": "bruen-thrm-60-optic",
-   "level": 29,
-   "change": {}
-  },
-  {
-   "id": "cronen-r808",
-   "level": 48,
+   "id": "corio-bisect",
    "change": {
     "accuracy": 6,
-    "mobility": -2,
+    "mobility": -3,
     "handling": -4
    }
   },
@@ -163,15 +41,8 @@
    }
   },
   {
-   "id": "corio-bisect",
-   "change": {
-    "accuracy": 6,
-    "mobility": -3,
-    "handling": -4
-   }
-  },
-  {
-   "id": "sz-lonewolf-flip",
+   "id": "cronen-r808",
+   "level": 48,
    "change": {
     "accuracy": 6,
     "mobility": -2,
@@ -179,12 +50,16 @@
    }
   },
   {
-   "id": "schlager-night-view-pro",
-   "level": 12,
+   "id": "bruen-thrm-60-optic",
+   "level": 29,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-flip",
    "change": {
     "accuracy": 6,
-    "mobility": -3,
-    "handling": -6
+    "mobility": -2,
+    "handling": -4
    }
   },
   {
@@ -197,8 +72,17 @@
    }
   },
   {
-   "id": "vlk-rize-40",
-   "level": 25,
+   "id": "schlager-night-view-pro",
+   "level": 12,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "rvx9-thermo",
+   "level": 54,
    "change": {
     "accuracy": 9,
     "mobility": -4,
@@ -206,8 +90,8 @@
    }
   },
   {
-   "id": "rvx9-thermo",
-   "level": 54,
+   "id": "vlk-rize-40",
+   "level": 25,
    "change": {
     "accuracy": 9,
     "mobility": -4,
@@ -222,6 +106,61 @@
     "mobility": -2,
     "handling": -6
    }
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 21,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 35,
+   "change": {}
+  },
+  {
+   "id": "sz-prima-4-dot",
+   "level": 63,
+   "change": {}
+  },
+  {
+   "id": "zlr-type-c",
+   "level": 43,
+   "change": {}
+  },
+  {
+   "id": "iota-d",
+   "level": 18,
+   "change": {}
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 50,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 57,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 10,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 39,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 68,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 70,
+   "change": {}
   },
   {
    "id": "schlager-dogfight-gi",
@@ -239,17 +178,41 @@
    }
   },
   {
+   "id": "tzl-110-v1",
+   "change": {
+    "accuracy": 2
+   }
+  },
+  {
+   "id": "fss-is300",
+   "change": {
+    "range": 10,
+    "accuracy": 5,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
    "id": "corvus-lvl-40",
+   "level": 11,
    "change": {
     "accuracy": 7,
     "handling": -2
    }
   },
   {
-   "id": "fss-is40",
+   "id": "b16-helical",
+   "level": 4,
    "change": {
-    "range": -3,
-    "accuracy": 2
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "ftac-dominion",
+   "change": {
+    "accuracy": 8,
+    "handling": -2
    }
   },
   {
@@ -260,20 +223,15 @@
    }
   },
   {
-   "id": "b16-helical",
+   "id": "fss-is40",
    "change": {
-    "damage": 6,
-    "range": 2
-   }
-  },
-  {
-   "id": "tzl-110-v1",
-   "change": {
+    "range": -3,
     "accuracy": 2
    }
   },
   {
    "id": "rg5-hark-10",
+   "level": 52,
    "change": {
     "range": -11,
     "accuracy": 3,
@@ -282,17 +240,29 @@
    }
   },
   {
-   "id": "fss-tac90-grip",
+   "id": "io-556-tac-18",
+   "level": 30,
    "change": {
-    "accuracy": 6
+    "range": 13,
+    "accuracy": 2,
+    "mobility": -4,
+    "handling": -6
    }
   },
   {
-   "id": "mire-50-tac-grip",
+   "id": "gkl-700-14",
+   "level": 5,
    "change": {
-    "accuracy": 5,
-    "mobility": 3,
-    "handling": -2
+    "accuracy": -7,
+    "mobility": 8,
+    "handling": 2
+   }
+  },
+  {
+   "id": "fss-fireline-grip",
+   "change": {
+    "accuracy": 7,
+    "handling": -4
    }
   },
   {
@@ -310,25 +280,68 @@
    }
   },
   {
+   "id": "mire-50-tac-grip",
+   "change": {
+    "accuracy": 5,
+    "mobility": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "fss-tac90-grip",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
    "id": "aa54-v-3-bipod",
+   "level": 7,
    "change": {}
   },
   {
-   "id": "miri-40mm",
+   "id": "miri-40mm-cronen-osprey",
+   "level": 28,
    "change": {}
   },
   {
-   "id": "tv-judicator",
+   "id": "tv-judicator-cronen-osprey",
+   "level": 47,
    "change": {}
+  },
+  {
+   "id": "60-round-mag",
+   "level": 9,
+   "change": {
+    "mobility": -4,
+    "handling": -3
+   }
+  },
+  {
+   "id": "100-round-drum-cronen-osprey",
+   "level": 45,
+   "change": {
+    "mobility": -7,
+    "handling": -14
+   }
   },
   {
    "id": "cronen-56",
+   "level": 60,
    "change": {
     "accuracy": 5
    }
   },
   {
+   "id": "a56-stout",
+   "level": 16,
+   "change": {
+    "accuracy": 5,
+    "handling": -3
+   }
+  },
+  {
    "id": "cronen-shear-56",
+   "level": 3,
    "change": {
     "accuracy": -4,
     "handling": 7
@@ -336,27 +349,31 @@
   },
   {
    "id": "fade-tac-9l",
+   "level": 38,
    "change": {
     "accuracy": -2,
     "mobility": 5
    }
   },
   {
-   "id": "span-10-stock",
-   "change": {
-    "accuracy": -3,
-    "handling": 3
-   }
-  },
-  {
    "id": "ft-stalwart-mk2",
+   "level": 23,
    "change": {
     "accuracy": 6,
     "mobility": -1
    }
   },
   {
+   "id": "span-10-stock",
+   "level": 8,
+   "change": {
+    "accuracy": -3,
+    "handling": 3
+   }
+  },
+  {
    "id": "xr-9-tac-v2",
+   "level": 67,
    "change": {
     "accuracy": 6,
     "handling": -3
@@ -367,6 +384,22 @@
    "change": {
     "accuracy": 2,
     "handling": 8
+   }
+  },
+  {
+   "id": "expedite-intra-5b",
+   "change": {}
+  },
+  {
+   "id": "corio-odspr",
+   "change": {
+    "accuracy": -1
+   }
+  },
+  {
+   "id": "stovl-irx-6",
+   "change": {
+    "accuracy": 6
    }
   },
   {
@@ -383,23 +416,8 @@
    }
   },
   {
-   "id": "stovl-irx-6",
-   "change": {
-    "accuracy": 6
-   }
-  },
-  {
-   "id": "expedite-intra-5b",
-   "change": {}
-  },
-  {
-   "id": "corio-odspr",
-   "change": {
-    "accuracy": -1
-   }
-  },
-  {
    "id": "corio-4dv-3",
+   "level": 2,
    "change": {
     "accuracy": 4,
     "mobility": 2
@@ -412,19 +430,20 @@
    }
   },
   {
-   "id": "5-56-nato-frangible",
+   "id": "5-56-nato-high-velocity",
    "change": {
-    "damage": -3
+    "range": 6
    }
   },
   {
    "id": "5-56-nato-hollow-point",
+   "level": 6,
    "change": {}
   },
   {
-   "id": "5-56-nato-high-velocity",
+   "id": "5-56-nato-frangible",
    "change": {
-    "range": 6
+    "damage": -3
    }
   },
   {

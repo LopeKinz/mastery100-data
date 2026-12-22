@@ -17,7 +17,7 @@ LOADED = {"raw.githubusercontent.com", "clan.steamstatic.com"}
 # Pages that may be named as a source. Shops that sell levels or camos never are, and nobody links to them.
 LINKED = {
     "www.callofduty.com", "support.activision.com", "store.steampowered.com", "steamcommunity.com", "trello.com", "callofdutyleague.com", "x.com", "www.youtube.com",
-    "github.com", "codmunity.gg", "codcentral.net", "gamerant.com", "www.gamerfuzion.com", "mw4.gg", "gamesatlas.com", "www.gamesatlas.com", "www.breakingpoint.gg", "breakingpoint.gg",
+    "github.com", "codmunity.gg", "codcentral.net", "gamerant.com", "www.gamerfuzion.com", "mw4.gg", "gamesatlas.com", "www.gamesatlas.com", "ggranked.com", "www.breakingpoint.gg", "breakingpoint.gg",
     "docs.google.com", "rankkd.com", "www.rankkd.com", "hub.eeht.ch", "conquestcapped.com", "www.conquestcapped.com", "www.pcgamesn.com", "www.dexerto.com", "game8.co", "callofduty.fandom.com",
     "wzstats.gg", "wzhub.gg", "senseos.gg", "metaradar.gg", "codexhq.gg", "bestloadout.com", "www.2ndshift.gg", "happygamer.com", "www.theclick.gg", "twistedvoxel.com",
     "gaminghq.eu", "patchbot.io", "www.gamesradar.com", "dotesports.com", "www.charlieintel.com", "insider-gaming.com", "news.xbox.com", "truegamedata.com",
@@ -49,7 +49,7 @@ SCHEMA = {
     "Hint": "mode:str text:str",
     "Kind": FACT + "id:str name:str counts:str* not:str* modes:Hint* tips:str* equip:str?",
     "Kinds": "kinds:Kind*",
-    "Attachment": FACT + "id:str name:str slot:str type:str? traits:str*? text:str? pros:str* cons:str* picture:Picture?",
+    "Attachment": FACT + "id:str name:str slot:str type:str? traits:str*? blocks:str*? needs:str*? text:str? pros:str* cons:str* picture:Picture?",
     "Attachments": "attachments:Attachment*",
     "Fit": "id:str level:int? change:Stats? fireRate:int? rounds:int? reserve:int? details:Detail*?",
     "Fits": "weapon:str asOf:str standing:str note:str? sources:Source* attachments:Fit*",
@@ -287,6 +287,9 @@ for a in (files.get("attachments.json") or {"attachments": []})["attachments"]:
     pool[a["id"]] = a
     unique(f"attachment-{a['id']}", w); fact(a, w); picture(a.get("picture"), w); known(a["slot"], SLOTS, f"{w}.slot")
     for t in a.get("traits") or []: known(t, TRAITS, f"{w}.traits")
+    for b in a.get("blocks") or []: known(b, SLOTS | TRAITS, f"{w}.blocks")
+for a in pool.values():
+    for n in a.get("needs") or []: known(n, pool, f"attachments.json:{a['id']}.needs")
 types = files.get("types.json")
 if types:
     fact(types, "types.json"); known(types["measuredOn"], weapons, "types.json.measuredOn")

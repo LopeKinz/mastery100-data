@@ -1,12 +1,16 @@
 {
  "weapon": "sang-9mm",
- "asOf": "2026-12-08",
+ "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Only the optics so far. What they change was read on the Han 86.",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
  "sources": [
   {
-   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
-   "date": "2026-12-08"
+   "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/sang-9mm/stats",
+   "date": "2026-12-15"
+  },
+  {
+   "url": "https://codcentral.net/mw4-weapons/m4/",
+   "date": "2026-12-19"
   },
   {
    "url": "https://github.com/toryuengine/mw4-data-analysis",
@@ -28,6 +32,224 @@
    "id": "z-dot-9",
    "level": 8,
    "change": {}
+  },
+  {
+   "id": "nil-p-40-comp",
+   "level": 32,
+   "change": {
+    "accuracy": 6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "expedite-drill-l4-sang-9mm",
+   "level": 24,
+   "change": {
+    "accuracy": 2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "sfo-proto-33-sang-9mm",
+   "level": 37,
+   "change": {
+    "range": 10,
+    "accuracy": 4,
+    "mobility": -4,
+    "handling": -6
+   }
+  },
+  {
+   "id": "xrk-savage-40",
+   "level": 19,
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "ftac-lonestar",
+   "level": 2,
+   "change": {
+    "range": -6,
+    "accuracy": 1
+   }
+  },
+  {
+   "id": "chevron-90-comp",
+   "level": 10,
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "bal-xc-gen-0",
+   "level": 16,
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "p45-flash-m",
+   "level": 14,
+   "change": {
+    "accuracy": 3
+   }
+  },
+  {
+   "id": "hanbit-sk-elite-9",
+   "level": 29,
+   "change": {
+    "accuracy": -6,
+    "mobility": 8,
+    "handling": 4
+   }
+  },
+  {
+   "id": "tt-cp-9mm-barrel",
+   "level": 6,
+   "change": {
+    "range": 13,
+    "accuracy": 2,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "xrk-vantage-barrel",
+   "level": 15,
+   "change": {
+    "range": 3,
+    "accuracy": 10,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
+   "id": "17-round-mag",
+   "level": 5,
+   "change": {
+    "mobility": -1,
+    "handling": -2
+   }
+  },
+  {
+   "id": "24-round-mag",
+   "level": 26,
+   "change": {
+    "mobility": -3,
+    "handling": -4
+   }
+  },
+  {
+   "id": "akimbo",
+   "level": 20,
+   "change": {
+    "handling": -9
+   }
+  },
+  {
+   "id": "xrk-m-line-grip",
+   "level": 11,
+   "change": {
+    "accuracy": -3,
+    "handling": 3
+   }
+  },
+  {
+   "id": "sakin-b7-assault",
+   "level": 22,
+   "change": {
+    "accuracy": 4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "sang-wood-grip",
+   "level": 3,
+   "change": {
+    "accuracy": 5
+   }
+  },
+  {
+   "id": "dcr-78-laser",
+   "level": 4,
+   "change": {
+    "accuracy": 2,
+    "handling": 6
+   }
+  },
+  {
+   "id": "sz-dp1-laser",
+   "level": 30,
+   "change": {
+    "accuracy": 5
+   }
+  },
+  {
+   "id": "sz-dp5-laser",
+   "level": 36,
+   "change": {
+    "accuracy": 7,
+    "handling": 2
+   }
+  },
+  {
+   "id": "dcr-80-laser",
+   "level": 13,
+   "change": {
+    "handling": 3
+   }
+  },
+  {
+   "id": "hanbit-2ba-00",
+   "level": 17,
+   "change": {
+    "accuracy": 5,
+    "mobility": 2
+   }
+  },
+  {
+   "id": "9mm-parabellum-frangible",
+   "change": {
+    "damage": -3
+   }
+  },
+  {
+   "id": "9mm-parabellum-high-velocity",
+   "level": 33,
+   "change": {
+    "range": 6
+   }
+  },
+  {
+   "id": "9mm-parabellum-hollow-point",
+   "level": 7,
+   "change": {}
+  },
+  {
+   "id": "9mm-parabellum-overpressured",
+   "level": 18,
+   "change": {
+    "damage": 4
+   }
+  },
+  {
+   "id": "sang-insta-f-trigger",
+   "level": 28
+  },
+  {
+   "id": "xrk-sideswipe",
+   "level": 34
+  },
+  {
+   "id": "sang-highmatch",
+   "level": 9,
+   "change": {
+    "handling": 3
+   }
   }
  ]
 }
