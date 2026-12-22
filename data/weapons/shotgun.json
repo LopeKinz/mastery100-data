@@ -1,0 +1,402 @@
+{
+ "class": "shotgun",
+ "weapons": [
+  {
+   "id": "rezi-12",
+   "name": "Rezi 12",
+   "season": 0,
+   "unlockLevel": 4,
+   "maxLevel": 60,
+   "rounds": 6,
+   "reserve": 24,
+   "fireRate": 150,
+   "slots": [
+    "optic",
+    "bolt",
+    "muzzle",
+    "guard",
+    "barrel",
+    "underbarrel",
+    "rear-grip",
+    "comb",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/7a547742f3a1f4371fc84a962d644bfa782b36c1.jpg",
+    "crop": [
+     191,
+     180,
+     1551,
+     355
+    ]
+   },
+   "apex": [
+    {
+     "id": "rezi-12-enforcer",
+     "name": "Rezi 12 Enforcer",
+     "text": "Pump action with explosive slugs, for more range.",
+     "fireRate": 74,
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/7a547742f3a1f4371fc84a962d644bfa782b36c1.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     },
+     "blocks": []
+    }
+   ],
+   "military": [
+    11,
+    18,
+    26,
+    30,
+    38,
+    42,
+    47,
+    54
+   ],
+   "special": [
+    {
+     "id": "struck-oil",
+     "name": "Struck Oil",
+     "level": 22,
+     "task": {
+      "kind": "point-blank",
+      "amount": 20,
+      "text": "Get 20 point blank kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "brushstroke",
+     "name": "Brushstroke",
+     "level": 42,
+     "task": {
+      "kind": "longshot",
+      "amount": 10,
+      "text": "Get 10 longshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "white-pine",
+     "name": "White Pine",
+     "level": 23,
+     "task": {
+      "kind": "jumping",
+      "amount": 40,
+      "text": "Get 40 kills while jumping"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "warlord",
+   "name": "Warlord",
+   "season": 0,
+   "unlockLevel": 32,
+   "maxLevel": 60,
+   "rounds": 14,
+   "reserve": 42,
+   "fireRate": 105,
+   "slots": [
+    "optic",
+    "bolt",
+    "muzzle",
+    "barrel",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/3e5840dfb7074fc90818077d907eb6213d1f4315.jpg",
+    "crop": [
+     246,
+     112,
+     1467,
+     523
+    ]
+   },
+   "apex": [
+    {
+     "id": "warlord-lumen",
+     "name": "Warlord Lumen",
+     "text": "A strobe light that blinds enemies as soon as you aim. It has to recharge.",
+     "blocks": [
+      "optic",
+      "laser"
+     ],
+     "fireRate": 100,
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/3e5840dfb7074fc90818077d907eb6213d1f4315.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    13,
+    19,
+    25,
+    30,
+    37,
+    43,
+    49,
+    55
+   ],
+   "special": [
+    {
+     "id": "redshift",
+     "name": "Redshift",
+     "level": 21,
+     "task": {
+      "kind": "moving",
+      "amount": 20,
+      "text": "Get 20 kills while moving"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "corrupted-clay",
+     "name": "Corrupted Clay",
+     "level": 41,
+     "task": {
+      "kind": "double-kill",
+      "amount": 10,
+      "text": "Get 10 double kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "magma-ire",
+     "name": "Magma Ire",
+     "level": 60,
+     "task": {
+      "kind": "prone",
+      "amount": 50,
+      "text": "Get 50 kills while prone"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "jak-12",
+   "name": "JAK 12",
+   "season": 1,
+   "unlockText": "War on Christmas event pass (free)",
+   "maxLevel": 60,
+   "rounds": 8,
+   "reserve": 16,
+   "fireRate": 323,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/ee6adebf2fe6d5fc568039cf116d149be140b1d8.jpg",
+    "crop": [
+     700,
+     110,
+     1180,
+     590
+    ]
+   },
+   "apex": [
+    {
+     "id": "jak-barrage",
+     "name": "JAK Barrage",
+     "text": "Fires a salvo of explosives that stick to walls and enemies.",
+     "blocks": [
+      "laser"
+     ],
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/ee6adebf2fe6d5fc568039cf116d149be140b1d8.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    10,
+    17,
+    24,
+    31,
+    38,
+    44,
+    51,
+    57
+   ],
+   "special": [
+    {
+     "id": "landfall",
+     "name": "Landfall",
+     "level": 13,
+     "task": {
+      "kind": "jumping",
+      "amount": 20,
+      "text": "Get 20 kills while jumping"
+     },
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "id": "high-woods",
+     "name": "High Woods",
+     "level": 22,
+     "task": {
+      "kind": "stationary",
+      "amount": 30,
+      "text": "Get 30 kills while standing still"
+     },
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "id": "lowtac",
+     "name": "Lowtac",
+     "level": 31,
+     "task": {
+      "kind": "sliding",
+      "amount": 50,
+      "text": "Get 50 kills while sliding"
+     },
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "date": "2026-12-01"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

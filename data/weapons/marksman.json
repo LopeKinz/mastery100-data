@@ -1,0 +1,404 @@
+{
+ "class": "marksman",
+ "weapons": [
+  {
+   "id": "mar-9",
+   "name": "MAR-9",
+   "season": 0,
+   "unlockLevel": 4,
+   "maxLevel": 73,
+   "rounds": 20,
+   "reserve": 60,
+   "fireRate": 315,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "trigger-action",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/6b2a34dd5f2c6d76a3b5cef70cef2a44bf2eac96.jpg",
+    "crop": [
+     238,
+     141,
+     1454,
+     414
+    ]
+   },
+   "apex": [
+    {
+     "id": "mar-9-auto",
+     "name": "MAR-9 Auto",
+     "text": "Makes the MAR-9 fully automatic.",
+     "blocks": [
+      "trigger-action"
+     ],
+     "fireRate": 606,
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/6b2a34dd5f2c6d76a3b5cef70cef2a44bf2eac96.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    10,
+    19,
+    29,
+    38,
+    45,
+    52,
+    58,
+    69
+   ],
+   "special": [
+    {
+     "id": "mangrove",
+     "name": "Mangrove",
+     "level": 26,
+     "task": {
+      "kind": "mounted",
+      "amount": 20,
+      "text": "Get 20 kills while mounted"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "fungal-grid",
+     "name": "Fungal Grid",
+     "level": 49,
+     "task": {
+      "kind": "crouched",
+      "amount": 25,
+      "text": "Get 25 kills while crouched"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "white",
+     "name": "White",
+     "level": 44,
+     "task": {
+      "kind": "longshot",
+      "amount": 30,
+      "text": "Get 30 longshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "oris-8-6",
+   "name": "Oris 8.6",
+   "season": 0,
+   "unlockLevel": 11,
+   "maxLevel": 70,
+   "rounds": 10,
+   "reserve": 30,
+   "fireRate": 89,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "bolt",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/4b3b1a93498a17cbb03a31d00d2ea80cd801265e.jpg",
+    "crop": [
+     217,
+     151,
+     1521,
+     403
+    ]
+   },
+   "apex": [
+    {
+     "id": "oris-8-6-razor",
+     "name": "Oris 8.6 Razor",
+     "text": "Holds up to three throwing knives on the receiver.",
+     "blocks": [
+      "underbarrel"
+     ],
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/4b3b1a93498a17cbb03a31d00d2ea80cd801265e.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    11,
+    18,
+    27,
+    33,
+    42,
+    49,
+    55,
+    61
+   ],
+   "special": [
+    {
+     "id": "hibiscus",
+     "name": "Hibiscus",
+     "level": 27,
+     "task": {
+      "kind": "quickscope",
+      "amount": 10,
+      "text": "Get 10 quickscope kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "fire-topo",
+     "name": "Fire Topo",
+     "level": 49,
+     "task": {
+      "kind": "double-kill",
+      "amount": 20,
+      "text": "Get 20 double kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "deep-space",
+     "name": "Deep Space",
+     "level": 38,
+     "task": {
+      "kind": "without-dying",
+      "amount": 15,
+      "each": 3,
+      "text": "Get 3 kills without dying, 15 times"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mosin-nagant",
+   "name": "Mosin-Nagant",
+   "season": 0,
+   "unlockLevel": 36,
+   "maxLevel": 69,
+   "rounds": 5,
+   "reserve": 15,
+   "fireRate": 44,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "bolt",
+    "underbarrel",
+    "magazine",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/6cc1f7d8b93a1f5d5b2d605ca448584df4f3968c.jpg",
+    "crop": [
+     197,
+     229,
+     1536,
+     262
+    ]
+   },
+   "apex": [
+    {
+     "id": "mosin-harpoon",
+     "name": "Mosin Harpoon",
+     "text": "A bayonet with more reach that you can shoot and pick up again.",
+     "blocks": [
+      "barrel",
+      "muzzle"
+     ],
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/6cc1f7d8b93a1f5d5b2d605ca448584df4f3968c.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    10,
+    17,
+    25,
+    31,
+    38,
+    47,
+    55,
+    61
+   ],
+   "special": [
+    {
+     "id": "ice-sheer",
+     "name": "Ice Sheer",
+     "level": 25,
+     "task": {
+      "kind": "headshot",
+      "amount": 25,
+      "text": "Get 25 headshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "fractal-snow",
+     "name": "Fractal Snow",
+     "level": 47,
+     "task": {
+      "kind": "without-reloading",
+      "amount": 10,
+      "each": 2,
+      "text": "Get 2 kills without reloading, 10 times"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "sticker-shock",
+     "name": "Sticker Shock",
+     "level": 38,
+     "task": {
+      "kind": "focused",
+      "amount": 100,
+      "text": "Get 100 kills while focused"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "events": [
+  {
+   "id": "war-on-christmas",
+   "name": "War on Christmas",
+   "start": {
+    "date": "2026-12-02",
+    "time": "09:00",
+    "zone": "America/Los_Angeles",
+    "standing": "official"
+   },
+   "end": {
+    "date": "2027-01-05",
+    "time": "09:00",
+    "zone": "America/Los_Angeles",
+    "standing": "two-sources",
+    "note": "Read off the timer in the game by two sites. Activision has not named an end."
+   },
+   "text": "Event pass that fills with XP from every mode. The free track holds two weapons and an Apex attachment for the M4.",
+   "counts": "xp",
+   "rewards": [
+    "ZLR Talonhawk (melee weapon)",
+    "M16 Burst (Apex attachment for the M4)",
+    "JAK 12 (shotgun)",
+    "Black Coal (operator skin)",
+    "1-hour Double XP token"
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "date": "2026-12-01"
+    }
+   ],
+   "values": {
+    "end": {
+     "standing": "two-sources",
+     "note": "Read off the timer in the game by two sites. Activision has not named an end.",
+     "sources": [
+      {
+       "url": "https://codcentral.net/blog/mw4-season-2/",
+       "date": "2026-12-21"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-war-on-christmas-event-rewards-challenges-how-to-complete/",
+       "date": "2026-12-02"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "resolution-kill",
+   "name": "Resolution: Kill",
+   "start": {
+    "date": "2026-12-17",
+    "standing": "two-sources"
+   },
+   "end": {
+    "date": "2027-01-01",
+    "standing": "one-source",
+    "note": "From the timer in the game, read on 17 December. The time of day is not known."
+   },
+   "text": "Leaderboard for kills in every mode. The boards start again every 4 hours, so late in the evening is as good as early.",
+   "counts": "kills",
+   "rewards": [
+    "Rogue Life (calling card, place 1)",
+    "Decretum (APOC-338 blueprint, top 5)",
+    "Crackle (vehicle skin, top 10)",
+    "Tactically Grim (emblem, top 15)",
+    "Delivery Notice (loading screen, top 30)"
+   ],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://codcentral.net/blog/mw4-dmz-events/",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "joint-fire",
+   "name": "Joint Fire",
+   "start": {
+    "date": "2026-12-25",
+    "standing": "official",
+    "note": "Every Friday of Season 1. Activision has not published the time of day; PCGamesN says 1 pm in New York."
+   },
+   "end": {
+    "date": "2026-12-26",
+    "standing": "estimated",
+    "note": "It runs for 24 hours. The exact time is not official."
+   },
+   "text": "24 hours in which playing together pays: a party of two earns 300 percent event XP, three or more earn 500 percent. Progress carries over to the next Friday.",
+   "counts": "xp",
+   "rewards": [
+    "Mostly Double XP tokens",
+    "Squad Work (Hyeon Burst blueprint) for all nine rewards"
+   ],
+   "repeats": "Every Friday of Season 1",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "date": "2026-12-01"
+    }
+   ],
+   "values": {
+    "text": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://www.pcgamesn.com/call-of-duty-modern-warfare-4/joint-fire-event",
+       "date": "2026-11-13"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-joint-fire-event-rewards-xp-how-to/",
+       "date": "2026-11-13"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "double-xp-december",
+   "name": "Double XP",
+   "start": {
+    "date": "2026-12-18",
+    "standing": "one-source"
+   },
+   "end": {
+    "standing": "unknown",
+    "note": "No end has been published. If your own Double XP tokens show a padlock, it is still running."
+   },
+   "text": "Double level, weapon and battle pass XP in Multiplayer, DMZ and Warzone. Your own tokens are locked meanwhile.",
+   "rewards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://codcentral.net/blog/mw4-double-xp/",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "id": "season-1",
+   "name": "Season 1 and its battle pass",
+   "start": {
+    "date": "2026-11-06",
+    "time": "00:00",
+    "zone": "America/New_York",
+    "standing": "official"
+   },
+   "end": {
+    "standing": "unknown",
+    "note": "Not announced. Most sites expect Season 2 between 5 and 8 January."
+   },
+   "text": "The battle pass ends with the season. Its free tiers hold the Cronen Osprey (tier 16) and the CSG-35 (tier 36).",
+   "rewards": [
+    "Cronen Osprey (assault rifle)",
+    "CSG-35 (SMG)"
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://support.activision.com/modern-warfare-4/articles/modern-warfare-4-battle-pass",
+     "date": "2026-12-22"
+    }
+   ]
+  }
+ ]
+}

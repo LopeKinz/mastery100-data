@@ -1,0 +1,75 @@
+# mastery100-data
+
+The content of **Mastery 100%**, a free, unofficial iPhone companion for the multiplayer of *Call of Duty: Modern Warfare 4* (2026).
+
+The app reads this repository from `raw.githubusercontent.com`. A change on `main` reaches every installed app without a new build, so **this repository has to stay public**.
+
+## Three small files that change every week
+
+All three can be edited on GitHub, also on an iPhone: open the file, tap the pencil, change it, commit to `main`. A check runs on every change. If it finds a mistake, the apps keep the last good data.
+
+**`data/playlists.json`**: which playlists run right now. Set `checked` to the day you looked. After 8 days without a look the app stops naming playlists and only gives general tips.
+
+```json
+{ "name": "Shransit", "maps": ["shipment", "shoot-house", "transit-213"], "good": ["any"] }
+```
+
+**`data/events.json`**: what ends when. A countdown only appears if `date`, `time` and `zone` are there and `standing` is `official` or `in-game`. If only the day is known, leave `time` out.
+
+```json
+"end": { "date": "2027-01-05", "time": "09:00", "zone": "America/Los_Angeles", "standing": "in-game" }
+```
+
+**`data/patches.json`**: newest patch first. `affects` lists ids of weapons or attachments, `class-ar` for a whole class, `maps`, `attachments` or `all`. Entries that were checked before that day then say so in the app.
+
+```json
+{ "date": "2026-12-14", "title": "Weapon tuning", "url": "https://...", "affects": ["jak-12", "class-sniper"] }
+```
+
+## How sure is a value?
+
+Every entry has `sources` (address and date), `checked` (the day somebody last looked) and `standing`:
+
+| `standing` | Meaning |
+|---|---|
+| `official` | Activision or Infinity Ward say so |
+| `in-game` | seen on a screenshot of the game |
+| `two-sources` | two sites say the same |
+| `one-source` | only one site says so |
+| `conflict` | sources disagree; `note` says what the others say |
+
+A single value can have its own standing under `values`, which then counts more than that of the entry. The end of an event can also be `estimated` or `unknown`. Tips on how to play are experience and need no source.
+
+## Rules
+
+- **Never change an `id`.** Players' progress is stored by it.
+- Numbers of camo tasks are those of Multiplayer, not of DMZ or Warzone.
+- Levels are weapon levels. Some trackers count "weapon unlocks", which is one less.
+- All texts are in English and in our own words.
+- A task of a new kind needs no change in the app: it shows the `text`.
+- Pictures are not stored here. `picture` holds the address of an official picture and the part of it to show.
+
+## Files
+
+| File | Content |
+|---|---|
+| `data/classes.json` | The nine weapon classes with their Platinum and Harmonic Break tasks |
+| `data/weapons/*.json` | All weapons: levels, camo steps, special camos, Apex attachments |
+| `data/camos.json` | The camos that all weapons share, up to Orion Reforged |
+| `data/tasks.json` | What counts as a longshot, a point blank kill and so on |
+| `data/maps.json`, `data/modes.json` | Order of the hills, bomb sites, flags, things to use; times and score limits |
+| `data/levels.json`, `data/operators.json`, `data/cards.json`, `data/reticles.json` | Everything else that counts for 100 percent |
+| `data/generated/` | Official news and known bugs: title, date and link. Written once a day by `tools/sync_news.py`, not by hand |
+| `data/manifest.json` | List of files and time of the last change. Written by the workflow |
+
+`python tools/check_data.py` checks everything before it is published, for example that no camo lies above the highest level of its weapon, that every entry has its sources and that links only lead to known sites. `python tools/test_check.py` puts such mistakes into a copy and makes sure they are found.
+
+## Once a day
+
+`sync-news` reads the official Steam news and Infinity Ward's public list of known bugs. It opens an issue for a new patch, a new season and a new multiplayer bug, because a person has to decide which entries change. Three start times a day, one success is enough. If a source is down, its list stays as it was.
+
+## Sources and rights
+
+Facts come from official posts and from sites that are named in each entry. The first list of camo tasks was compared with [Divergence](https://github.com/ItchyBeard/Divergence) by ItchyBeard (MIT licence, see [THIRD-PARTY.md](THIRD-PARTY.md)).
+
+Unofficial fan project, not affiliated with or endorsed by Activision or Infinity Ward. Call of Duty and Modern Warfare are trademarks of Activision Publishing, Inc.

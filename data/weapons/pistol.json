@@ -1,0 +1,530 @@
+{
+ "class": "pistol",
+ "weapons": [
+  {
+   "id": "sang-9mm",
+   "name": "SANG 9mm",
+   "season": 0,
+   "unlockLevel": 4,
+   "maxLevel": 38,
+   "rounds": 13,
+   "reserve": 39,
+   "fireRate": 370,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "magazine",
+    "rear-grip",
+    "trigger-action",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/53995a598437c414720799727d150f6a0e6e4a4e.jpg",
+    "crop": [
+     673,
+     112,
+     690,
+     559
+    ]
+   },
+   "apex": [
+    {
+     "id": "sang-breach",
+     "name": "SANG Breach",
+     "text": "A shotgun under the barrel with a single shell.",
+     "blocks": [
+      "laser"
+     ],
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/53995a598437c414720799727d150f6a0e6e4a4e.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    9,
+    13,
+    17,
+    21,
+    25,
+    28,
+    31,
+    35
+   ],
+   "special": [
+    {
+     "id": "autumn",
+     "name": "Autumn",
+     "level": 13,
+     "task": {
+      "kind": "ads",
+      "amount": 25,
+      "text": "Get 25 kills while aiming down sights"
+     },
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    },
+    {
+     "id": "snakeskin",
+     "name": "Snakeskin",
+     "level": 25,
+     "task": {
+      "kind": "without-dying",
+      "amount": 5,
+      "each": 3,
+      "text": "Get 3 kills without dying, 5 times"
+     },
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    },
+    {
+     "id": "space-time",
+     "name": "Space Time",
+     "level": 38,
+     "task": {
+      "kind": "akimbo",
+      "amount": 50,
+      "text": "Get 50 kills with one in each hand",
+      "equip": "Akimbo"
+     },
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "krait-p68",
+   "name": "Krait P68",
+   "season": 0,
+   "unlockLevel": 7,
+   "maxLevel": 38,
+   "rounds": 10,
+   "reserve": 40,
+   "fireRate": 260,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "trigger-action",
+    "magazine",
+    "rear-grip",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/5b949460bf130abbc0d19fd7d96b8c57334f5086.jpg",
+    "crop": [
+     676,
+     112,
+     692,
+     519
+    ]
+   },
+   "apex": [
+    {
+     "id": "krait-p68-commando",
+     "name": "Krait P68 Commando",
+     "text": "A knife in the other hand: more melee damage and reach, steadier recoil.",
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/5b949460bf130abbc0d19fd7d96b8c57334f5086.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     },
+     "blocks": []
+    }
+   ],
+   "military": [
+    10,
+    14,
+    18,
+    22,
+    25,
+    28,
+    32,
+    35
+   ],
+   "special": [
+    {
+     "id": "off-grid",
+     "name": "Off Grid",
+     "level": 13,
+     "task": {
+      "kind": "ledge",
+      "amount": 15,
+      "text": "Get 15 kills while hanging on a ledge"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "urban-flamingo",
+     "name": "Urban Flamingo",
+     "level": 25,
+     "task": {
+      "kind": "point-blank",
+      "amount": 15,
+      "text": "Get 15 point blank kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "smokescreen",
+     "name": "Smokescreen",
+     "level": 35,
+     "task": {
+      "kind": "suppressed",
+      "amount": 50,
+      "text": "Get 50 kills with a suppressor",
+      "equip": "Any suppressor"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "50-gs",
+   "name": ".50 GS",
+   "season": 0,
+   "unlockLevel": 41,
+   "maxLevel": 37,
+   "rounds": 7,
+   "reserve": 21,
+   "fireRate": 166,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "trigger-action",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/854fbe35b667dcd88febbbd5b2ddbac4647d868e.jpg",
+    "crop": [
+     575,
+     112,
+     904,
+     541
+    ]
+   },
+   "apex": [
+    {
+     "id": "gs-magna",
+     "name": "GS Magna",
+     "text": "Makes the .50 GS fully automatic. Not accurate.",
+     "blocks": [
+      "trigger-action"
+     ],
+     "fireRate": 487,
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/854fbe35b667dcd88febbbd5b2ddbac4647d868e.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    7,
+    10,
+    12,
+    15,
+    18,
+    22,
+    26,
+    29
+   ],
+   "special": [
+    {
+     "id": "frosted",
+     "name": "Frosted",
+     "level": 11,
+     "task": {
+      "kind": "headshot",
+      "amount": 20,
+      "text": "Get 20 headshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "splatter-ops",
+     "name": "Splatter Ops",
+     "level": 22,
+     "task": {
+      "kind": "double-kill",
+      "amount": 7,
+      "text": "Get 7 double kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "red-tiger",
+     "name": "Red Tiger",
+     "level": 33,
+     "task": {
+      "kind": "point-blank",
+      "amount": 30,
+      "text": "Get 30 point blank kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mojave-357",
+   "name": "Mojave .357",
+   "season": 0,
+   "unlockLevel": 48,
+   "maxLevel": 44,
+   "rounds": 8,
+   "reserve": 32,
+   "fireRate": 141,
+   "slots": [
+    "optic",
+    "cylinder",
+    "muzzle",
+    "barrel",
+    "trigger-action",
+    "rear-grip",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/0e47fd62ef48fa3d2bb06e31258806cb564d0841.jpg",
+    "crop": [
+     593,
+     112,
+     879,
+     515
+    ]
+   },
+   "apex": [
+    {
+     "id": "mojave-lawless",
+     "name": "Mojave Lawless",
+     "text": "Fan the hammer for rapid shots from the hip.",
+     "blocks": [
+      "trigger-action"
+     ],
+     "fireRate": 375,
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/0e47fd62ef48fa3d2bb06e31258806cb564d0841.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    9,
+    13,
+    18,
+    22,
+    26,
+    30,
+    35,
+    40
+   ],
+   "special": [
+    {
+     "id": "miami",
+     "name": "Miami",
+     "level": 16,
+     "task": {
+      "kind": "headshot",
+      "amount": 20,
+      "text": "Get 20 headshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "wallpaper",
+     "name": "Wallpaper",
+     "level": 30,
+     "task": {
+      "kind": "without-reloading",
+      "amount": 10,
+      "each": 2,
+      "text": "Get 2 kills without reloading, 10 times"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "garland",
+     "name": "Garland",
+     "level": 32,
+     "task": {
+      "kind": "point-blank",
+      "amount": 30,
+      "text": "Get 30 point blank kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

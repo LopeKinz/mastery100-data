@@ -1,0 +1,507 @@
+{
+ "classes": [
+  {
+   "id": "ar",
+   "name": "Assault rifles",
+   "short": "AR",
+   "one": "assault rifle",
+   "goldNeeded": 8,
+   "platinum": {
+    "kind": "headshot",
+    "amount": 50,
+    "text": "Get 50 headshots"
+   },
+   "harmonic": {
+    "kind": "double-kill",
+    "amount": 25,
+    "text": "Get 25 double kills"
+   },
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "smg",
+   "name": "SMGs",
+   "short": "SMG",
+   "one": "SMG",
+   "goldNeeded": 5,
+   "platinum": {
+    "kind": "from-behind",
+    "amount": 25,
+    "text": "Get 25 kills from behind"
+   },
+   "harmonic": {
+    "kind": "hipfire",
+    "amount": 50,
+    "text": "Get 50 hipfire kills"
+   },
+   "standing": "two-sources",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    },
+    {
+     "url": "https://github.com/ItchyBeard/Divergence",
+     "date": "2026-12-03"
+    }
+   ],
+   "values": {
+    "platinum": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "harmonic": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "shotgun",
+   "name": "Shotguns",
+   "short": "SG",
+   "one": "shotgun",
+   "goldNeeded": 2,
+   "platinum": {
+    "kind": "hipfire",
+    "amount": 50,
+    "text": "Get 50 hipfire kills"
+   },
+   "harmonic": {
+    "kind": "without-reloading",
+    "amount": 25,
+    "each": 2,
+    "text": "Get 2 kills without reloading, 25 times"
+   },
+   "standing": "two-sources",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    },
+    {
+     "url": "https://github.com/ItchyBeard/Divergence",
+     "date": "2026-12-03"
+    }
+   ],
+   "values": {
+    "platinum": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "harmonic": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "lmg",
+   "name": "LMGs",
+   "short": "LMG",
+   "one": "LMG",
+   "goldNeeded": 3,
+   "platinum": {
+    "kind": "without-dying",
+    "amount": 15,
+    "each": 3,
+    "text": "Get 3 kills without dying, 15 times"
+   },
+   "harmonic": {
+    "kind": "without-releasing",
+    "amount": 25,
+    "each": 2,
+    "text": "Get 2 kills without letting go of the trigger, 25 times"
+   },
+   "standing": "two-sources",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    },
+    {
+     "url": "https://github.com/ItchyBeard/Divergence",
+     "date": "2026-12-03"
+    }
+   ],
+   "values": {
+    "platinum": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "harmonic": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "marksman",
+   "name": "Marksman rifles",
+   "short": "MR",
+   "one": "marksman rifle",
+   "goldNeeded": 3,
+   "platinum": {
+    "kind": "prone",
+    "amount": 75,
+    "text": "Get 75 kills while prone"
+   },
+   "harmonic": {
+    "kind": "one-shot",
+    "amount": 75,
+    "text": "Get 75 kills with a single shot"
+   },
+   "standing": "two-sources",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    },
+    {
+     "url": "https://github.com/ItchyBeard/Divergence",
+     "date": "2026-12-03"
+    }
+   ],
+   "values": {
+    "platinum": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "harmonic": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sniper",
+   "name": "Sniper rifles",
+   "short": "SR",
+   "one": "sniper rifle",
+   "goldNeeded": 3,
+   "platinum": {
+    "kind": "prone",
+    "amount": 75,
+    "text": "Get 75 kills while prone"
+   },
+   "harmonic": {
+    "kind": "one-shot",
+    "amount": 75,
+    "text": "Get 75 kills with a single shot"
+   },
+   "standing": "two-sources",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    },
+    {
+     "url": "https://github.com/ItchyBeard/Divergence",
+     "date": "2026-12-03"
+    }
+   ],
+   "values": {
+    "platinum": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "harmonic": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "pistol",
+   "name": "Pistols",
+   "short": "Pistol",
+   "one": "pistol",
+   "goldNeeded": 4,
+   "platinum": {
+    "kind": "from-behind",
+    "amount": 20,
+    "text": "Get 20 kills from behind"
+   },
+   "harmonic": {
+    "kind": "hipfire",
+    "amount": 40,
+    "text": "Get 40 hipfire kills"
+   },
+   "standing": "two-sources",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    },
+    {
+     "url": "https://github.com/ItchyBeard/Divergence",
+     "date": "2026-12-03"
+    }
+   ],
+   "values": {
+    "platinum": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "harmonic": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "launcher",
+   "name": "Launchers",
+   "short": "Launcher",
+   "one": "launcher",
+   "goldNeeded": 4,
+   "platinum": {
+    "kind": "without-damage",
+    "amount": 15,
+    "each": 2,
+    "text": "Get 2 kills without taking damage, 15 times"
+   },
+   "harmonic": {
+    "kind": "in-one-match",
+    "amount": 7,
+    "each": 10,
+    "text": "Get 10 kills in one match, 7 times"
+   },
+   "standing": "two-sources",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    },
+    {
+     "url": "https://github.com/ItchyBeard/Divergence",
+     "date": "2026-12-03"
+    }
+   ],
+   "values": {
+    "platinum": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "harmonic": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "melee",
+   "name": "Melee weapons",
+   "short": "Melee",
+   "one": "melee weapon",
+   "goldNeeded": 1,
+   "platinum": {
+    "kind": "without-dying",
+    "amount": 15,
+    "each": 3,
+    "text": "Get 3 kills without dying, 15 times"
+   },
+   "harmonic": {
+    "kind": "from-behind",
+    "amount": 25,
+    "text": "Get 25 kills from behind"
+   },
+   "standing": "two-sources",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    },
+    {
+     "url": "https://github.com/ItchyBeard/Divergence",
+     "date": "2026-12-03"
+    }
+   ],
+   "values": {
+    "platinum": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "harmonic": {
+     "standing": "two-sources",
+     "note": "The kind of task is official, the number comes from trackers.",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      },
+      {
+       "url": "https://codmunity.gg/camo-tracker/mw4",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

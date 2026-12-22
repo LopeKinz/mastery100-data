@@ -1,0 +1,436 @@
+{
+ "stages": [
+  {
+   "id": "military-1",
+   "name": "Military 1",
+   "group": "military",
+   "tint": "#A8977A",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/64799f0448770cb5e13ad603ec5f6b6de6b754f4.jpg",
+    "crop": [
+     110,
+     167,
+     340,
+     230
+    ]
+   },
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "military-2",
+   "name": "Military 2",
+   "group": "military",
+   "tint": "#3B4F41",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/64799f0448770cb5e13ad603ec5f6b6de6b754f4.jpg",
+    "crop": [
+     568,
+     167,
+     340,
+     230
+    ]
+   },
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "military-3",
+   "name": "Military 3",
+   "group": "military",
+   "tint": "#D6DADF",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/64799f0448770cb5e13ad603ec5f6b6de6b754f4.jpg",
+    "crop": [
+     1026,
+     167,
+     340,
+     230
+    ]
+   },
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "military-4",
+   "name": "Military 4",
+   "group": "military",
+   "tint": "#7E6147",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/64799f0448770cb5e13ad603ec5f6b6de6b754f4.jpg",
+    "crop": [
+     1486,
+     167,
+     340,
+     230
+    ]
+   },
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "military-5",
+   "name": "Military 5",
+   "group": "military",
+   "tint": "#4F7F79",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/64799f0448770cb5e13ad603ec5f6b6de6b754f4.jpg",
+    "crop": [
+     110,
+     656,
+     340,
+     230
+    ]
+   },
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "military-6",
+   "name": "Military 6",
+   "group": "military",
+   "tint": "#73766C",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/64799f0448770cb5e13ad603ec5f6b6de6b754f4.jpg",
+    "crop": [
+     568,
+     656,
+     340,
+     230
+    ]
+   },
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "military-7",
+   "name": "Military 7",
+   "group": "military",
+   "tint": "#8DB32B",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/64799f0448770cb5e13ad603ec5f6b6de6b754f4.jpg",
+    "crop": [
+     1026,
+     656,
+     340,
+     230
+    ]
+   },
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "military-8",
+   "name": "Military 8",
+   "group": "military",
+   "tint": "#8C1D26",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/64799f0448770cb5e13ad603ec5f6b6de6b754f4.jpg",
+    "crop": [
+     1486,
+     656,
+     340,
+     230
+    ]
+   },
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "name": "Gold",
+   "group": "completionist",
+   "tint": "#CDA73A",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/83bb62f6d6e9d75df1cb481fc5a8aa785e5fdd8c.jpg",
+    "crop": [
+     500,
+     185,
+     330,
+     200
+    ]
+   },
+   "task": {
+    "kind": "in-one-match",
+    "amount": 1,
+    "each": 15,
+    "text": "Get 15 eliminations in one match"
+   },
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "platinum",
+   "name": "Platinum",
+   "group": "completionist",
+   "tint": "#DEDFE1",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/b9b7ca6ee3aa71ab00077f4d1458f2dd9f2f21c1.jpg",
+    "crop": [
+     500,
+     185,
+     330,
+     200
+    ]
+   },
+   "text": "The task depends on the weapon class.",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "harmonic-break",
+   "name": "Harmonic Break",
+   "group": "completionist",
+   "tint": "#8E1A2A",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/949acf1e4bb567633227d2d6a1d6629487aabb62.jpg",
+    "crop": [
+     500,
+     185,
+     330,
+     200
+    ]
+   },
+   "text": "The task depends on the weapon class.",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "divergence",
+   "name": "Divergence",
+   "group": "account",
+   "tint": "#C9D3DE",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/d680cdce266e8055dcc68139a86e8eb37e854e07.jpg",
+    "crop": [
+     500,
+     185,
+     330,
+     200
+    ]
+   },
+   "text": "Awarded for 33 times Harmonic Break.",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "mercurial-drift",
+   "name": "Mercurial Drift",
+   "group": "mastery",
+   "tint": "#E8786A",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/6f1bc4a3ef3db30f5aae6b3266552d1c92d4831e.jpg",
+    "crop": [
+     500,
+     185,
+     330,
+     200
+    ]
+   },
+   "task": {
+    "kind": "in-one-match",
+    "amount": 250,
+    "each": 10,
+    "text": "Get 10 kills in one match, 250 times"
+   },
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "polyatomic-reforged",
+   "name": "Polyatomic Reforged",
+   "group": "mastery",
+   "tint": "#6C55C9",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/b0575b8a04bd83654880066d45075bbf760a6c1a.jpg",
+    "crop": [
+     500,
+     185,
+     330,
+     200
+    ]
+   },
+   "task": {
+    "kind": "without-damage",
+    "amount": 300,
+    "each": 3,
+    "text": "Get 3 kills without taking damage, 300 times"
+   },
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "orion-reforged",
+   "name": "Orion Reforged",
+   "group": "mastery",
+   "tint": "#B0303A",
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/637e9760b38eb61754ae7b3b121ba6b79842d11a.jpg",
+    "crop": [
+     500,
+     185,
+     330,
+     200
+    ]
+   },
+   "task": {
+    "kind": "without-dying",
+    "amount": 500,
+    "each": 5,
+    "text": "Get 5 kills without dying, 500 times"
+   },
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "pyroclast",
+   "name": "Pyroclast",
+   "group": "prestige",
+   "tint": "#D2502A",
+   "text": "Enter Weapon Prestige.",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "pyroclast-terminus",
+   "name": "Pyroclast Terminus",
+   "group": "prestige",
+   "tint": "#D2502A",
+   "text": "Reach the highest level again after Weapon Prestige.",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "pyroclast-scatter",
+   "name": "Pyroclast Scatter",
+   "group": "prestige",
+   "tint": "#D2502A",
+   "text": "Reach Weapon Prestige Master level 150.",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "pyroclast-cascade",
+   "name": "Pyroclast Cascade",
+   "group": "prestige",
+   "tint": "#D2502A",
+   "text": "Reach Weapon Prestige Master level 250.",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  }
+ ]
+}

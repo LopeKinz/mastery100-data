@@ -1,0 +1,43 @@
+{
+ "perStep": 100,
+ "groups": [
+  {
+   "id": "normal",
+   "name": "Optics with 15 reticles",
+   "optics": 25,
+   "each": 15
+  },
+  {
+   "id": "scopes",
+   "name": "Scopes with 12 reticles",
+   "optics": 10,
+   "each": 12
+  },
+  {
+   "id": "thermal",
+   "name": "Thermal optics with 5 reticles",
+   "optics": 5,
+   "each": 5
+  }
+ ],
+ "standing": "one-source",
+ "checked": "2026-12-22",
+ "sources": [
+  {
+   "url": "https://codmunity.gg/reticle-tracker/mw4",
+   "date": "2026-12-22"
+  }
+ ],
+ "values": {
+  "perStep": {
+   "standing": "one-source",
+   "note": "That aiming kills with the optic count is official, the number is not.",
+   "sources": [
+    {
+     "url": "https://codmunity.gg/reticle-tracker/mw4",
+     "date": "2026-12-22"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,19 @@
+name: Something is missing
+description: A weapon, an attachment, an event, a map detail or a calling card
+title: "Missing: "
+labels: [missing data]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it about?
+      options: [Weapon or camo, Attachment, Event or playlist, Map or mode, Calling card or reticle, Operator, Something else]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is missing?
+      description: A screenshot or a link helps most. Without one nobody can check it.
+    validations:
+      required: true

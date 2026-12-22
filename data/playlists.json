@@ -1,0 +1,58 @@
+{
+ "checked": "2026-12-22",
+ "standing": "one-source",
+ "sources": [
+  {
+   "url": "https://www.gamerfuzion.com/modern-warfare-4-dmz-pvp-xp-boost-warzone-slay-drop-holiday-gift-crates-shransit-free-trial-december-18/",
+   "date": "2026-12-16"
+  }
+ ],
+ "playlists": [
+  {
+   "name": "Shransit",
+   "text": "Small maps without a break. In November these were Shipment, Shoot House and Transit 213.",
+   "maps": [],
+   "good": [
+    "any"
+   ]
+  },
+  {
+   "name": "Kill Block 24/7",
+   "text": "Only Kill Block.",
+   "maps": [],
+   "good": []
+  },
+  {
+   "name": "Frontline",
+   "text": "Both teams always respawn in the same place.",
+   "maps": [],
+   "good": [
+    "from-behind"
+   ]
+  },
+  {
+   "name": "Snow Day",
+   "text": "The two snow modes Stay Frosty and Snowball Fight.",
+   "maps": [],
+   "good": []
+  },
+  {
+   "name": "Face Off",
+   "text": "5 against 5 on very small maps, without killstreaks and field upgrades.",
+   "maps": [],
+   "good": [
+    "point-blank",
+    "hipfire"
+   ]
+  },
+  {
+   "name": "10v10 Moshpit",
+   "text": "More players on the normal maps.",
+   "maps": [],
+   "good": [
+    "double-kill",
+    "rapid"
+   ]
+  }
+ ]
+}

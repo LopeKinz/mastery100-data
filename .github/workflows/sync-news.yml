@@ -1,0 +1,85 @@
+name: sync-news
+
+on:
+  # Once a day. GitHub delays or drops scheduled runs when it is busy, and a source may be down just then:
+  # the two later ones only do something if none has succeeded that day.
+  schedule:
+    - cron: "37 5 * * *"
+    - cron: "52 12 * * *"
+    - cron: "19 19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-news
+  cancel-in-progress: false
+
+jobs:
+  today:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      done: ${{ steps.look.outputs.done }}
+    steps:
+      - name: Has a run succeeded today?
+        id: look
+        if: github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow sync-news.yml --created "$(date -u +%F)" --status success --json databaseId --jq length || echo 0)
+          echo "Successful runs today: $count"
+          echo "done=$count" >> "$GITHUB_OUTPUT"
+
+  sync:
+    needs: today
+    if: needs.today.outputs.done == '' || needs.today.outputs.done == '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/sync_news.py --test
+      # One source may be down: the other is still published, the run ends red and GitHub sends a mail.
+      - name: Read the two sources
+        id: read
+        continue-on-error: true
+        run: |
+          echo "SYNC_REPORT=$RUNNER_TEMP/report.md" >> "$GITHUB_ENV"
+          SYNC_REPORT="$RUNNER_TEMP/report.md" python tools/sync_news.py
+      # Nothing but data/generated may change here: the rest is written by hand.
+      - name: Publish if changed
+        run: |
+          git add -A data/generated
+          test -z "$(git status --porcelain -- . ':(exclude)data/generated')"
+          if git diff --cached --quiet; then echo "No changes."; exit 0; fi
+          python tools/stamp.py
+          python tools/check_data.py
+          git add data/manifest.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "data: official news and known bugs of $(date -u +%F)"
+          git pull --rebase --quiet origin main
+          git push
+      - name: Open an issue about what is new
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -s "$SYNC_REPORT" ] || exit 0
+          { echo "Found by the daily look at the official sources. A person decides what it means for the data."; echo; head -c 60000 "$SYNC_REPORT"; } > issue.md
+          gh issue create --title "New from Infinity Ward: $(date -u +%F)" --body-file issue.md
+      - name: Tell if a source was down
+        if: steps.read.outcome == 'failure'
+        run: |
+          echo "::error::One of the two sources could not be read. Its list stays as of the last good day."
+          exit 1

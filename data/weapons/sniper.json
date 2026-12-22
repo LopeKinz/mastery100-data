@@ -1,0 +1,402 @@
+{
+ "class": "sniper",
+ "weapons": [
+  {
+   "id": "kg-7-vulcan",
+   "name": "KG-7 Vulcan",
+   "season": 0,
+   "unlockLevel": 4,
+   "maxLevel": 75,
+   "rounds": 10,
+   "reserve": 20,
+   "fireRate": 41,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "bolt",
+    "underbarrel",
+    "magazine",
+    "comb",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/97854f1a60c2ae278e2b2e23b61f0f87453c3db9.jpg",
+    "crop": [
+     64,
+     112,
+     1781,
+     430
+    ]
+   },
+   "apex": [
+    {
+     "id": "kg-7-drillcharge",
+     "name": "KG-7 Drillcharge",
+     "text": "Charges on the side of the rifle that drill into a surface and explode.",
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/97854f1a60c2ae278e2b2e23b61f0f87453c3db9.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     },
+     "blocks": []
+    }
+   ],
+   "military": [
+    13,
+    22,
+    31,
+    38,
+    47,
+    54,
+    61,
+    69
+   ],
+   "special": [
+    {
+     "id": "treeline",
+     "name": "Treeline",
+     "level": 22,
+     "task": {
+      "kind": "hipfire",
+      "amount": 10,
+      "text": "Get 10 hipfire kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "spidersilk",
+     "name": "Spidersilk",
+     "level": 47,
+     "task": {
+      "kind": "headshot",
+      "amount": 20,
+      "text": "Get 20 headshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "tension",
+     "name": "Tension",
+     "level": 47,
+     "task": {
+      "kind": "without-damage",
+      "amount": 20,
+      "each": 2,
+      "text": "Get 2 kills without taking damage, 20 times"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "astaroth-57",
+   "name": "Astaroth .57",
+   "season": 0,
+   "unlockLevel": 25,
+   "maxLevel": 54,
+   "rounds": 3,
+   "reserve": 9,
+   "fireRate": 34,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/a10074d2f9f0de776fc3330232aac33e796d2af4.jpg",
+    "crop": [
+     22,
+     123,
+     1858,
+     484
+    ]
+   },
+   "apex": [
+    {
+     "id": "astaroth-57-infiltrator",
+     "name": "Astaroth .57 Infiltrator",
+     "text": "Shows enemies behind cover and walls, but not deep. One round per magazine.",
+     "blocks": [
+      "optic"
+     ],
+     "fireRate": 22,
+     "rounds": 1,
+     "reserve": 15,
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/a10074d2f9f0de776fc3330232aac33e796d2af4.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    10,
+    15,
+    20,
+    26,
+    32,
+    37,
+    42,
+    48
+   ],
+   "special": [
+    {
+     "id": "dry-brush",
+     "name": "Dry Brush",
+     "level": 20,
+     "task": {
+      "kind": "without-dying",
+      "amount": 10,
+      "each": 3,
+      "text": "Get 3 kills without dying, 10 times"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "backcountry",
+     "name": "Backcountry",
+     "level": 37,
+     "task": {
+      "kind": "mounted",
+      "amount": 20,
+      "text": "Get 20 kills while mounted"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "dread-plague",
+     "name": "Dread Plague",
+     "level": 43,
+     "task": {
+      "kind": "rapid",
+      "amount": 20,
+      "each": 2,
+      "text": "Get 2 kills within 5 seconds, 20 times"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "signal-50",
+   "name": "Signal 50",
+   "season": 0,
+   "unlockLevel": 50,
+   "maxLevel": 74,
+   "rounds": 7,
+   "reserve": 21,
+   "fireRate": 111,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/380d1b6cd5be7a99189431b1fdc72b1f51bd704f.jpg",
+    "crop": [
+     132,
+     112,
+     1616,
+     521
+    ]
+   },
+   "apex": [
+    {
+     "id": "signal-inferno",
+     "name": "Signal Inferno",
+     "text": "Incendiary rounds that do much more damage to vehicles and killstreaks.",
+     "blocks": [
+      "ammunition"
+     ],
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/380d1b6cd5be7a99189431b1fdc72b1f51bd704f.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    10,
+    18,
+    28,
+    35,
+    43,
+    52,
+    57,
+    67
+   ],
+   "special": [
+    {
+     "id": "anaconda",
+     "name": "Anaconda",
+     "level": 28,
+     "task": {
+      "kind": "rapid",
+      "amount": 10,
+      "each": 2,
+      "text": "Get 2 kills within 5 seconds, 10 times"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "ripplewave",
+     "name": "Ripplewave",
+     "level": 52,
+     "task": {
+      "kind": "quickscope",
+      "amount": 20,
+      "text": "Get 20 quickscope kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "sunburn",
+     "name": "Sunburn",
+     "level": 44,
+     "task": {
+      "kind": "longshot",
+      "amount": 40,
+      "text": "Get 40 longshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

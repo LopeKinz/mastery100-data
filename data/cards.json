@@ -1,0 +1,510 @@
+{
+ "sets": [
+  {
+   "id": "objective",
+   "name": "Objective",
+   "group": "Multiplayer",
+   "count": 6,
+   "cards": [
+    {
+     "name": "Victorious!",
+     "text": "Win Multiplayer matches",
+     "tiers": [
+      20,
+      60,
+      150,
+      300
+     ],
+     "standing": "official"
+    }
+   ],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    },
+    "count": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "war",
+   "name": "War",
+   "group": "Multiplayer",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "capture-zone",
+   "name": "Capture Zone",
+   "group": "Multiplayer",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "bomb",
+   "name": "Bomb",
+   "group": "Multiplayer",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "cash",
+   "name": "Cash",
+   "group": "Multiplayer",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "dog-tag",
+   "name": "Dog Tag",
+   "group": "Multiplayer",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "elite",
+   "name": "Elite Multiplayer",
+   "group": "Elite",
+   "count": 4,
+   "cards": [
+    {
+     "name": "Ground Zero",
+     "standing": "official"
+    },
+    {
+     "name": "Winner",
+     "standing": "official"
+    },
+    {
+     "name": "Melee",
+     "standing": "official"
+    },
+    {
+     "name": "Executions",
+     "standing": "official"
+    }
+   ],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "shared",
+   "name": "Combat, Loadout, Collection, Mobility Course",
+   "group": "All modes",
+   "count": 19,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prestige-1",
+   "name": "Prestige 1",
+   "group": "Prestige",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prestige-2",
+   "name": "Prestige 2",
+   "group": "Prestige",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prestige-3",
+   "name": "Prestige 3",
+   "group": "Prestige",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prestige-4",
+   "name": "Prestige 4",
+   "group": "Prestige",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prestige-5",
+   "name": "Prestige 5",
+   "group": "Prestige",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prestige-6",
+   "name": "Prestige 6",
+   "group": "Prestige",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prestige-7",
+   "name": "Prestige 7",
+   "group": "Prestige",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prestige-8",
+   "name": "Prestige 8",
+   "group": "Prestige",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prestige-9",
+   "name": "Prestige 9",
+   "group": "Prestige",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "prestige-10",
+   "name": "Prestige 10",
+   "group": "Prestige",
+   "count": 6,
+   "cards": [],
+   "standing": "one-source",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://hub.eeht.ch/en/callingcards/mw4/",
+     "date": "2026-12-22"
+    }
+   ],
+   "values": {
+    "name": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

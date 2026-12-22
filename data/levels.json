@@ -1,0 +1,413 @@
+{
+ "levels": 55,
+ "prestiges": 10,
+ "masterMax": 1000,
+ "dailies": "Three a day, 2,500 XP each and 8,000 more for all three. One can be swapped once a day.",
+ "unlocks": [
+  {
+   "level": 4,
+   "name": "Create a Class",
+   "kind": "feature"
+  },
+  {
+   "level": 5,
+   "name": "VEL 46",
+   "kind": "weapon"
+  },
+  {
+   "level": 6,
+   "name": "Bomb Glider",
+   "kind": "killstreak"
+  },
+  {
+   "level": 6,
+   "name": "Munitions Box",
+   "kind": "field upgrade"
+  },
+  {
+   "level": 7,
+   "name": "Drill Charge",
+   "kind": "equipment"
+  },
+  {
+   "level": 7,
+   "name": "Krait P68",
+   "kind": "weapon"
+  },
+  {
+   "level": 8,
+   "name": "SAM Airburst",
+   "kind": "field upgrade"
+  },
+  {
+   "level": 8,
+   "name": "High Alert",
+   "kind": "perk"
+  },
+  {
+   "level": 9,
+   "name": "Type 73",
+   "kind": "weapon"
+  },
+  {
+   "level": 9,
+   "name": "Care Package",
+   "kind": "killstreak"
+  },
+  {
+   "level": 10,
+   "name": "Snapshot Grenade",
+   "kind": "equipment"
+  },
+  {
+   "level": 11,
+   "name": "Oris 8.6",
+   "kind": "weapon"
+  },
+  {
+   "level": 11,
+   "name": "Riot Shield",
+   "kind": "field upgrade"
+  },
+  {
+   "level": 12,
+   "name": "Impact Warhead",
+   "kind": "killstreak"
+  },
+  {
+   "level": 12,
+   "name": "Battle Hardened",
+   "kind": "perk"
+  },
+  {
+   "level": 13,
+   "name": "Proximity Mine",
+   "kind": "equipment"
+  },
+  {
+   "level": 14,
+   "name": "M4",
+   "kind": "weapon"
+  },
+  {
+   "level": 14,
+   "name": "Trophy System",
+   "kind": "field upgrade"
+  },
+  {
+   "level": 15,
+   "name": "Concussion Grenade",
+   "kind": "equipment"
+  },
+  {
+   "level": 16,
+   "name": "Wheelson",
+   "kind": "killstreak"
+  },
+  {
+   "level": 16,
+   "name": "Bomb Squad",
+   "kind": "perk"
+  },
+  {
+   "level": 17,
+   "name": "Zip Gun",
+   "kind": "equipment"
+  },
+  {
+   "level": 18,
+   "name": "WZ.55 Striga",
+   "kind": "weapon"
+  },
+  {
+   "level": 19,
+   "name": "Seeker Drone",
+   "kind": "field upgrade"
+  },
+  {
+   "level": 20,
+   "name": "Fast Hands",
+   "kind": "perk"
+  },
+  {
+   "level": 20,
+   "name": "Crossfire",
+   "kind": "killstreak"
+  },
+  {
+   "level": 21,
+   "name": "Hyeon Burst",
+   "kind": "weapon"
+  },
+  {
+   "level": 22,
+   "name": "Trip Wire",
+   "kind": "equipment"
+  },
+  {
+   "level": 23,
+   "name": "Heartbeat Sensor",
+   "kind": "equipment"
+  },
+  {
+   "level": 23,
+   "name": "RPG-8",
+   "kind": "weapon"
+  },
+  {
+   "level": 24,
+   "name": "Missile Salvo",
+   "kind": "killstreak"
+  },
+  {
+   "level": 24,
+   "name": "Ghost",
+   "kind": "perk"
+  },
+  {
+   "level": 25,
+   "name": "Inflatable Decoy",
+   "kind": "field upgrade"
+  },
+  {
+   "level": 25,
+   "name": "Astaroth .57",
+   "kind": "weapon"
+  },
+  {
+   "level": 26,
+   "name": "Thermite",
+   "kind": "equipment"
+  },
+  {
+   "level": 26,
+   "name": "Combat Drone",
+   "kind": "killstreak"
+  },
+  {
+   "level": 27,
+   "name": "Patriot XMR",
+   "kind": "weapon"
+  },
+  {
+   "level": 28,
+   "name": "Molotov Cocktail",
+   "kind": "equipment"
+  },
+  {
+   "level": 28,
+   "name": "Scavenger",
+   "kind": "perk"
+  },
+  {
+   "level": 29,
+   "name": "Shock Stick",
+   "kind": "equipment"
+  },
+  {
+   "level": 29,
+   "name": "Smoke Wall",
+   "kind": "field upgrade"
+  },
+  {
+   "level": 30,
+   "name": "PPSh-41",
+   "kind": "weapon"
+  },
+  {
+   "level": 30,
+   "name": "Ninja",
+   "kind": "perk"
+  },
+  {
+   "level": 31,
+   "name": "Counter UAV",
+   "kind": "killstreak"
+  },
+  {
+   "level": 31,
+   "name": "Resupply",
+   "kind": "perk"
+  },
+  {
+   "level": 32,
+   "name": "Warlord",
+   "kind": "weapon"
+  },
+  {
+   "level": 32,
+   "name": "Tracker",
+   "kind": "perk"
+  },
+  {
+   "level": 33,
+   "name": "Recon Drone",
+   "kind": "field upgrade"
+  },
+  {
+   "level": 34,
+   "name": "Kastov 762",
+   "kind": "weapon"
+  },
+  {
+   "level": 35,
+   "name": "Deathstalker",
+   "kind": "killstreak"
+  },
+  {
+   "level": 36,
+   "name": "Cold-Blooded",
+   "kind": "perk"
+  },
+  {
+   "level": 36,
+   "name": "Mosin-Nagant",
+   "kind": "weapon"
+  },
+  {
+   "level": 37,
+   "name": "Claymore",
+   "kind": "equipment"
+  },
+  {
+   "level": 38,
+   "name": "Railgun Sentry",
+   "kind": "killstreak"
+  },
+  {
+   "level": 39,
+   "name": "Oden",
+   "kind": "weapon"
+  },
+  {
+   "level": 40,
+   "name": "Birdseye",
+   "kind": "perk"
+  },
+  {
+   "level": 40,
+   "name": "Advanced UAV",
+   "kind": "killstreak"
+  },
+  {
+   "level": 41,
+   "name": ".50 GS",
+   "kind": "weapon"
+  },
+  {
+   "level": 41,
+   "name": "Razor Wire Trap",
+   "kind": "field upgrade"
+  },
+  {
+   "level": 42,
+   "name": "Decoy Grenade",
+   "kind": "equipment"
+  },
+  {
+   "level": 43,
+   "name": "JOKR",
+   "kind": "weapon"
+  },
+  {
+   "level": 43,
+   "name": "C4",
+   "kind": "equipment"
+  },
+  {
+   "level": 44,
+   "name": "APOC-338",
+   "kind": "weapon"
+  },
+  {
+   "level": 45,
+   "name": "Tactical Insertion",
+   "kind": "field upgrade"
+  },
+  {
+   "level": 45,
+   "name": "Argonaut",
+   "kind": "killstreak"
+  },
+  {
+   "level": 46,
+   "name": "X-58 Nyx",
+   "kind": "weapon"
+  },
+  {
+   "level": 47,
+   "name": "Stim",
+   "kind": "equipment"
+  },
+  {
+   "level": 48,
+   "name": "Mojave .357",
+   "kind": "weapon"
+  },
+  {
+   "level": 48,
+   "name": "Kill Chain",
+   "kind": "perk"
+  },
+  {
+   "level": 49,
+   "name": "Throwing Knife",
+   "kind": "equipment"
+  },
+  {
+   "level": 50,
+   "name": "Signal 50",
+   "kind": "weapon"
+  },
+  {
+   "level": 51,
+   "name": "Gunship",
+   "kind": "killstreak"
+  },
+  {
+   "level": 52,
+   "name": "Axion",
+   "kind": "weapon"
+  },
+  {
+   "level": 53,
+   "name": "Screamer Mine",
+   "kind": "equipment"
+  },
+  {
+   "level": 54,
+   "name": "PM-40 Anvil",
+   "kind": "weapon"
+  },
+  {
+   "level": 55,
+   "name": "Cronen Squall",
+   "kind": "weapon"
+  },
+  {
+   "level": 55,
+   "name": "Air Lockdown",
+   "kind": "killstreak"
+  }
+ ],
+ "standing": "official",
+ "checked": "2026-12-22",
+ "sources": [
+  {
+   "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+   "date": "2026-10-19"
+  }
+ ],
+ "values": {
+  "dailies": {
+   "standing": "one-source",
+   "note": "The rules are official, the XP is from one site. When the day starts has not been published.",
+   "sources": [
+    {
+     "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-joint-fire-event-rewards-xp-how-to/",
+     "date": "2026-11-13"
+    }
+   ]
+  }
+ }
+}

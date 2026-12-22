@@ -1,0 +1,207 @@
+{
+ "class": "melee",
+ "weapons": [
+  {
+   "id": "fss-carbon-edge-1095",
+   "name": "FSS Carbon Edge 1095",
+   "season": 0,
+   "unlockLevel": 4,
+   "maxLevel": 46,
+   "slots": [],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/9ad735218c02320bd3c9663d27e018219380b519.jpg",
+    "crop": [
+     555,
+     284,
+     892,
+     181
+    ]
+   },
+   "apex": [],
+   "military": [
+    6,
+    11,
+    16,
+    21,
+    26,
+    31,
+    36,
+    41
+   ],
+   "special": [
+    {
+     "id": "raster-lite",
+     "name": "Raster Lite",
+     "level": 16,
+     "task": {
+      "kind": "jumping",
+      "amount": 25,
+      "text": "Get 25 kills while jumping"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "stockpile",
+     "name": "Stockpile",
+     "level": 31,
+     "task": {
+      "kind": "heavy-finisher",
+      "amount": 25,
+      "text": "Get 25 kills with the heavy melee finisher"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "deathbed",
+     "name": "Deathbed",
+     "level": 46,
+     "task": {
+      "kind": "rapid",
+      "amount": 25,
+      "each": 2,
+      "text": "Get 2 kills within 5 seconds, 25 times"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "zlr-talonhawk",
+   "name": "ZLR Talonhawk",
+   "season": 1,
+   "unlockText": "War on Christmas event pass (free)",
+   "maxLevel": 46,
+   "slots": [],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/fb57a8da5c205a3f0d41bd248626969276188d04.jpg",
+    "crop": [
+     400,
+     170,
+     1240,
+     680
+    ]
+   },
+   "apex": [],
+   "military": [
+    6,
+    11,
+    16,
+    21,
+    26,
+    31,
+    36,
+    41
+   ],
+   "special": [
+    {
+     "id": "chemical-remix",
+     "name": "Chemical Remix",
+     "level": 16,
+     "task": {
+      "kind": "jumping",
+      "amount": 25,
+      "text": "Get 25 kills while jumping"
+     },
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "id": "peat",
+     "name": "Peat",
+     "level": 31,
+     "task": {
+      "kind": "heavy-finisher",
+      "amount": 30,
+      "text": "Get 30 kills with the heavy melee finisher"
+     },
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "id": "reef-wash",
+     "name": "Reef Wash",
+     "level": 46,
+     "task": {
+      "kind": "rapid",
+      "amount": 25,
+      "each": 2,
+      "text": "Get 2 kills within 5 seconds, 25 times"
+     },
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "date": "2026-12-01"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

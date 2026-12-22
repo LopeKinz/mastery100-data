@@ -1,0 +1,418 @@
+{
+ "class": "launcher",
+ "weapons": [
+  {
+   "id": "pila",
+   "name": "PILA",
+   "season": 0,
+   "unlockLevel": 4,
+   "maxLevel": 46,
+   "rounds": 1,
+   "reserve": 1,
+   "fireRate": 8,
+   "slots": [],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/c129038a7cc40f2f24d2544822e34dc5af46a948.jpg",
+    "crop": [
+     57,
+     180,
+     1833,
+     446
+    ]
+   },
+   "apex": [],
+   "military": [
+    6,
+    11,
+    16,
+    21,
+    26,
+    31,
+    36,
+    41
+   ],
+   "special": [
+    {
+     "id": "frontier",
+     "name": "Frontier",
+     "level": 16,
+     "task": {
+      "kind": "direct-hit",
+      "amount": 10,
+      "text": "Get 10 kills with a direct hit"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "sandwash",
+     "name": "Sandwash",
+     "level": 31,
+     "task": {
+      "kind": "double-kill",
+      "amount": 5,
+      "text": "Get 5 double kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "digital-fall",
+     "name": "Digital Fall",
+     "level": 46,
+     "task": {
+      "kind": "destroy",
+      "amount": 30,
+      "text": "Destroy 30 killstreaks or vehicles"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rpg-8",
+   "name": "RPG-8",
+   "season": 0,
+   "unlockLevel": 23,
+   "maxLevel": 46,
+   "rounds": 1,
+   "reserve": 1,
+   "fireRate": 20,
+   "slots": [],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/0bb41a7a409a032e25fad7a47634ebab981dc77d.jpg",
+    "crop": [
+     92,
+     180,
+     1755,
+     452
+    ]
+   },
+   "apex": [],
+   "military": [
+    6,
+    11,
+    16,
+    21,
+    26,
+    31,
+    36,
+    41
+   ],
+   "special": [
+    {
+     "id": "digi-bark",
+     "name": "Digi Bark",
+     "level": 16,
+     "task": {
+      "kind": "prone",
+      "amount": 10,
+      "text": "Get 10 kills while prone"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "stone-bits",
+     "name": "Stone Bits",
+     "level": 31,
+     "task": {
+      "kind": "longshot",
+      "amount": 10,
+      "text": "Get 10 longshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "bubblegum-ops",
+     "name": "Bubblegum Ops",
+     "level": 46,
+     "task": {
+      "kind": "destroy",
+      "amount": 30,
+      "text": "Destroy 30 killstreaks or vehicles"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "jokr",
+   "name": "JOKR",
+   "season": 0,
+   "unlockLevel": 43,
+   "maxLevel": 46,
+   "rounds": 1,
+   "reserve": 1,
+   "fireRate": 13,
+   "slots": [],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/99300292f72a27e937141ec52a3aa33fa204839f.jpg",
+    "crop": [
+     133,
+     128,
+     1619,
+     566
+    ]
+   },
+   "apex": [],
+   "military": [
+    6,
+    11,
+    16,
+    21,
+    26,
+    31,
+    36,
+    41
+   ],
+   "special": [
+    {
+     "id": "thicket",
+     "name": "Thicket",
+     "level": 16,
+     "task": {
+      "kind": "double-kill",
+      "amount": 5,
+      "text": "Get 5 double kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "tectonic",
+     "name": "Tectonic",
+     "level": 31,
+     "task": {
+      "kind": "longshot",
+      "amount": 10,
+      "text": "Get 10 longshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "blue-tiger",
+     "name": "Blue Tiger",
+     "level": 46,
+     "task": {
+      "kind": "destroy",
+      "amount": 30,
+      "text": "Destroy 30 killstreaks or vehicles"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "pm-40-anvil",
+   "name": "PM-40 Anvil",
+   "season": 0,
+   "unlockLevel": 54,
+   "maxLevel": 46,
+   "rounds": 3,
+   "reserve": 6,
+   "fireRate": 38,
+   "slots": [],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/faba355affbf609685db3b0aa9562dbeffd63e1d.jpg",
+    "crop": [
+     177,
+     112,
+     1654,
+     582
+    ]
+   },
+   "apex": [],
+   "military": [
+    6,
+    11,
+    16,
+    21,
+    26,
+    31,
+    36,
+    41
+   ],
+   "special": [
+    {
+     "id": "night-snow",
+     "name": "Night Snow",
+     "level": 16,
+     "task": {
+      "kind": "direct-hit",
+      "amount": 25,
+      "text": "Get 25 kills with a direct hit"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "recursive",
+     "name": "Recursive",
+     "level": 31,
+     "task": {
+      "kind": "without-reloading",
+      "amount": 5,
+      "each": 2,
+      "text": "Get 2 kills without reloading, 5 times"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "urban-standard",
+     "name": "Urban Standard",
+     "level": 46,
+     "task": {
+      "kind": "moving",
+      "amount": 40,
+      "text": "Get 40 kills while moving"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

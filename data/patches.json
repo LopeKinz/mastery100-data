@@ -1,0 +1,58 @@
+{
+ "patches": [
+  {
+   "date": "2026-12-17",
+   "title": "Frontline ends earlier, Hardpoint on all maps of the 10v10 Moshpit",
+   "url": "https://www.gamerfuzion.com/modern-warfare-4-dmz-update-december-18-danger-pay-30-percent-argonaut-nerf-orders-bug-metabolism-verdansk/",
+   "affects": [
+    "maps"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Weapon tuning: 10 weapons better, JAK 12 weaker",
+   "url": "https://codmunity.gg/patch-notes/mw4/2026-12-14",
+   "affects": [
+    "all"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "title": "Season 1 Reloaded with weapon tuning",
+   "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1851095567573506",
+   "affects": [
+    "axion",
+    "hyeon-burst",
+    "cronen-squall",
+    "oden",
+    "patriot-xmr",
+    "csg-35",
+    "x-58-nyx",
+    "warlord",
+    "rezi-12",
+    "mosin-nagant",
+    "oris-8-6",
+    "mar-9",
+    "finn-lmg",
+    "type-73",
+    "maps"
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "title": "Weapon tuning",
+   "url": "https://codmunity.gg/patch-notes/mw4/2026-11-19",
+   "affects": [
+    "all"
+   ]
+  },
+  {
+   "date": "2026-11-13",
+   "title": "Weapon tuning of 22 weapons",
+   "url": "https://codmunity.gg/patch-notes/mw4/2026-11-13",
+   "affects": [
+    "all"
+   ]
+  }
+ ]
+}

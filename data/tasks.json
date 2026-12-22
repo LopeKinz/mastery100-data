@@ -1,0 +1,487 @@
+{
+ "kinds": [
+  {
+   "id": "headshot",
+   "name": "Headshot",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "from-behind",
+   "name": "From behind",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "hipfire",
+   "name": "Hipfire",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "without-reloading",
+   "name": "Without reloading",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "without-dying",
+   "name": "Without dying",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "without-damage",
+   "name": "Without damage",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "without-releasing",
+   "name": "Trigger held",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "prone",
+   "name": "Prone",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "one-shot",
+   "name": "One shot",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "in-one-match",
+   "name": "In one match",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "double-kill",
+   "name": "Double kill",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "mounted",
+   "name": "Mounted",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "suppressed",
+   "name": "Suppressed",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ],
+   "equip": "Any suppressor"
+  },
+  {
+   "id": "point-blank",
+   "name": "Point blank",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "longshot",
+   "name": "Longshot",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "ads",
+   "name": "Aiming down sights",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "jumping",
+   "name": "Jumping",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "moving",
+   "name": "Moving",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "crouched",
+   "name": "Crouched",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "quickscope",
+   "name": "Quickscope",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "focused",
+   "name": "Focused",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "akimbo",
+   "name": "Akimbo",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ],
+   "equip": "Akimbo"
+  },
+  {
+   "id": "ledge",
+   "name": "Hanging on a ledge",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "direct-hit",
+   "name": "Direct hit",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "destroy",
+   "name": "Killstreaks and vehicles",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "heavy-finisher",
+   "name": "Heavy melee finisher",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "rapid",
+   "name": "Rapid kills",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "stationary",
+   "name": "Standing still",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "sliding",
+   "name": "Sliding",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
+  },
+  {
+   "id": "grenade-launcher",
+   "name": "Grenade launcher",
+   "counts": [],
+   "not": [],
+   "modes": [],
+   "tips": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ],
+   "equip": "Miri 40mm"
+  }
+ ]
+}

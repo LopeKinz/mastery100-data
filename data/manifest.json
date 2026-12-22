@@ -1,0 +1,29 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-22T22:57:56Z",
+ "files": [
+  "camos.json",
+  "cards.json",
+  "classes.json",
+  "events.json",
+  "generated/issues.json",
+  "generated/news.json",
+  "levels.json",
+  "maps.json",
+  "modes.json",
+  "operators.json",
+  "patches.json",
+  "playlists.json",
+  "reticles.json",
+  "tasks.json",
+  "weapons/ar.json",
+  "weapons/launcher.json",
+  "weapons/lmg.json",
+  "weapons/marksman.json",
+  "weapons/melee.json",
+  "weapons/pistol.json",
+  "weapons/shotgun.json",
+  "weapons/smg.json",
+  "weapons/sniper.json"
+ ]
+}

@@ -1,0 +1,53 @@
+name: Validate data
+
+on:
+  push:
+    paths: ["data/**", "tools/**", ".github/workflows/validate-data.yml"]
+  pull_request:
+    paths: ["data/**", "tools/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/sync_news.py --test
+      - run: python tools/test_check.py
+      # A pull request may bring a new file; the list in manifest.json is written on main.
+      - run: python tools/stamp.py && python tools/check_data.py
+
+  # Apps download when "updated" in manifest.json changes, so every change of the content on main gets a new time.
+  # Pushes made with the token of a workflow do not start another one.
+  stamp:
+    needs: check
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Stamp manifest
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if git cat-file -e "$BEFORE^{commit}" 2>/dev/null && git diff --quiet "$BEFORE" HEAD -- data; then
+            echo "Only tools or texts changed, nothing for the apps to download."
+            exit 0
+          fi
+          python3 tools/stamp.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "data: stamp manifest"
+          git pull --rebase --quiet origin main
+          git push

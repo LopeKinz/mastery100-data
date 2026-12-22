@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Problem or idea for the app
+    url: https://github.com/LopeKinz/mastery100/issues/new/choose
+    about: Everything that is not about the data belongs there.

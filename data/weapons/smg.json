@@ -1,0 +1,800 @@
+{
+ "class": "smg",
+ "weapons": [
+  {
+   "id": "iso-nightshade",
+   "name": "ISO Nightshade",
+   "season": 0,
+   "unlockLevel": 4,
+   "maxLevel": 64,
+   "rounds": 30,
+   "reserve": 90,
+   "fireRate": 923,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/3c757d026cad2969f61c434e1d242ad4a9450997.jpg",
+    "crop": [
+     350,
+     112,
+     1272,
+     581
+    ]
+   },
+   "apex": [
+    {
+     "id": "iso-trace",
+     "name": "ISO Trace",
+     "text": "Hits mark the target. The optic then shows where it moves.",
+     "blocks": [
+      "optic",
+      "ammunition"
+     ],
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/3c757d026cad2969f61c434e1d242ad4a9450997.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    12,
+    19,
+    25,
+    31,
+    38,
+    44,
+    50,
+    57
+   ],
+   "special": [
+    {
+     "id": "asphalt",
+     "name": "Asphalt",
+     "level": 22,
+     "task": {
+      "kind": "ads",
+      "amount": 50,
+      "text": "Get 50 kills while aiming down sights"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "black-topo",
+     "name": "Black Topo",
+     "level": 44,
+     "task": {
+      "kind": "double-kill",
+      "amount": 10,
+      "text": "Get 10 double kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "brown",
+     "name": "Brown",
+     "level": 27,
+     "task": {
+      "kind": "without-dying",
+      "amount": 15,
+      "each": 3,
+      "text": "Get 3 kills without dying, 15 times"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "vel-46",
+   "name": "VEL 46",
+   "season": 0,
+   "unlockLevel": 13,
+   "maxLevel": 60,
+   "rounds": 40,
+   "reserve": 120,
+   "fireRate": 952,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/6bd76122ea59272da89376b18bdec549b7876173.jpg",
+    "crop": [
+     482,
+     112,
+     1003,
+     554
+    ]
+   },
+   "apex": [
+    {
+     "id": "vel-46-snap",
+     "name": "VEL 46 Snap",
+     "text": "A sling for very fast weapon swaps. Together with the perk Overkill it allows Quick Draw.",
+     "blocks": [
+      "stock"
+     ],
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/6bd76122ea59272da89376b18bdec549b7876173.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    9,
+    15,
+    22,
+    28,
+    33,
+    40,
+    47,
+    54
+   ],
+   "special": [
+    {
+     "id": "jungle-shadow",
+     "name": "Jungle Shadow",
+     "level": 19,
+     "task": {
+      "kind": "ads",
+      "amount": 50,
+      "text": "Get 50 kills while aiming down sights"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "ghast",
+     "name": "Ghast",
+     "level": 39,
+     "task": {
+      "kind": "prone",
+      "amount": 20,
+      "text": "Get 20 kills while prone"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "gunmetal",
+     "name": "Gunmetal",
+     "level": 60,
+     "task": {
+      "kind": "headshot",
+      "amount": 20,
+      "text": "Get 20 headshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "wz-55-striga",
+   "name": "WZ.55 Striga",
+   "season": 0,
+   "unlockLevel": 21,
+   "maxLevel": 60,
+   "rounds": 25,
+   "reserve": 75,
+   "fireRate": 651,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/88086672817f5b27cdb3a2a543ad59e52ad7e954.jpg",
+    "crop": [
+     668,
+     112,
+     873,
+     579
+    ]
+   },
+   "apex": [
+    {
+     "id": "wz-55-striga-rampage",
+     "name": "WZ.55 Striga Rampage",
+     "text": "One Striga in each hand.",
+     "blocks": [
+      "optic",
+      "stock",
+      "underbarrel"
+     ],
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/88086672817f5b27cdb3a2a543ad59e52ad7e954.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    12,
+    18,
+    23,
+    29,
+    36,
+    41,
+    47,
+    54
+   ],
+   "special": [
+    {
+     "id": "stellation",
+     "name": "Stellation",
+     "level": 20,
+     "task": {
+      "kind": "suppressed",
+      "amount": 50,
+      "text": "Get 50 kills with a suppressor",
+      "equip": "Any suppressor"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "rattlesnake",
+     "name": "Rattlesnake",
+     "level": 41,
+     "task": {
+      "kind": "jumping",
+      "amount": 20,
+      "text": "Get 20 kills while jumping"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "dark-tan",
+     "name": "Dark Tan",
+     "level": 32,
+     "task": {
+      "kind": "point-blank",
+      "amount": 40,
+      "text": "Get 40 point blank kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ppsh-41",
+   "name": "PPSh-41",
+   "season": 0,
+   "unlockLevel": 30,
+   "maxLevel": 62,
+   "rounds": 71,
+   "reserve": 71,
+   "fireRate": 1110,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "underbarrel",
+    "magazine",
+    "stock",
+    "laser",
+    "fire-mods"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/a9c2c4437c4806509eb244414363abd125e795a2.jpg",
+    "crop": [
+     297,
+     152,
+     1372,
+     384
+    ]
+   },
+   "apex": [
+    {
+     "id": "ppsh-41-ember",
+     "name": "PPSh-41 Ember",
+     "text": "Underbarrel launcher for a burst of burning projectiles. The ground burns for a short time.",
+     "blocks": [
+      "barrel",
+      "underbarrel",
+      "magazine"
+     ],
+     "rounds": 53,
+     "reserve": 159,
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/a9c2c4437c4806509eb244414363abd125e795a2.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    11,
+    17,
+    23,
+    31,
+    38,
+    44,
+    51,
+    57
+   ],
+   "special": [
+    {
+     "id": "blackwell",
+     "name": "Blackwell",
+     "level": 20,
+     "task": {
+      "kind": "double-kill",
+      "amount": 10,
+      "text": "Get 10 double kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "iron",
+     "name": "Iron",
+     "level": 41,
+     "task": {
+      "kind": "longshot",
+      "amount": 20,
+      "text": "Get 20 longshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "currents",
+     "name": "Currents",
+     "level": 31,
+     "task": {
+      "kind": "ads",
+      "amount": 100,
+      "text": "Get 100 kills while aiming down sights"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "x-58-nyx",
+   "name": "X-58 Nyx",
+   "season": 0,
+   "unlockLevel": 46,
+   "maxLevel": 53,
+   "rounds": 40,
+   "reserve": 120,
+   "fireRate": 800,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/088becafbdf69019a09435ccb66ae04413899b39.jpg",
+    "crop": [
+     290,
+     167,
+     1410,
+     388
+    ]
+   },
+   "apex": [
+    {
+     "id": "x-58-void",
+     "name": "X-58 Void",
+     "text": "Very quiet subsonic setup. Your kills show no skull, and hits point less clearly to you.",
+     "blocks": [
+      "barrel",
+      "ammunition"
+     ],
+     "fireRate": 714,
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/088becafbdf69019a09435ccb66ae04413899b39.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    9,
+    15,
+    20,
+    25,
+    29,
+    35,
+    42,
+    47
+   ],
+   "special": [
+    {
+     "id": "sniper-veil",
+     "name": "Sniper Veil",
+     "level": 17,
+     "task": {
+      "kind": "moving",
+      "amount": 20,
+      "text": "Get 20 kills while moving"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "carbonated",
+     "name": "Carbonated",
+     "level": 35,
+     "task": {
+      "kind": "longshot",
+      "amount": 20,
+      "text": "Get 20 longshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "lime",
+     "name": "Lime",
+     "level": 24,
+     "task": {
+      "kind": "headshot",
+      "amount": 40,
+      "text": "Get 40 headshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "csg-35",
+   "name": "CSG-35",
+   "season": 1,
+   "unlockText": "Season 1 battle pass, tier 36 (free)",
+   "maxLevel": 42,
+   "rounds": 28,
+   "reserve": 112,
+   "fireRate": 1200,
+   "slots": [
+    "optic",
+    "muzzle",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/1af8adc3ff1745c69bb13c696a7b713d3d109333.jpg",
+    "crop": [
+     860,
+     170,
+     860,
+     490
+    ]
+   },
+   "apex": [
+    {
+     "id": "csg-crossfire",
+     "name": "CSG Crossfire",
+     "text": "One CSG-35 in each hand.",
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/1af8adc3ff1745c69bb13c696a7b713d3d109333.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     },
+     "blocks": []
+    }
+   ],
+   "military": [
+    9,
+    11,
+    15,
+    17,
+    19,
+    23,
+    26,
+    29
+   ],
+   "special": [
+    {
+     "id": "polyhedron",
+     "name": "Polyhedron",
+     "level": 12,
+     "task": {
+      "kind": "without-dying",
+      "amount": 20,
+      "each": 3,
+      "text": "Get 3 kills without dying, 20 times"
+     },
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "id": "rind",
+     "name": "Rind",
+     "level": 21,
+     "task": {
+      "kind": "suppressed",
+      "amount": 50,
+      "text": "Get 50 kills with a suppressor",
+      "equip": "Any suppressor"
+     },
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    {
+     "id": "black-grip",
+     "name": "Black Grip",
+     "level": 32,
+     "task": {
+      "kind": "moving",
+      "amount": 50,
+      "text": "Get 50 kills while moving"
+     },
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/news/app/1938090/view/717920898634482445",
+     "date": "2026-11-05"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

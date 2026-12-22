@@ -1,0 +1,237 @@
+{
+ "operators": [
+  {
+   "id": "min-hee",
+   "name": "Min-Hee",
+   "way": "free",
+   "how": "Available from the start"
+  },
+  {
+   "id": "ctsfo",
+   "name": "CTSFO",
+   "way": "free",
+   "how": "Available from the start"
+  },
+  {
+   "id": "mil-sim-ksk-arctic",
+   "name": "Mil-Sim KSK Arctic",
+   "way": "free",
+   "how": "Available from the start"
+  },
+  {
+   "id": "uctf",
+   "name": "UCTF",
+   "way": "free",
+   "how": "Available from the start"
+  },
+  {
+   "id": "army-sf-airborne",
+   "name": "Army SF Airborne",
+   "way": "free",
+   "how": "Available from the start"
+  },
+  {
+   "id": "blackwell",
+   "name": "Blackwell",
+   "way": "multiplayer",
+   "how": "Multiplayer challenge",
+   "task": {
+    "kind": "without-dying",
+    "amount": 10,
+    "each": 3,
+    "text": "Get 3 operator kills without dying, 10 times"
+   }
+  },
+  {
+   "id": "jae",
+   "name": "Jae",
+   "way": "multiplayer",
+   "how": "Multiplayer challenge",
+   "task": {
+    "kind": "hipfire",
+    "amount": 50,
+    "text": "Get 50 operator hipfire kills"
+   }
+  },
+  {
+   "id": "velikan",
+   "name": "Velikan",
+   "way": "multiplayer",
+   "how": "Multiplayer challenge",
+   "task": {
+    "kind": "double-kill",
+    "amount": 15,
+    "each": 2,
+    "text": "Get 15 operator double kills or better"
+   }
+  },
+  {
+   "id": "valen",
+   "name": "Valen",
+   "way": "multiplayer",
+   "how": "Multiplayer challenge",
+   "task": {
+    "kind": "longshot",
+    "amount": 20,
+    "text": "Get 20 operator longshot kills"
+   }
+  },
+  {
+   "id": "zimo",
+   "name": "Zimo",
+   "way": "multiplayer",
+   "how": "Multiplayer challenge",
+   "task": {
+    "kind": "headshot",
+    "amount": 50,
+    "text": "Get 50 operator headshot kills"
+   }
+  },
+  {
+   "id": "ju-kwon",
+   "name": "Ju Kwon",
+   "way": "level",
+   "how": "Said to come at Prestige Master level 1,000. Activision keeps it secret."
+  },
+  {
+   "id": "cho",
+   "name": "Cho",
+   "way": "campaign",
+   "how": "Campaign: complete the mission Mayhem"
+  },
+  {
+   "id": "dallas",
+   "name": "Dallas",
+   "way": "campaign",
+   "how": "Campaign: complete the mission Hired Gun"
+  },
+  {
+   "id": "luca",
+   "name": "Luca",
+   "way": "campaign",
+   "how": "Campaign: complete the mission Traffic"
+  },
+  {
+   "id": "oh-ji",
+   "name": "Oh-Ji",
+   "way": "campaign",
+   "how": "Campaign: complete the mission Assassins"
+  },
+  {
+   "id": "kal",
+   "name": "Kal",
+   "way": "campaign",
+   "how": "Campaign: complete the mission Defection"
+  },
+  {
+   "id": "dunn",
+   "name": "Dunn",
+   "way": "campaign",
+   "how": "Campaign: complete the mission Counter Attack"
+  },
+  {
+   "id": "west",
+   "name": "West",
+   "way": "campaign",
+   "how": "Campaign: complete the mission Losing Ground"
+  },
+  {
+   "id": "park",
+   "name": "Park",
+   "way": "campaign",
+   "how": "Campaign: complete the mission Decapitation"
+  },
+  {
+   "id": "reece",
+   "name": "Reece",
+   "way": "dmz",
+   "how": "DMZ: reach player level 4"
+  },
+  {
+   "id": "coffey",
+   "name": "Coffey",
+   "way": "dmz",
+   "how": "DMZ: reach player level 9"
+  },
+  {
+   "id": "simone",
+   "name": "Simone",
+   "way": "dmz",
+   "how": "DMZ: reach player level 15"
+  },
+  {
+   "id": "hector",
+   "name": "Hector",
+   "way": "dmz",
+   "how": "DMZ: reach player level 19"
+  },
+  {
+   "id": "hunter-killer",
+   "name": "Hunter Killer",
+   "way": "paid",
+   "how": "Preorder"
+  },
+  {
+   "id": "kyle",
+   "name": "Kyle",
+   "way": "paid",
+   "how": "Call of Duty Endowment Valor Pack"
+  },
+  {
+   "id": "ghost",
+   "name": "Ghost",
+   "way": "paid",
+   "how": "Vault Edition"
+  },
+  {
+   "id": "blix",
+   "name": "Blix",
+   "way": "paid",
+   "how": "Vault Edition"
+  },
+  {
+   "id": "valeria",
+   "name": "Valeria",
+   "way": "paid",
+   "how": "Vault Edition"
+  },
+  {
+   "id": "price",
+   "name": "Price",
+   "way": "paid",
+   "how": "Vault Edition"
+  },
+  {
+   "id": "sas",
+   "name": "SAS",
+   "way": "paid",
+   "how": "Vault Edition"
+  },
+  {
+   "id": "south-korean-sf",
+   "name": "South Korean SF",
+   "way": "paid",
+   "how": "Vault Edition"
+  },
+  {
+   "id": "com-fst",
+   "name": "COM FST",
+   "way": "paid",
+   "how": "Vault Edition"
+  },
+  {
+   "id": "ksk-amphibious",
+   "name": "KSK Amphibious",
+   "way": "paid",
+   "how": "Vault Edition"
+  }
+ ],
+ "standing": "official",
+ "checked": "2026-12-22",
+ "sources": [
+  {
+   "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+   "date": "2026-10-19"
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "modes": [
+  {
+   "id": "tdm",
+   "name": "Team Deathmatch",
+   "minutes": 10,
+   "score": 100,
+   "text": "Kills until one team reaches the limit.",
+   "added": "2026-10-23",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "domination",
+   "name": "Domination",
+   "score": 200,
+   "text": "Three flags to take and hold. Enemies stand still at flags and come from known directions.",
+   "added": "2026-10-23",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "hardpoint",
+   "name": "Hardpoint",
+   "minutes": 5,
+   "score": 250,
+   "text": "One hill that moves every minute. Everybody runs to the same place.",
+   "added": "2026-10-23",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "kill-confirmed",
+   "name": "Kill Confirmed",
+   "minutes": 10,
+   "score": 75,
+   "text": "A kill only counts once somebody picks up the dog tag.",
+   "added": "2026-10-23",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "free-for-all",
+   "name": "Free-For-All",
+   "minutes": 10,
+   "score": 30,
+   "text": "Everybody against everybody. The first three win.",
+   "added": "2026-10-23",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "frontline",
+   "name": "Frontline",
+   "minutes": 10,
+   "text": "Both teams always return to their own base. Kills outside of it count more.",
+   "added": "2026-10-23",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "minutes": {
+     "standing": "official",
+     "note": "The score limit was 100 at launch and was lowered on 17 December. The new number has not been published.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+       "date": "2026-10-21"
+      },
+      {
+       "url": "https://www.gamerfuzion.com/modern-warfare-4-dmz-update-december-18-danger-pay-30-percent-argonaut-nerf-orders-bug-metabolism-verdansk/",
+       "date": "2026-12-18"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "inflation",
+   "name": "Inflation",
+   "minutes": 10,
+   "text": "Kills bring cash. Whoever carries a lot is shown to everybody.",
+   "added": "2026-10-23",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "hijack",
+   "name": "Hijack",
+   "minutes": 4,
+   "score": 300,
+   "text": "Both teams fight for a data spike and plant it at the enemy station. It brings points as long as it stays there.",
+   "added": "2026-10-23",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "search-destroy",
+   "name": "Search & Destroy",
+   "minutes": 2,
+   "score": 6,
+   "rounds": true,
+   "text": "Plant or defuse a bomb. No respawns.",
+   "added": "2026-10-23",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "collateral",
+   "name": "Collateral",
+   "minutes": 2,
+   "score": 6,
+   "rounds": true,
+   "text": "Search & Destroy with money: you buy your weapons before each round, so your own classes are out.",
+   "added": "2026-10-23",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "gunfight",
+   "name": "Gunfight",
+   "minutes": 0.8333,
+   "score": 6,
+   "rounds": true,
+   "text": "Two or three against each other, everybody with the same class, which changes every two rounds.",
+   "added": "2026-10-23",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "combat-outpost",
+   "name": "Combat Outpost",
+   "minutes": 20,
+   "score": 1500,
+   "text": "Ground War: 24 against 24 for outposts, with vehicles.",
+   "added": "2026-10-23",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "text": {
+     "standing": "official",
+     "note": "32 against 32 at launch, 24 against 24 since 23 November.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+       "date": "2026-10-21"
+      },
+      {
+       "url": "https://twistedvoxel.com/modern-warfare-4-november-23-update-patch-notes/",
+       "date": "2026-11-23"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "gun-game",
+   "name": "Gun Game",
+   "minutes": 10,
+   "score": 15,
+   "text": "Every kill gives you the next weapon. You cannot choose, so it is no place for camos.",
+   "added": "2026-10-23",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "infected",
+   "name": "Infected",
+   "text": "Whoever is caught joins the infected.",
+   "added": "2026-10-30",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    },
+    {
+     "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847920302231964",
+     "date": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "id": "possession",
+   "name": "Possession",
+   "text": "A kill puts you into the body and the class of the enemy, so you rarely have your own weapon.",
+   "added": "2026-10-29",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    },
+    {
+     "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847920302231964",
+     "date": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "id": "grind",
+   "name": "Grind",
+   "text": "Collect dog tags and carry them to one of two banks. Enemies wait there in groups.",
+   "added": "2026-11-06",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847920302231964",
+     "date": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "id": "drop-zone",
+   "name": "Drop Zone",
+   "text": "One zone that moves, with killstreaks falling from the sky.",
+   "added": "2026-11-06",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847920302231964",
+     "date": "2026-10-28"
+    }
+   ]
+  },
+  {
+   "id": "counter-attack",
+   "name": "Counter Attack",
+   "text": "Both teams attack and defend at the same time. Three bombs at the enemy station win.",
+   "added": "2026-12-02",
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "date": "2026-12-01"
+    }
+   ]
+  }
+ ]
+}

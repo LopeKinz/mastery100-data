@@ -1,0 +1,1238 @@
+{
+ "maps": [
+  {
+   "id": "cachette",
+   "name": "Cachette",
+   "kind": "6v6",
+   "added": "2026-10-23",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/cachette",
+   "hardpoint": [
+    "Murder Box",
+    "Graffiti",
+    "Central Containers",
+    "Armory",
+    "Garage"
+   ],
+   "bombs": {
+    "a": "Southeast",
+    "b": "Southwest, by Garage"
+   },
+   "flags": {
+    "a": "Southeast",
+    "b": "Murder Box",
+    "c": "Graffiti"
+   },
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "bombs": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-search-destroy-bombsites",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://rankkd.com/guides-tools/call-of-duty-modern-warfare-4/guides/search-and-destroy-tips",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "flags": {
+     "standing": "official",
+     "note": "Described from the official map.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/cachette",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "coal",
+   "name": "Coal",
+   "kind": "6v6",
+   "added": "2026-10-23",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/coal",
+   "hardpoint": [
+    "Conveyor",
+    "Garage",
+    "Stockpiles",
+    "Under Structure",
+    "Sorting"
+   ],
+   "bombs": {
+    "a": "Under Structure",
+    "b": "Stockpiles"
+   },
+   "flags": {
+    "a": "Below Trucks",
+    "b": "Conveyor",
+    "c": "By Garage"
+   },
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "note": "The official map draws hill 2 on top of hill 1.",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "bombs": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-search-destroy-bombsites",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://rankkd.com/guides-tools/call-of-duty-modern-warfare-4/guides/search-and-destroy-tips",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "flags": {
+     "standing": "official",
+     "note": "Described from the official map.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/coal",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "lithium",
+   "name": "Lithium",
+   "kind": "6v6",
+   "added": "2026-10-23",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/lithium",
+   "hardpoint": [
+    "Refinery",
+    "Packaging",
+    "Decontamination",
+    "Warehouse",
+    "Road",
+    "Silos"
+   ],
+   "bombs": {
+    "a": "By Excavator",
+    "b": "Refinery"
+   },
+   "flags": {
+    "a": "Road",
+    "b": "Refinery",
+    "c": "Silos"
+   },
+   "usable": [
+    "Buttons open the garage doors, or lower them until only a slide fits through."
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "bombs": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-search-destroy-bombsites",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://rankkd.com/guides-tools/call-of-duty-modern-warfare-4/guides/search-and-destroy-tips",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "flags": {
+     "standing": "official",
+     "note": "Described from the official map.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/lithium",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "lotus",
+   "name": "Lotus",
+   "kind": "6v6",
+   "added": "2026-10-23",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/lotus",
+   "hardpoint": [
+    "Fish Market",
+    "Hostel",
+    "Boathouse",
+    "Garden",
+    "Restaurant",
+    "Market"
+   ],
+   "bombs": {
+    "a": "Boathouse",
+    "b": "Between Garden and Alley"
+   },
+   "flags": {
+    "a": "Market",
+    "b": "Fish Market",
+    "c": "West, by Residential"
+   },
+   "usable": [
+    "A pipe at Boathouse leads to the lower roof and the upper floor.",
+    "You can swim through the harbour."
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "bombs": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-search-destroy-bombsites",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://rankkd.com/guides-tools/call-of-duty-modern-warfare-4/guides/search-and-destroy-tips",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "flags": {
+     "standing": "official",
+     "note": "Described from the official map.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/lotus",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "mumbai",
+   "name": "Mumbai",
+   "kind": "6v6",
+   "added": "2026-10-23",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/mumbai",
+   "hardpoint": [
+    "Slums",
+    "Market",
+    "Main Street",
+    "Market Street",
+    "Hideout"
+   ],
+   "bombs": {
+    "a": "Market",
+    "b": "North of Slums"
+   },
+   "flags": {
+    "a": "Main Street, west end",
+    "b": "Slums",
+    "c": "Market Street, west end"
+   },
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "bombs": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-search-destroy-bombsites",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://rankkd.com/guides-tools/call-of-duty-modern-warfare-4/guides/search-and-destroy-tips",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "flags": {
+     "standing": "official",
+     "note": "Described from the official map.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/mumbai",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "munition",
+   "name": "Munition",
+   "kind": "6v6",
+   "added": "2026-10-23",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/munition",
+   "hardpoint": [
+    "Convoy",
+    "Missile Cache",
+    "Main Gate",
+    "Sky Bridge",
+    "Courtyard",
+    "Water Tower"
+   ],
+   "bombs": {
+    "a": "Missile Cache",
+    "b": "Convoy"
+   },
+   "flags": {
+    "a": "Mural",
+    "b": "Convoy",
+    "c": "Water Tower"
+   },
+   "usable": [
+    "The green gate opens and closes.",
+    "A ladder and a truck lead up to the bridge."
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "bombs": {
+     "standing": "conflict",
+     "note": "The official map shows the bomb sites of Lotus here, and RankKD names other places. These two are from Breaking Point.",
+     "sources": [
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-search-destroy-bombsites",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://rankkd.com/guides-tools/call-of-duty-modern-warfare-4/guides/search-and-destroy-tips",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "flags": {
+     "standing": "official",
+     "note": "Described from the official map.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/munition",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "usable": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "nautical",
+   "name": "Nautical",
+   "kind": "6v6",
+   "added": "2026-10-23",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/nautical",
+   "hardpoint": [
+    "Store",
+    "Front Deck",
+    "Restaurant",
+    "Passenger Cabin",
+    "Rear Deck"
+   ],
+   "bombs": {
+    "a": "North side, by Store",
+    "b": "South side, middle"
+   },
+   "flags": {
+    "a": "Rear Deck",
+    "b": "Store",
+    "c": "Front Deck"
+   },
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "bombs": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-search-destroy-bombsites",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://rankkd.com/guides-tools/call-of-duty-modern-warfare-4/guides/search-and-destroy-tips",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "flags": {
+     "standing": "official",
+     "note": "Described from the official map.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/nautical",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "reactor-u92",
+   "name": "Reactor U92",
+   "kind": "6v6",
+   "added": "2026-10-23",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/reactor-u92",
+   "hardpoint": [
+    "Reactor Hall",
+    "Waste Treatment",
+    "Loading Dock",
+    "Pump Station",
+    "Transformers"
+   ],
+   "bombs": {
+    "a": "Reactor Hall",
+    "b": "South of Transformers"
+   },
+   "flags": {
+    "a": "Pump Station",
+    "b": "Loading Dock",
+    "c": "Northeast"
+   },
+   "usable": [
+    "A button on the wall moves the two large roller doors in the middle."
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "bombs": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-search-destroy-bombsites",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://rankkd.com/guides-tools/call-of-duty-modern-warfare-4/guides/search-and-destroy-tips",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "flags": {
+     "standing": "official",
+     "note": "Described from the official map.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/reactor-u92",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "usable": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rooftops",
+   "name": "Rooftops",
+   "kind": "6v6",
+   "added": "2026-10-23",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/rooftops",
+   "hardpoint": [
+    "Laundry Room",
+    "Fans",
+    "Greenhouse",
+    "Center",
+    "Patio",
+    "Pigeon Coop"
+   ],
+   "bombs": {
+    "a": "Patio",
+    "b": "Center"
+   },
+   "flags": {
+    "a": "Fans",
+    "b": "Center",
+    "c": "Greenhouse"
+   },
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "bombs": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-search-destroy-bombsites",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://rankkd.com/guides-tools/call-of-duty-modern-warfare-4/guides/search-and-destroy-tips",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "flags": {
+     "standing": "official",
+     "note": "Described from the official map.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/rooftops",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "sentry",
+   "name": "Sentry",
+   "kind": "6v6",
+   "added": "2026-10-23",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/sentry",
+   "hardpoint": [
+    "Control Center",
+    "Barracks",
+    "Dome",
+    "Driveway",
+    "Utility"
+   ],
+   "bombs": {
+    "a": "Barracks",
+    "b": "Dome"
+   },
+   "flags": {
+    "a": "Barracks",
+    "b": "Control Center",
+    "c": "Southwest, by Dome"
+   },
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "bombs": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-search-destroy-bombsites",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://rankkd.com/guides-tools/call-of-duty-modern-warfare-4/guides/search-and-destroy-tips",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "flags": {
+     "standing": "official",
+     "note": "Described from the official map.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/sentry",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "silkworm",
+   "name": "Silkworm",
+   "kind": "6v6",
+   "added": "2026-10-23",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/silkworm",
+   "hardpoint": [
+    "Subway Entrance",
+    "Apartment Alley",
+    "Game Room",
+    "Main Street",
+    "Storefront Alley",
+    "Convenience Store"
+   ],
+   "bombs": {
+    "a": "Apartment Alley",
+    "b": "Game Room"
+   },
+   "flags": {
+    "a": "Main Street, south end",
+    "b": "Subway Entrance",
+    "c": "Storefront Alley"
+   },
+   "usable": [
+    "Cars on Main Street catch fire and explode when the engine is hit."
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "bombs": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-search-destroy-bombsites",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://rankkd.com/guides-tools/call-of-duty-modern-warfare-4/guides/search-and-destroy-tips",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "flags": {
+     "standing": "official",
+     "note": "Described from the official map.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/silkworm",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "transit-213",
+   "name": "Transit 213",
+   "kind": "6v6",
+   "added": "2026-10-23",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/transit-213",
+   "hardpoint": [
+    "Center Lot",
+    "Repair Shop",
+    "Dumpster",
+    "Apartments",
+    "Luggage"
+   ],
+   "bombs": {
+    "a": "Southeast",
+    "b": "West, by Dumpster"
+   },
+   "flags": {
+    "a": "Northwest, by Dumpster",
+    "b": "Center Lot",
+    "c": "Southeast"
+   },
+   "usable": [
+    "You can go inside the buses in Center Lot."
+   ],
+   "names": [
+    "Repair Shop: hill 2 lies in the northeast. The official map gives that name to a place in the southeast."
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "bombs": {
+     "standing": "one-source",
+     "note": "Breaking Point does not list this map.",
+     "sources": [
+      {
+       "url": "https://rankkd.com/guides-tools/call-of-duty-modern-warfare-4/guides/search-and-destroy-tips",
+       "date": "2026-12-22"
+      }
+     ]
+    },
+    "flags": {
+     "standing": "official",
+     "note": "Described from the official map.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/launch/transit-213",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "shipment",
+   "name": "Shipment",
+   "kind": "small",
+   "added": "2026-10-27",
+   "hardpoint": [
+    "Center",
+    "Port Corner",
+    "Back Wall",
+    "Port Spawn",
+    "Car Hill"
+   ],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "one-source",
+     "note": "Order not confirmed.",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "backstab",
+   "name": "Backstab",
+   "kind": "6v6",
+   "added": "2026-11-06",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/s1/backstab",
+   "hardpoint": [
+    "Center Yard",
+    "Barn",
+    "Clinic",
+    "Sniper House",
+    "Shack"
+   ],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847920302231964",
+     "date": "2026-10-28"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "canyon",
+   "name": "Canyon",
+   "kind": "6v6",
+   "added": "2026-11-06",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/s1/canyon",
+   "hardpoint": [
+    "Convoy Ambush",
+    "Lower Cliff Path",
+    "Cave",
+    "Upper Cliff Path",
+    "Abandoned Shack"
+   ],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847920302231964",
+     "date": "2026-10-28"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      },
+      {
+       "url": "https://www.breakingpoint.gg/posts/modern-warfare-4-hardpoint-rotations",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "shoot-house",
+   "name": "Shoot House",
+   "kind": "6v6",
+   "added": "2026-11-06",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/s1/shoothouse",
+   "hardpoint": [
+    "Center",
+    "Shanty Town",
+    "Containers",
+    "Junkyard",
+    "Truck"
+   ],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847920302231964",
+     "date": "2026-10-28"
+    }
+   ],
+   "values": {
+    "hardpoint": {
+     "standing": "one-source",
+     "note": "Order not confirmed.",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "ministry",
+   "name": "Ministry",
+   "kind": "6v6",
+   "added": "2026-12-02",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/s1/ministry",
+   "hardpoint": [],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "overflow",
+   "name": "Overflow",
+   "kind": "6v6",
+   "added": "2026-12-02",
+   "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/s1/overflow",
+   "hardpoint": [],
+   "usable": [
+    "A pipe leads into the upper office."
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "date": "2026-12-01"
+    }
+   ],
+   "values": {
+    "usable": {
+     "standing": "one-source",
+     "note": "Seen by one site.",
+     "sources": [
+      {
+       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "stairway",
+   "name": "Stairway",
+   "kind": "small",
+   "added": "2026-12-04",
+   "hardpoint": [],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "hallway",
+   "name": "Hallway",
+   "kind": "small",
+   "added": "2026-12-04",
+   "hardpoint": [],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/12/call-of-duty-modern-warfare-4-warzone-season-1-reloaded-announcement",
+     "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "imjin-farmland",
+   "name": "Imjin Farmland",
+   "kind": "ground-war",
+   "added": "2026-10-23",
+   "hardpoint": [],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "wolves-stadium",
+   "name": "Wolves Stadium",
+   "kind": "ground-war",
+   "added": "2026-10-23",
+   "hardpoint": [],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "forest",
+   "name": "Forest",
+   "kind": "ground-war",
+   "added": "2026-10-23",
+   "hardpoint": [],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "cafe",
+   "name": "Cafe",
+   "kind": "gunfight",
+   "added": "2026-10-23",
+   "hardpoint": [],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "library",
+   "name": "Library",
+   "kind": "gunfight",
+   "added": "2026-10-23",
+   "hardpoint": [],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "nyc",
+   "name": "NYC",
+   "kind": "gunfight",
+   "added": "2026-10-23",
+   "hardpoint": [],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "smuggler",
+   "name": "Smuggler",
+   "kind": "gunfight",
+   "added": "2026-10-23",
+   "hardpoint": [],
+   "usable": [],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  },
+  {
+   "id": "kill-block",
+   "name": "Kill Block",
+   "kind": "kill-block",
+   "added": "2026-10-23",
+   "hardpoint": [],
+   "usable": [
+    "The three parts of the map change between rounds. Crash is one fixed combination of them."
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
+     "date": "2026-10-21"
+    }
+   ]
+  }
+ ]
+}

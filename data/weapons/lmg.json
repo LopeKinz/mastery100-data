@@ -1,0 +1,403 @@
+{
+ "class": "lmg",
+ "weapons": [
+  {
+   "id": "finn-lmg",
+   "name": "FiNN LMG",
+   "season": 0,
+   "unlockLevel": 4,
+   "maxLevel": 59,
+   "rounds": 100,
+   "reserve": 100,
+   "fireRate": 587,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/1d1e3f61ac10eb61bab5eb1d985548bf1cffab75.jpg",
+    "crop": [
+     180,
+     118,
+     1559,
+     465
+    ]
+   },
+   "apex": [
+    {
+     "id": "finn-adverse",
+     "name": "FiNN Adverse",
+     "text": "Takes the limit off the fire rate. Long bursts overheat the gun until it has cooled down.",
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/1d1e3f61ac10eb61bab5eb1d985548bf1cffab75.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     },
+     "blocks": []
+    }
+   ],
+   "military": [
+    12,
+    18,
+    24,
+    31,
+    37,
+    42,
+    48,
+    53
+   ],
+   "special": [
+    {
+     "id": "desert-tactics",
+     "name": "Desert Tactics",
+     "level": 18,
+     "task": {
+      "kind": "point-blank",
+      "amount": 20,
+      "text": "Get 20 point blank kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "green-tiger",
+     "name": "Green Tiger",
+     "level": 38,
+     "task": {
+      "kind": "without-reloading",
+      "amount": 10,
+      "each": 2,
+      "text": "Get 2 kills without reloading, 10 times"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "thunderhead",
+     "name": "Thunderhead",
+     "level": 37,
+     "task": {
+      "kind": "longshot",
+      "amount": 30,
+      "text": "Get 30 longshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "type-73",
+   "name": "Type 73",
+   "season": 0,
+   "unlockLevel": 9,
+   "maxLevel": 65,
+   "rounds": 60,
+   "reserve": 60,
+   "fireRate": 821,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/a40b642b7826ab3b1616c036b5cd83b30e7c2151.jpg",
+    "crop": [
+     180,
+     112,
+     1556,
+     582
+    ]
+   },
+   "apex": [
+    {
+     "id": "type-73-assault",
+     "name": "Type 73 Assault",
+     "text": "Magazine on top with explosive rounds, but only 30 of them.",
+     "blocks": [
+      "magazine",
+      "ammunition"
+     ],
+     "rounds": 30,
+     "reserve": 90,
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/a40b642b7826ab3b1616c036b5cd83b30e7c2151.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    12,
+    19,
+    26,
+    34,
+    41,
+    48,
+    55,
+    61
+   ],
+   "special": [
+    {
+     "id": "ash-pine",
+     "name": "Ash Pine",
+     "level": 23,
+     "task": {
+      "kind": "mounted",
+      "amount": 20,
+      "text": "Get 20 kills while mounted"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "outcrop",
+     "name": "Outcrop",
+     "level": 24,
+     "task": {
+      "kind": "double-kill",
+      "amount": 10,
+      "text": "Get 10 double kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "foxtrail",
+     "name": "Foxtrail",
+     "level": 35,
+     "task": {
+      "kind": "headshot",
+      "amount": 40,
+      "text": "Get 40 headshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "apoc-338",
+   "name": "APOC-338",
+   "season": 0,
+   "unlockLevel": 44,
+   "maxLevel": 56,
+   "rounds": 50,
+   "reserve": 100,
+   "fireRate": 554,
+   "slots": [
+    "optic",
+    "muzzle",
+    "barrel",
+    "underbarrel",
+    "magazine",
+    "rear-grip",
+    "stock",
+    "laser",
+    "ammunition"
+   ],
+   "picture": {
+    "url": "https://clan.steamstatic.com/images/42501705/7107024c9eae56a72c3e4494ca1b353678f78f4e.jpg",
+    "crop": [
+     194,
+     163,
+     1556,
+     357
+    ]
+   },
+   "apex": [
+    {
+     "id": "apoc-338-praetor",
+     "name": "APOC-338 Praetor",
+     "text": "Semi-automatic with a belt of ten rounds. Lighter, and every round hits harder.",
+     "blocks": [
+      "magazine"
+     ],
+     "fireRate": 310,
+     "rounds": 10,
+     "reserve": 60,
+     "picture": {
+      "url": "https://clan.steamstatic.com/images/42501705/7107024c9eae56a72c3e4494ca1b353678f78f4e.jpg",
+      "crop": [
+       642,
+       706,
+       694,
+       340
+      ]
+     }
+    }
+   ],
+   "military": [
+    9,
+    15,
+    22,
+    26,
+    33,
+    40,
+    44,
+    51
+   ],
+   "special": [
+    {
+     "id": "phantom-flux",
+     "name": "Phantom Flux",
+     "level": 15,
+     "task": {
+      "kind": "hipfire",
+      "amount": 20,
+      "text": "Get 20 hipfire kills"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "mineral",
+     "name": "Mineral",
+     "level": 36,
+     "task": {
+      "kind": "longshot",
+      "amount": 20,
+      "text": "Get 20 longshots"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "id": "tiger-swipe",
+     "name": "Tiger Swipe",
+     "level": 35,
+     "task": {
+      "kind": "prone",
+      "amount": 100,
+      "text": "Get 100 kills while prone"
+     },
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   ],
+   "standing": "official",
+   "checked": "2026-12-22",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-launch-multiplayer-operators-weapons-equipment-create-a-class",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "military": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://github.com/ItchyBeard/Divergence",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

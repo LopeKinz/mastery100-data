@@ -1,0 +1,25 @@
+name: Something is wrong
+description: A number, a task, a date or a name does not match the game
+title: "Wrong: "
+labels: [wrong data]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+      description: The name as the app shows it. If you came from the app, it is filled in.
+      placeholder: e.g. Han 86, Stormwave
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What does the game say?
+      description: The exact number or text. A screenshot is the best proof, just drop it here.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link
+      description: Only if you have one.
