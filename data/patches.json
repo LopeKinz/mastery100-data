@@ -11,47 +11,2209 @@
   {
    "date": "2026-12-14",
    "title": "Weapon tuning: ten weapons better, JAK 12 and the Cronen Osprey's Apex weaker",
-   "url": "https://codmunity.gg/patch-notes/mw4/2026-12-14",
+   "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
    "affects": [
-    "all"
+    "cronen-osprey",
+    "csg-35",
+    "finn-lmg",
+    "han-86",
+    "jak-12",
+    "mar-9",
+    "mosin-nagant",
+    "rezi-12",
+    "warlord",
+    "wz-55-striga",
+    "x-58-nyx"
+   ],
+   "changes": [
+    {
+     "id": "cronen-osprey",
+     "name": "Highest damage up to",
+     "before": "25.4 m",
+     "after": "30.23 m",
+     "better": true
+    },
+    {
+     "id": "cronen-osprey",
+     "name": "Middle damage 1 up to",
+     "before": "41.15 m",
+     "after": "44.83 m",
+     "better": true
+    },
+    {
+     "id": "cronen-osprey",
+     "apex": "cronen-helix-mk-ii",
+     "name": "Highest damage",
+     "before": "31",
+     "after": "28",
+     "better": false
+    },
+    {
+     "id": "cronen-osprey",
+     "apex": "cronen-helix-mk-ii",
+     "name": "Middle damage 1 up to",
+     "before": "42.42 m",
+     "after": "37.59 m",
+     "better": false
+    },
+    {
+     "id": "han-86",
+     "name": "Damage to head",
+     "before": "1.3",
+     "after": "1.35",
+     "better": true
+    },
+    {
+     "id": "han-86",
+     "apex": "han-x20-skybreaker",
+     "name": "20mm airburst lethal explosion radius",
+     "after": "+9.5%",
+     "better": true
+    },
+    {
+     "id": "csg-35",
+     "name": "View and gun kick",
+     "after": "-6%",
+     "better": true
+    },
+    {
+     "id": "csg-35",
+     "apex": "csg-crossfire",
+     "name": "Highest damage up to",
+     "before": "6.6 m",
+     "after": "8.89 m",
+     "better": true
+    },
+    {
+     "id": "csg-35",
+     "apex": "csg-crossfire",
+     "name": "Middle damage 1 up to",
+     "before": "21.08 m",
+     "after": "23.62 m",
+     "better": true
+    },
+    {
+     "id": "csg-35",
+     "apex": "csg-crossfire",
+     "name": "Damage to legs",
+     "before": "0.9",
+     "after": "1",
+     "better": true
+    },
+    {
+     "id": "wz-55-striga",
+     "name": "Lowest damage",
+     "before": "19",
+     "after": "21",
+     "better": true
+    },
+    {
+     "id": "wz-55-striga",
+     "apex": "wz-55-striga-rampage",
+     "name": "Highest damage up to",
+     "before": "9.14 m",
+     "after": "9.65 m",
+     "better": true
+    },
+    {
+     "id": "wz-55-striga",
+     "apex": "wz-55-striga-rampage",
+     "name": "Middle damage 1 up to",
+     "before": "14.22 m",
+     "after": "15.24 m",
+     "better": true
+    },
+    {
+     "id": "wz-55-striga",
+     "apex": "wz-55-striga-rampage",
+     "name": "Middle damage 2 up to",
+     "before": "19.56 m",
+     "after": "20.32 m",
+     "better": true
+    },
+    {
+     "id": "wz-55-striga",
+     "apex": "wz-55-striga-rampage",
+     "name": "Middle damage 3 up to",
+     "before": "24.38 m",
+     "after": "25.15 m",
+     "better": true
+    },
+    {
+     "id": "x-58-nyx",
+     "apex": "x-58-void",
+     "name": "Highest damage",
+     "before": "23",
+     "after": "24",
+     "better": true
+    },
+    {
+     "id": "warlord",
+     "name": "Middle damage 1 up to",
+     "before": "4.32 m",
+     "after": "5.33 m",
+     "better": true
+    },
+    {
+     "id": "warlord",
+     "name": "Sprint to fire speed",
+     "after": "+8%",
+     "better": true
+    },
+    {
+     "id": "warlord",
+     "name": "Jog speed",
+     "after": "+1.1%",
+     "better": true
+    },
+    {
+     "id": "warlord",
+     "name": "Aiming move speed",
+     "after": "+2.5%",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "name": "Middle damage 1 up to",
+     "before": "5.59 m",
+     "after": "6.6 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "name": "Middle damage 2 up to",
+     "before": "7.62 m",
+     "after": "8.64 m",
+     "better": true
+    },
+    {
+     "id": "jak-12",
+     "name": "Highest damage up to",
+     "before": "3.3 m",
+     "after": "2.54 m",
+     "better": false
+    },
+    {
+     "id": "jak-12",
+     "name": "Middle damage 1 up to",
+     "before": "5.33 m",
+     "after": "4.57 m",
+     "better": false
+    },
+    {
+     "id": "jak-12",
+     "name": "Middle damage 2",
+     "before": "20",
+     "after": "17",
+     "better": false
+    },
+    {
+     "id": "jak-12",
+     "name": "Middle damage 3",
+     "before": "16",
+     "after": "13",
+     "better": false
+    },
+    {
+     "id": "jak-12",
+     "apex": "jak-barrage",
+     "name": "Highest damage",
+     "before": "63",
+     "after": "91",
+     "better": true
+    },
+    {
+     "id": "jak-12",
+     "apex": "jak-barrage",
+     "name": "Highest damage up to",
+     "before": "3.81 m",
+     "after": "5.33 m",
+     "better": true
+    },
+    {
+     "id": "jak-12",
+     "apex": "jak-barrage",
+     "name": "Middle damage 1",
+     "before": "44",
+     "after": "54",
+     "better": true
+    },
+    {
+     "id": "jak-12",
+     "apex": "jak-barrage",
+     "name": "Middle damage 1 up to",
+     "before": "6.1 m",
+     "after": "24.13 m",
+     "better": true
+    },
+    {
+     "id": "jak-12",
+     "apex": "jak-barrage",
+     "name": "Middle damage 2",
+     "before": "34",
+     "after": "removed"
+    },
+    {
+     "id": "jak-12",
+     "apex": "jak-barrage",
+     "name": "Middle damage 2 up to",
+     "before": "13.97 m",
+     "after": "removed"
+    },
+    {
+     "id": "jak-12",
+     "apex": "jak-barrage",
+     "name": "Middle damage 3",
+     "before": "32",
+     "after": "removed"
+    },
+    {
+     "id": "jak-12",
+     "apex": "jak-barrage",
+     "name": "Middle damage 3 up to",
+     "before": "24.13 m",
+     "after": "removed"
+    },
+    {
+     "id": "finn-lmg",
+     "apex": "finn-adverse",
+     "name": "Highest damage up to",
+     "before": "21.34 m",
+     "after": "25.91 m",
+     "better": true
+    },
+    {
+     "id": "finn-lmg",
+     "apex": "finn-adverse",
+     "name": "Middle damage 1",
+     "before": "20",
+     "after": "21",
+     "better": true
+    },
+    {
+     "id": "finn-lmg",
+     "apex": "finn-adverse",
+     "name": "Middle damage 1 up to",
+     "before": "38.61 m",
+     "after": "41.4 m",
+     "better": true
+    },
+    {
+     "id": "finn-lmg",
+     "apex": "finn-adverse",
+     "name": "Lowest damage",
+     "before": "17",
+     "after": "19",
+     "better": true
+    },
+    {
+     "id": "mosin-nagant",
+     "apex": "mosin-harpoon",
+     "name": "Aiming move, jog, and strafe speeds",
+     "after": "+3.5%",
+     "better": true
+    },
+    {
+     "id": "mosin-nagant",
+     "apex": "mosin-harpoon",
+     "name": "Muzzle velocity",
+     "after": "+9%",
+     "better": true
+    },
+    {
+     "id": "mar-9",
+     "name": "Aim down sights",
+     "before": "330 ms",
+     "after": "320 ms",
+     "better": true
+    },
+    {
+     "id": "mar-9",
+     "name": "Leave the sights",
+     "before": "380 ms",
+     "after": "370 ms",
+     "better": true
+    },
+    {
+     "id": "mar-9",
+     "apex": "mar-9e1",
+     "name": "Middle damage 1 up to",
+     "before": "40.89 m",
+     "after": "41.91 m",
+     "better": true
+    },
+    {
+     "id": "mar-9",
+     "apex": "mar-9e1",
+     "name": "Lowest damage",
+     "before": "21",
+     "after": "23",
+     "better": true
+    }
    ]
   },
   {
    "date": "2026-12-02",
    "title": "Season 1 Reloaded with weapon tuning",
-   "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1851095567573506",
+   "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
    "affects": [
     "axion",
-    "hyeon-burst",
     "cronen-squall",
-    "oden",
-    "patriot-xmr",
     "csg-35",
-    "x-58-nyx",
-    "warlord",
-    "rezi-12",
-    "mosin-nagant",
-    "oris-8-6",
-    "mar-9",
     "finn-lmg",
+    "hyeon-burst",
+    "mar-9",
+    "mosin-nagant",
+    "oden",
+    "oris-8-6",
+    "patriot-xmr",
+    "rezi-12",
     "type-73",
+    "warlord",
+    "x-58-nyx",
     "maps"
+   ],
+   "changes": [
+    {
+     "id": "axion",
+     "name": "Highest damage up to",
+     "before": "24.89 m",
+     "after": "29.21 m",
+     "better": true
+    },
+    {
+     "id": "axion",
+     "name": "Damage to lower torso",
+     "before": "1",
+     "after": "1.1",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "name": "Highest damage up to",
+     "before": "22.86 m",
+     "after": "29.21 m",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "name": "Lowest damage",
+     "before": "22",
+     "after": "25",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-auto",
+     "name": "Highest damage",
+     "before": "34",
+     "after": "31",
+     "better": false
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-auto",
+     "name": "Highest damage up to",
+     "before": "33.53 m",
+     "after": "29.97 m",
+     "better": false
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-auto",
+     "name": "Lowest damage",
+     "before": "30",
+     "after": "29",
+     "better": false
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-auto",
+     "name": "Damage to lower torso",
+     "before": "1",
+     "after": "1.1",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-auto",
+     "name": "Damage to neck",
+     "before": "1",
+     "after": "1.1",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-auto",
+     "name": "Damage to upper torso",
+     "before": "1",
+     "after": "1.1",
+     "better": true
+    },
+    {
+     "id": "cronen-squall",
+     "name": "Highest damage",
+     "before": "28",
+     "after": "29",
+     "better": true
+    },
+    {
+     "id": "cronen-squall",
+     "name": "Damage to head",
+     "before": "1.35",
+     "after": "1.45",
+     "better": true
+    },
+    {
+     "id": "cronen-squall",
+     "name": "Damage to lower torso",
+     "before": "1",
+     "after": "1.1",
+     "better": true
+    },
+    {
+     "id": "oden",
+     "name": "Damage to head",
+     "before": "1.4",
+     "after": "1.48",
+     "better": true
+    },
+    {
+     "id": "patriot-xmr",
+     "name": "Damage to head",
+     "before": "1.3",
+     "after": "1.35",
+     "better": true
+    },
+    {
+     "id": "csg-35",
+     "name": "Highest damage up to",
+     "before": "11.18 m",
+     "after": "12.7 m",
+     "better": true
+    },
+    {
+     "id": "csg-35",
+     "name": "Middle damage 1 up to",
+     "before": "22.61 m",
+     "after": "25.4 m",
+     "better": true
+    },
+    {
+     "id": "csg-35",
+     "name": "Damage to legs",
+     "before": "0.95",
+     "after": "1",
+     "better": true
+    },
+    {
+     "id": "x-58-nyx",
+     "name": "Highest damage up to",
+     "before": "12.45 m",
+     "after": "13.97 m",
+     "better": true
+    },
+    {
+     "id": "warlord",
+     "name": "Middle damage 1 up to",
+     "before": "4.06 m",
+     "after": "4.32 m",
+     "better": true
+    },
+    {
+     "id": "warlord",
+     "name": "Middle damage 2 up to",
+     "before": "6.86 m",
+     "after": "7.37 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "name": "Middle damage 1 up to",
+     "before": "4.57 m",
+     "after": "5.59 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "name": "Middle damage 2 up to",
+     "before": "7.11 m",
+     "after": "7.62 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "name": "Middle damage 3 up to",
+     "before": "9.14 m",
+     "after": "10.41 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "name": "Lowest damage",
+     "before": "14",
+     "after": "15",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "apex": "rezi-12-enforcer",
+     "name": "Middle damage 1 up to",
+     "before": "5.33 m",
+     "after": "6.1 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "apex": "rezi-12-enforcer",
+     "name": "Middle damage 2 up to",
+     "before": "7.87 m",
+     "after": "8.64 m",
+     "better": true
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Highest damage up to",
+     "before": "43.18 m",
+     "after": "40.64 m",
+     "better": false
+    },
+    {
+     "id": "oris-8-6",
+     "name": "Highest damage up to",
+     "before": "22.61 m",
+     "after": "21.59 m",
+     "better": false
+    },
+    {
+     "id": "mar-9",
+     "apex": "mar-9e1",
+     "name": "Middle damage 1",
+     "before": "24",
+     "after": "25",
+     "better": true
+    },
+    {
+     "id": "finn-lmg",
+     "apex": "finn-adverse",
+     "name": "Highest damage",
+     "before": "20",
+     "after": "25",
+     "better": true
+    },
+    {
+     "id": "finn-lmg",
+     "apex": "finn-adverse",
+     "name": "Middle damage 1",
+     "before": "19",
+     "after": "20",
+     "better": true
+    },
+    {
+     "id": "finn-lmg",
+     "apex": "finn-adverse",
+     "name": "Lowest damage",
+     "before": "16",
+     "after": "17",
+     "better": true
+    },
+    {
+     "id": "finn-lmg",
+     "apex": "finn-adverse",
+     "name": "Damage to legs",
+     "before": "0.9",
+     "after": "1",
+     "better": true
+    },
+    {
+     "id": "type-73",
+     "apex": "type-73-assault",
+     "name": "Highest damage",
+     "before": "25",
+     "after": "33",
+     "better": true
+    }
    ]
   },
   {
    "date": "2026-11-19",
    "title": "Weapon tuning",
-   "url": "https://codmunity.gg/patch-notes/mw4/2026-11-19",
+   "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
    "affects": [
-    "all"
+    "cronen-squall",
+    "csg-35",
+    "finn-lmg",
+    "hyeon-burst",
+    "iso-nightshade",
+    "kastov-762",
+    "m4",
+    "mosin-nagant",
+    "oden",
+    "patriot-xmr",
+    "ppsh-41",
+    "rezi-12",
+    "type-73",
+    "x-58-nyx"
+   ],
+   "changes": [
+    {
+     "id": "m4",
+     "name": "Damage to head",
+     "before": "1.3",
+     "after": "1.35",
+     "better": true
+    },
+    {
+     "id": "cronen-squall",
+     "name": "Highest damage up to",
+     "before": "27.94 m",
+     "after": "31.24 m",
+     "better": true
+    },
+    {
+     "id": "cronen-squall",
+     "name": "Middle damage 1 up to",
+     "before": "43.18 m",
+     "after": "47.24 m",
+     "better": true
+    },
+    {
+     "id": "cronen-squall",
+     "name": "Lowest damage",
+     "before": "22",
+     "after": "24",
+     "better": true
+    },
+    {
+     "id": "oden",
+     "name": "Highest damage up to",
+     "before": "33.02 m",
+     "after": "36.83 m",
+     "better": true
+    },
+    {
+     "id": "oden",
+     "name": "Lowest damage",
+     "before": "32",
+     "after": "34",
+     "better": true
+    },
+    {
+     "id": "patriot-xmr",
+     "name": "Lowest damage",
+     "before": "24",
+     "after": "25",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-auto",
+     "name": "Highest damage up to",
+     "before": "26.42 m",
+     "after": "33.53 m",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-auto",
+     "name": "Lowest damage",
+     "before": "29",
+     "after": "30",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-auto",
+     "name": "Damage to head",
+     "before": "1.3",
+     "after": "1.4",
+     "better": true
+    },
+    {
+     "id": "kastov-762",
+     "apex": "kastov-545",
+     "name": "Highest damage up to",
+     "before": "11.02 m",
+     "after": "13.72 m",
+     "better": true
+    },
+    {
+     "id": "kastov-762",
+     "apex": "kastov-545",
+     "name": "Middle damage 1 up to",
+     "before": "20.57 m",
+     "after": "27.69 m",
+     "better": true
+    },
+    {
+     "id": "csg-35",
+     "name": "Highest damage up to",
+     "before": "10.41 m",
+     "after": "11.18 m",
+     "better": true
+    },
+    {
+     "id": "csg-35",
+     "name": "Middle damage 1 up to",
+     "before": "19.81 m",
+     "after": "22.61 m",
+     "better": true
+    },
+    {
+     "id": "iso-nightshade",
+     "name": "Highest damage up to",
+     "before": "12.45 m",
+     "after": "13.97 m",
+     "better": true
+    },
+    {
+     "id": "iso-nightshade",
+     "name": "Damage to legs",
+     "before": "0.95",
+     "after": "1",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Highest damage",
+     "before": "18",
+     "after": "19",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Damage to lower torso",
+     "before": "1",
+     "after": "1.06",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Damage to neck",
+     "before": "1",
+     "after": "1.06",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Damage to upper torso",
+     "before": "1",
+     "after": "1.06",
+     "better": true
+    },
+    {
+     "id": "x-58-nyx",
+     "name": "Highest damage up to",
+     "before": "11.94 m",
+     "after": "12.45 m",
+     "better": true
+    },
+    {
+     "id": "finn-lmg",
+     "name": "Highest damage",
+     "before": "30",
+     "after": "31",
+     "better": true
+    },
+    {
+     "id": "finn-lmg",
+     "name": "Highest damage up to",
+     "before": "21.84 m",
+     "after": "20.32 m",
+     "better": false
+    },
+    {
+     "id": "finn-lmg",
+     "name": "Damage to lower torso",
+     "before": "1",
+     "after": "1.1",
+     "better": true
+    },
+    {
+     "id": "type-73",
+     "name": "Highest damage",
+     "before": "22",
+     "after": "23",
+     "better": true
+    },
+    {
+     "id": "type-73",
+     "name": "Lowest damage",
+     "before": "19",
+     "after": "20",
+     "better": true
+    },
+    {
+     "id": "type-73",
+     "name": "Damage to lower torso",
+     "before": "1",
+     "after": "1.1",
+     "better": true
+    },
+    {
+     "id": "type-73",
+     "apex": "type-73-assault",
+     "name": "Highest damage",
+     "before": "24",
+     "after": "25",
+     "better": true
+    },
+    {
+     "id": "type-73",
+     "apex": "type-73-assault",
+     "name": "Middle damage 1",
+     "before": "23",
+     "after": "24",
+     "better": true
+    },
+    {
+     "id": "type-73",
+     "apex": "type-73-assault",
+     "name": "Middle damage 1 up to",
+     "before": "43.13 m",
+     "after": "58.42 m",
+     "better": true
+    },
+    {
+     "id": "type-73",
+     "apex": "type-73-assault",
+     "name": "Damage to lower torso",
+     "before": "1",
+     "after": "1.1",
+     "better": true
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Highest damage",
+     "before": "95",
+     "after": "91",
+     "better": false
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Highest damage up to",
+     "before": "14.99 m",
+     "after": "43.18 m",
+     "better": true
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Middle damage 1",
+     "before": "93",
+     "after": "86",
+     "better": false
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Middle damage 1 up to",
+     "before": "44.96 m",
+     "after": "58.42 m",
+     "better": true
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Middle damage 2",
+     "before": "86",
+     "after": "removed"
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Middle damage 2 up to",
+     "before": "58.42 m",
+     "after": "removed"
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Lowest damage",
+     "before": "60",
+     "after": "68",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "part": "Explosive Slug Round",
+     "name": "Middle damage 1 up to",
+     "before": "27.69 m",
+     "after": "29.59 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "part": "Explosive Slug Round",
+     "name": "Muzzle velocity",
+     "before": "220 m/s",
+     "after": "245 m/s",
+     "better": true
+    }
    ]
   },
   {
    "date": "2026-11-13",
    "title": "Weapon tuning of 22 weapons",
-   "url": "https://codmunity.gg/patch-notes/mw4/2026-11-13",
+   "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
    "affects": [
-    "all"
+    "50-gs",
+    "attachments",
+    "axion",
+    "class-ar",
+    "class-lmg",
+    "class-pistol",
+    "class-smg",
+    "cronen-squall",
+    "csg-35",
+    "finn-lmg",
+    "han-86",
+    "hyeon-burst",
+    "iso-nightshade",
+    "kastov-762",
+    "krait-p68",
+    "m4",
+    "mar-9",
+    "mojave-357",
+    "mosin-nagant",
+    "oden",
+    "oris-8-6",
+    "patriot-xmr",
+    "ppsh-41",
+    "rezi-12",
+    "sang-9mm",
+    "warlord",
+    "wz-55-striga",
+    "x-58-nyx"
+   ],
+   "changes": [
+    {
+     "id": "class-ar",
+     "name": "Flinch received",
+     "after": "-25.4%",
+     "better": true
+    },
+    {
+     "id": "class-ar",
+     "name": "Flinch inflicted",
+     "after": "-7.8%",
+     "better": false
+    },
+    {
+     "id": "axion",
+     "name": "Middle damage 1 up to",
+     "before": "38.61 m",
+     "after": "40.13 m",
+     "better": true
+    },
+    {
+     "id": "axion",
+     "name": "Muzzle velocity",
+     "before": "470 m/s",
+     "after": "500 m/s",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "name": "Highest damage up to",
+     "before": "21.34 m",
+     "after": "22.86 m",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "name": "Middle damage 1 up to",
+     "before": "42.93 m",
+     "after": "45.72 m",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "name": "Damage to neck",
+     "before": "1.1",
+     "after": "1.13",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "name": "Damage to upper torso",
+     "before": "1.1",
+     "after": "1.13",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "name": "Flinch received",
+     "after": "-5.6%",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "name": "Flinch inflicted",
+     "after": "-7.8%",
+     "better": false
+    },
+    {
+     "id": "m4",
+     "name": "Highest damage up to",
+     "before": "27.94 m",
+     "after": "35.31 m",
+     "better": true
+    },
+    {
+     "id": "cronen-squall",
+     "name": "Highest damage up to",
+     "before": "26.42 m",
+     "after": "27.94 m",
+     "better": true
+    },
+    {
+     "id": "cronen-squall",
+     "name": "Middle damage 1 up to",
+     "before": "37.34 m",
+     "after": "43.18 m",
+     "better": true
+    },
+    {
+     "id": "oden",
+     "name": "Middle damage 1 up to",
+     "before": "50.04 m",
+     "after": "58.42 m",
+     "better": true
+    },
+    {
+     "id": "patriot-xmr",
+     "name": "Highest damage up to",
+     "before": "33.53 m",
+     "after": "35.56 m",
+     "better": true
+    },
+    {
+     "id": "patriot-xmr",
+     "name": "Middle damage 1",
+     "before": "24",
+     "after": "removed"
+    },
+    {
+     "id": "patriot-xmr",
+     "name": "Middle damage 1 up to",
+     "before": "50.04 m",
+     "after": "removed"
+    },
+    {
+     "id": "patriot-xmr",
+     "name": "Lowest damage",
+     "before": "22",
+     "after": "24",
+     "better": true
+    },
+    {
+     "id": "patriot-xmr",
+     "name": "Muzzle velocity",
+     "before": "620 m/s",
+     "after": "640 m/s",
+     "better": true
+    },
+    {
+     "id": "patriot-xmr",
+     "name": "Leave the sights",
+     "before": "0.4 s",
+     "after": "0.39 s",
+     "better": true
+    },
+    {
+     "id": "han-86",
+     "name": "Highest damage up to",
+     "before": "30.48 m",
+     "after": "32 m",
+     "better": true
+    },
+    {
+     "id": "kastov-762",
+     "name": "Highest damage up to",
+     "before": "26.67 m",
+     "after": "28.7 m",
+     "better": true
+    },
+    {
+     "id": "kastov-762",
+     "name": "Middle damage 1 up to",
+     "before": "42.16 m",
+     "after": "44.07 m",
+     "better": true
+    },
+    {
+     "id": "class-smg",
+     "name": "Flinch received",
+     "after": "-15.6%",
+     "better": true
+    },
+    {
+     "id": "class-smg",
+     "name": "Flinch inflicted",
+     "after": "-15.5%",
+     "better": false
+    },
+    {
+     "id": "csg-35",
+     "name": "Middle damage 1 up to",
+     "before": "19.18 m",
+     "after": "19.81 m",
+     "better": true
+    },
+    {
+     "id": "csg-35",
+     "name": "Middle damage 2",
+     "before": "14",
+     "after": "removed"
+    },
+    {
+     "id": "csg-35",
+     "name": "Middle damage 2 up to",
+     "before": "26.29 m",
+     "after": "removed"
+    },
+    {
+     "id": "csg-35",
+     "name": "Lowest damage",
+     "before": "13",
+     "after": "14",
+     "better": true
+    },
+    {
+     "id": "iso-nightshade",
+     "name": "Highest damage up to",
+     "before": "11.68 m",
+     "after": "12.45 m",
+     "better": true
+    },
+    {
+     "id": "iso-nightshade",
+     "name": "Middle damage 1 up to",
+     "before": "20.45 m",
+     "after": "22.99 m",
+     "better": true
+    },
+    {
+     "id": "iso-nightshade",
+     "name": "Middle damage 2",
+     "before": "15",
+     "after": "removed"
+    },
+    {
+     "id": "iso-nightshade",
+     "name": "Middle damage 2 up to",
+     "before": "27.94 m",
+     "after": "removed"
+    },
+    {
+     "id": "iso-nightshade",
+     "name": "Lowest damage",
+     "before": "14",
+     "after": "16",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Highest damage up to",
+     "before": "10.8 m",
+     "after": "13.34 m",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Middle damage 1 up to",
+     "before": "20.19 m",
+     "after": "21.34 m",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Middle damage 2",
+     "before": "14",
+     "after": "removed"
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Middle damage 2 up to",
+     "before": "28.83 m",
+     "after": "removed"
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Lowest damage",
+     "before": "13",
+     "after": "14",
+     "better": true
+    },
+    {
+     "id": "wz-55-striga",
+     "name": "Highest damage up to",
+     "before": "11.94 m",
+     "after": "14.61 m",
+     "better": true
+    },
+    {
+     "id": "wz-55-striga",
+     "name": "Middle damage 1 up to",
+     "before": "21.34 m",
+     "after": "28.7 m",
+     "better": true
+    },
+    {
+     "id": "x-58-nyx",
+     "name": "Highest damage up to",
+     "before": "10.8 m",
+     "after": "11.94 m",
+     "better": true
+    },
+    {
+     "id": "x-58-nyx",
+     "name": "Middle damage 1 up to",
+     "before": "19.94 m",
+     "after": "21.59 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "name": "Middle damage 1 up to",
+     "before": "4.06 m",
+     "after": "4.57 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "name": "Middle damage 2 up to",
+     "before": "6.35 m",
+     "after": "7.11 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "name": "Middle damage 3 up to",
+     "before": "8.76 m",
+     "after": "9.14 m",
+     "better": true
+    },
+    {
+     "id": "warlord",
+     "name": "Middle damage 1 up to",
+     "before": "3.81 m",
+     "after": "4.06 m",
+     "better": true
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Highest damage",
+     "before": "93",
+     "after": "95",
+     "better": true
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Highest damage up to",
+     "before": "40.13 m",
+     "after": "14.99 m",
+     "better": false
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Middle damage 1",
+     "before": "86",
+     "after": "93",
+     "better": true
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Middle damage 1 up to",
+     "before": "55.63 m",
+     "after": "44.96 m",
+     "better": false
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Middle damage 2",
+     "after": "86",
+     "better": true
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Middle damage 2 up to",
+     "after": "58.42 m",
+     "better": true
+    },
+    {
+     "id": "oris-8-6",
+     "name": "Flinch received",
+     "after": "+9.6%",
+     "better": false
+    },
+    {
+     "id": "mar-9",
+     "name": "Highest damage up to",
+     "before": "19.81 m",
+     "after": "21.34 m",
+     "better": true
+    },
+    {
+     "id": "mar-9",
+     "name": "Middle damage 1 up to",
+     "before": "28.7 m",
+     "after": "30.23 m",
+     "better": true
+    },
+    {
+     "id": "mar-9",
+     "name": "Flinch received",
+     "after": "-20.7%",
+     "better": true
+    },
+    {
+     "id": "mar-9",
+     "apex": "mar-9e1",
+     "name": "Highest damage up to",
+     "before": "25.15 m",
+     "after": "27.94 m",
+     "better": true
+    },
+    {
+     "id": "mar-9",
+     "apex": "mar-9e1",
+     "name": "Flinch received",
+     "after": "-20.7%",
+     "better": true
+    },
+    {
+     "id": "class-lmg",
+     "name": "Flinch received",
+     "after": "-19.3%",
+     "better": true
+    },
+    {
+     "id": "class-lmg",
+     "name": "Flinch inflicted",
+     "after": "-13.3%",
+     "better": false
+    },
+    {
+     "id": "finn-lmg",
+     "apex": "finn-adverse",
+     "name": "Highest damage up to",
+     "before": "15.98 m",
+     "after": "21.34 m",
+     "better": true
+    },
+    {
+     "id": "finn-lmg",
+     "apex": "finn-adverse",
+     "name": "Middle damage 1 up to",
+     "before": "35.05 m",
+     "after": "38.61 m",
+     "better": true
+    },
+    {
+     "id": "finn-lmg",
+     "apex": "finn-adverse",
+     "name": "Damage to legs",
+     "before": "0.86",
+     "after": "0.9",
+     "better": true
+    },
+    {
+     "id": "finn-lmg",
+     "apex": "finn-adverse",
+     "name": "Damage to arms",
+     "before": "0.86",
+     "after": "1",
+     "better": true
+    },
+    {
+     "id": "class-pistol",
+     "name": "Flinch received",
+     "after": "-17.8%",
+     "better": true
+    },
+    {
+     "id": "class-pistol",
+     "name": "Flinch inflicted",
+     "after": "-4.5%",
+     "better": false
+    },
+    {
+     "id": "50-gs",
+     "name": "Middle damage 1 up to",
+     "before": "42.04 m",
+     "after": "43.56 m",
+     "better": true
+    },
+    {
+     "id": "50-gs",
+     "name": "Lowest damage",
+     "before": "45",
+     "after": "46",
+     "better": true
+    },
+    {
+     "id": "krait-p68",
+     "name": "Middle damage 1",
+     "before": "39",
+     "after": "40",
+     "better": true
+    },
+    {
+     "id": "krait-p68",
+     "name": "Lowest damage",
+     "before": "30",
+     "after": "32",
+     "better": true
+    },
+    {
+     "id": "krait-p68",
+     "name": "Damage to head",
+     "before": "1.3",
+     "after": "1.4",
+     "better": true
+    },
+    {
+     "id": "sang-9mm",
+     "name": "Middle damage 1 up to",
+     "before": "18.54 m",
+     "after": "20.07 m",
+     "better": true
+    },
+    {
+     "id": "sang-9mm",
+     "name": "Middle damage 2 up to",
+     "before": "25.91 m",
+     "after": "27.94 m",
+     "better": true
+    },
+    {
+     "id": "mojave-357",
+     "apex": "mojave-lawless",
+     "name": "Middle damage 1 up to",
+     "before": "12.19 m",
+     "after": "13.72 m",
+     "better": true
+    },
+    {
+     "id": "attachments",
+     "name": "Aim grips: flinch received",
+     "after": "-2.0%",
+     "better": true
+    },
+    {
+     "id": "attachments",
+     "name": "Heavy stocks: flinch received",
+     "after": "-1.1%",
+     "better": true
+    },
+    {
+     "id": "attachments",
+     "name": "Ammunition types: flinch inflicted",
+     "after": "+30.8%",
+     "better": true
+    }
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "title": "Weapon tuning",
+   "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+   "affects": [
+    "apoc-338",
+    "axion",
+    "han-86",
+    "hyeon-burst",
+    "iso-nightshade",
+    "kastov-762",
+    "krait-p68",
+    "m4",
+    "mosin-nagant",
+    "oris-8-6",
+    "patriot-xmr",
+    "ppsh-41",
+    "rezi-12",
+    "type-73",
+    "vel-46",
+    "wz-55-striga",
+    "x-58-nyx"
+   ],
+   "changes": [
+    {
+     "id": "axion",
+     "name": "Middle damage 1 up to",
+     "before": "34.8 m",
+     "after": "38.61 m",
+     "better": true
+    },
+    {
+     "id": "axion",
+     "name": "Muzzle velocity",
+     "before": "415 m/s",
+     "after": "470 m/s",
+     "better": true
+    },
+    {
+     "id": "han-86",
+     "name": "Damage to head",
+     "before": "1.25",
+     "after": "1.3",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "name": "Middle damage 1",
+     "before": "24",
+     "after": "25",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-hyperburst",
+     "name": "Highest damage",
+     "before": "30",
+     "after": "23",
+     "better": false
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-hyperburst",
+     "name": "Highest damage up to",
+     "before": "24.64 m",
+     "after": "30.99 m",
+     "better": true
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-hyperburst",
+     "name": "Middle damage 1",
+     "before": "28",
+     "after": "removed"
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-hyperburst",
+     "name": "Middle damage 1 up to",
+     "before": "36.58 m",
+     "after": "removed"
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-hyperburst",
+     "name": "Lowest damage",
+     "before": "25",
+     "after": "20",
+     "better": false
+    },
+    {
+     "id": "kastov-762",
+     "name": "Middle damage 1",
+     "before": "24",
+     "after": "25",
+     "better": true
+    },
+    {
+     "id": "kastov-762",
+     "name": "Middle damage 1 up to",
+     "before": "40.13 m",
+     "after": "42.16 m",
+     "better": true
+    },
+    {
+     "id": "kastov-762",
+     "name": "Damage to head",
+     "before": "1.33",
+     "after": "1.35",
+     "better": true
+    },
+    {
+     "id": "kastov-762",
+     "name": "Damage to neck",
+     "before": "1.08",
+     "after": "1.1",
+     "better": true
+    },
+    {
+     "id": "kastov-762",
+     "name": "Damage to upper torso",
+     "before": "1.08",
+     "after": "1.1",
+     "better": true
+    },
+    {
+     "id": "m4",
+     "name": "Highest damage up to",
+     "before": "25.91 m",
+     "after": "27.94 m",
+     "better": true
+    },
+    {
+     "id": "m4",
+     "name": "Damage to head",
+     "before": "1.25",
+     "after": "1.3",
+     "better": true
+    },
+    {
+     "id": "m4",
+     "apex": "m4-hurricane",
+     "name": "Highest damage up to",
+     "before": "10.49 m",
+     "after": "11.68 m",
+     "better": true
+    },
+    {
+     "id": "patriot-xmr",
+     "name": "Highest damage up to",
+     "before": "31.24 m",
+     "after": "33.53 m",
+     "better": true
+    },
+    {
+     "id": "patriot-xmr",
+     "name": "Aiming move speed",
+     "before": "2.22 m/s",
+     "after": "2.26 m/s",
+     "better": true
+    },
+    {
+     "id": "iso-nightshade",
+     "name": "Highest damage up to",
+     "before": "10.54 m",
+     "after": "11.68 m",
+     "better": true
+    },
+    {
+     "id": "iso-nightshade",
+     "name": "Lowest damage",
+     "before": "13",
+     "after": "14",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Middle damage 2",
+     "before": "13",
+     "after": "14",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Lowest damage",
+     "before": "12",
+     "after": "13",
+     "better": true
+    },
+    {
+     "id": "vel-46",
+     "name": "Highest damage up to",
+     "before": "10.13 m",
+     "after": "9.65 m",
+     "better": false
+    },
+    {
+     "id": "vel-46",
+     "name": "Middle damage 1 up to",
+     "before": "17.27 m",
+     "after": "16.51 m",
+     "better": false
+    },
+    {
+     "id": "vel-46",
+     "name": "Middle damage 2 up to",
+     "before": "25.15 m",
+     "after": "24.13 m",
+     "better": false
+    },
+    {
+     "id": "vel-46",
+     "name": "Lowest damage",
+     "before": "13",
+     "after": "14",
+     "better": true
+    },
+    {
+     "id": "wz-55-striga",
+     "name": "Highest damage",
+     "before": "26",
+     "after": "27",
+     "better": true
+    },
+    {
+     "id": "wz-55-striga",
+     "name": "Middle damage 2",
+     "before": "18",
+     "after": "removed"
+    },
+    {
+     "id": "wz-55-striga",
+     "name": "Middle damage 2 up to",
+     "before": "30.23 m",
+     "after": "removed"
+    },
+    {
+     "id": "wz-55-striga",
+     "name": "Lowest damage",
+     "before": "17",
+     "after": "19",
+     "better": true
+    },
+    {
+     "id": "wz-55-striga",
+     "name": "Damage to head",
+     "before": "1.3",
+     "after": "1.4",
+     "better": true
+    },
+    {
+     "id": "x-58-nyx",
+     "name": "Middle damage 2",
+     "before": "15",
+     "after": "16",
+     "better": true
+    },
+    {
+     "id": "x-58-nyx",
+     "name": "Lowest damage",
+     "before": "13",
+     "after": "14",
+     "better": true
+    },
+    {
+     "id": "apoc-338",
+     "name": "Lowest damage",
+     "before": "33",
+     "after": "32",
+     "better": false
+    },
+    {
+     "id": "apoc-338",
+     "name": "Damage to head",
+     "before": "1.35",
+     "after": "1.3",
+     "better": false
+    },
+    {
+     "id": "type-73",
+     "name": "Highest damage up to",
+     "before": "24.89 m",
+     "after": "25.53 m",
+     "better": true
+    },
+    {
+     "id": "type-73",
+     "name": "Damage to head",
+     "before": "1.25",
+     "after": "1.3",
+     "better": true
+    },
+    {
+     "id": "type-73",
+     "apex": "type-73-assault",
+     "name": "Highest damage up to",
+     "before": "22.23 m",
+     "after": "24.13 m",
+     "better": true
+    },
+    {
+     "id": "type-73",
+     "apex": "type-73-assault",
+     "name": "Middle damage 1",
+     "before": "22",
+     "after": "23",
+     "better": true
+    },
+    {
+     "id": "type-73",
+     "apex": "type-73-assault",
+     "name": "Middle damage 1 up to",
+     "before": "41.91 m",
+     "after": "43.13 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "name": "Middle damage 1 up to",
+     "before": "4.57 m",
+     "after": "4.95 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "name": "Middle damage 2 up to",
+     "before": "6.35 m",
+     "after": "6.86 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "name": "Middle damage 3 up to",
+     "before": "8.76 m",
+     "after": "10.29 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "name": "Lowest damage",
+     "before": "14",
+     "after": "16",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "apex": "rezi-12-enforcer",
+     "name": "Middle damage 1 up to",
+     "before": "5.08 m",
+     "after": "5.33 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "apex": "rezi-12-enforcer",
+     "name": "Middle damage 2 up to",
+     "before": "7.37 m",
+     "after": "7.87 m",
+     "better": true
+    },
+    {
+     "id": "rezi-12",
+     "apex": "rezi-12-enforcer",
+     "name": "Lowest damage",
+     "before": "19",
+     "after": "20",
+     "better": true
+    },
+    {
+     "id": "mosin-nagant",
+     "name": "Highest damage up to",
+     "before": "36.83 m",
+     "after": "40.13 m",
+     "better": true
+    },
+    {
+     "id": "oris-8-6",
+     "name": "Highest damage up to",
+     "before": "19.05 m",
+     "after": "22.61 m",
+     "better": true
+    },
+    {
+     "id": "oris-8-6",
+     "name": "Lowest damage",
+     "before": "58",
+     "after": "63",
+     "better": true
+    },
+    {
+     "id": "krait-p68",
+     "name": "Highest damage up to",
+     "before": "8.89 m",
+     "after": "9.4 m",
+     "better": true
+    },
+    {
+     "id": "krait-p68",
+     "name": "Middle damage 1 up to",
+     "before": "20.32 m",
+     "after": "21.08 m",
+     "better": true
+    },
+    {
+     "id": "krait-p68",
+     "name": "Damage to lower torso",
+     "before": "1",
+     "after": "1.1",
+     "better": true
+    }
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "title": "Weapon tuning",
+   "url": "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes",
+   "affects": [
+    "apoc-338",
+    "finn-lmg",
+    "han-86",
+    "hyeon-burst",
+    "iso-nightshade",
+    "kastov-762",
+    "m4",
+    "oden",
+    "patriot-xmr",
+    "ppsh-41",
+    "type-73",
+    "vel-46",
+    "warlord",
+    "wz-55-striga",
+    "x-58-nyx"
+   ],
+   "changes": [
+    {
+     "id": "han-86",
+     "name": "Highest damage up to",
+     "before": "28.45 m",
+     "after": "30.48 m",
+     "better": true
+    },
+    {
+     "id": "han-86",
+     "name": "Damage to neck",
+     "before": "1.1",
+     "after": "1",
+     "better": false
+    },
+    {
+     "id": "han-86",
+     "name": "Damage to upper torso",
+     "before": "1.1",
+     "after": "1",
+     "better": false
+    },
+    {
+     "id": "kastov-762",
+     "name": "Highest damage up to",
+     "before": "24.13 m",
+     "after": "26.67 m",
+     "better": true
+    },
+    {
+     "id": "m4",
+     "name": "Highest damage up to",
+     "before": "25.15 m",
+     "after": "25.91 m",
+     "better": true
+    },
+    {
+     "id": "oden",
+     "name": "Damage to neck",
+     "before": "1.2",
+     "after": "1.1",
+     "better": false
+    },
+    {
+     "id": "oden",
+     "name": "Damage to upper torso",
+     "before": "1.2",
+     "after": "1.1",
+     "better": false
+    },
+    {
+     "id": "oden",
+     "name": "Damage to lower torso",
+     "before": "1.1",
+     "after": "1",
+     "better": false
+    },
+    {
+     "id": "oden",
+     "apex": "oden-sentinel",
+     "name": "Highest damage up to",
+     "before": "22.1 m",
+     "after": "20.83 m",
+     "better": false
+    },
+    {
+     "id": "oden",
+     "apex": "oden-sentinel",
+     "name": "Middle damage 1 up to",
+     "before": "45.97 m",
+     "after": "44.2 m",
+     "better": false
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-hyperburst",
+     "name": "Full auto: highest damage",
+     "before": "37",
+     "after": "34",
+     "better": false
+    },
+    {
+     "id": "hyeon-burst",
+     "apex": "hyeon-hyperburst",
+     "name": "Full auto: highest damage up to",
+     "before": "24.64 m",
+     "after": "30.99 m",
+     "better": true
+    },
+    {
+     "id": "patriot-xmr",
+     "part": "EXP Haste 80L 14\"",
+     "name": "Recoil penalty",
+     "before": "8%",
+     "after": "6%",
+     "better": true
+    },
+    {
+     "id": "patriot-xmr",
+     "part": "FJX Fury IV Grip",
+     "name": "Recoil penalty",
+     "before": "5%",
+     "after": "4%",
+     "better": true
+    },
+    {
+     "id": "iso-nightshade",
+     "name": "Damage to arms",
+     "before": "0.95",
+     "after": "1",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Aim down sights",
+     "before": "300 ms",
+     "after": "280 ms",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Aiming strafe movement speed",
+     "before": "2.75 m/s",
+     "after": "2.78 m/s",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Crouch speed",
+     "before": "2.17 m/s",
+     "after": "2.19 m/s",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Hipfire movement speed",
+     "before": "4.19 m/s",
+     "after": "4.2 m/s",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Movement speed",
+     "before": "4.66 m/s",
+     "after": "4.7 m/s",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Sprint speed",
+     "before": "6.18 m/s",
+     "after": "6.21 m/s",
+     "better": true
+    },
+    {
+     "id": "ppsh-41",
+     "name": "Damage to arms",
+     "before": "0.95",
+     "after": "1",
+     "better": true
+    },
+    {
+     "id": "vel-46",
+     "name": "Damage to arms",
+     "before": "0.95",
+     "after": "1",
+     "better": true
+    },
+    {
+     "id": "wz-55-striga",
+     "name": "Highest damage up to",
+     "before": "11.18 m",
+     "after": "11.94 m",
+     "better": true
+    },
+    {
+     "id": "wz-55-striga",
+     "name": "Middle damage 1 up to",
+     "before": "20.95 m",
+     "after": "21.34 m",
+     "better": true
+    },
+    {
+     "id": "wz-55-striga",
+     "name": "Damage to arms",
+     "before": "0.95",
+     "after": "1",
+     "better": true
+    },
+    {
+     "id": "x-58-nyx",
+     "name": "Damage to head",
+     "before": "1.25",
+     "after": "1.3",
+     "better": true
+    },
+    {
+     "id": "x-58-nyx",
+     "name": "Damage to arms",
+     "before": "0.95",
+     "after": "1",
+     "better": true
+    },
+    {
+     "id": "x-58-nyx",
+     "apex": "x-58-void",
+     "name": "Highest damage up to",
+     "before": "11.1 m",
+     "after": "11.68 m",
+     "better": true
+    },
+    {
+     "id": "x-58-nyx",
+     "apex": "x-58-void",
+     "name": "Middle damage 1 up to",
+     "before": "20.02 m",
+     "after": "20.7 m",
+     "better": true
+    },
+    {
+     "id": "apoc-338",
+     "name": "Middle damage 1",
+     "before": "38",
+     "after": "37",
+     "better": false
+    },
+    {
+     "id": "apoc-338",
+     "name": "Middle damage 1 up to",
+     "before": "50.29 m",
+     "after": "48.26 m",
+     "better": false
+    },
+    {
+     "id": "apoc-338",
+     "name": "Lowest damage",
+     "before": "35",
+     "after": "33",
+     "better": false
+    },
+    {
+     "id": "finn-lmg",
+     "name": "Middle damage 1 up to",
+     "before": "43.69 m",
+     "after": "41.15 m",
+     "better": false
+    },
+    {
+     "id": "finn-lmg",
+     "name": "Damage to upper arms",
+     "before": "1.1",
+     "after": "1",
+     "better": false
+    },
+    {
+     "id": "type-73",
+     "apex": "type-73-assault",
+     "name": "Lowest damage",
+     "before": "19",
+     "after": "20",
+     "better": true
+    },
+    {
+     "id": "warlord",
+     "part": "12G Slug Rounds",
+     "name": "Middle damage 2 up to",
+     "before": "22.86 m",
+     "after": "20.57 m",
+     "better": false
+    }
    ]
   }
  ]

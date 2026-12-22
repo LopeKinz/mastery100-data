@@ -68,10 +68,18 @@
       "amount": 10,
       "text": "Get 10 hipfire kills"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/kg-7-vulcan/",
+       "date": "2026-10-31"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -85,10 +93,18 @@
       "amount": 20,
       "text": "Get 20 headshots"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/kg-7-vulcan/",
+       "date": "2026-10-31"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -96,17 +112,25 @@
     {
      "id": "tension",
      "name": "Tension",
-     "level": 47,
+     "level": 75,
      "task": {
       "kind": "without-damage",
       "amount": 20,
       "each": 2,
       "text": "Get 2 kills without taking damage, 20 times"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/kg-7-vulcan/",
+       "date": "2026-10-31"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -122,11 +146,15 @@
    ],
    "values": {
     "military": {
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
-       "date": "2026-12-03"
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/kg-7-vulcan/",
+       "date": "2026-10-31"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
       }
      ]
     }
@@ -202,10 +230,18 @@
       "each": 3,
       "text": "Get 3 kills without dying, 10 times"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -219,10 +255,18 @@
       "amount": 20,
       "text": "Get 20 kills while mounted"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -230,17 +274,25 @@
     {
      "id": "dread-plague",
      "name": "Dread Plague",
-     "level": 43,
+     "level": 54,
      "task": {
       "kind": "rapid",
       "amount": 20,
       "each": 2,
       "text": "Get 2 kills within 5 seconds, 20 times"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -256,13 +308,21 @@
    ],
    "values": {
     "military": {
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
+    },
+    "unlockLevel": {
+     "standing": "official",
+     "note": "From the table in Activision's post. The text about the weapon in the same post says 10."
     }
    }
   },
@@ -335,10 +395,18 @@
       "each": 2,
       "text": "Get 2 kills within 5 seconds, 10 times"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/signal-50/",
+       "date": "2026-10-31"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -352,10 +420,18 @@
       "amount": 20,
       "text": "Get 20 quickscope kills"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/signal-50/",
+       "date": "2026-10-31"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -363,16 +439,24 @@
     {
      "id": "sunburn",
      "name": "Sunburn",
-     "level": 44,
+     "level": 74,
      "task": {
       "kind": "longshot",
       "amount": 40,
       "text": "Get 40 longshots"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/signal-50/",
+       "date": "2026-10-31"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -388,13 +472,21 @@
    ],
    "values": {
     "military": {
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
-       "date": "2026-12-03"
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/signal-50/",
+       "date": "2026-10-31"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
       }
      ]
+    },
+    "unlockLevel": {
+     "standing": "official",
+     "note": "From the table in Activision's post. The text about the weapon in the same post says 35."
     }
    }
   }

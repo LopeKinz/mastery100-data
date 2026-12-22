@@ -44,7 +44,26 @@
        340
       ]
      },
-     "blocks": []
+     "blocks": [],
+     "damage": {
+      "steps": [
+       {
+        "amount": 25,
+        "until": 25.91
+       },
+       {
+        "amount": 21,
+        "until": 41.4
+       },
+       {
+        "amount": 19
+       }
+      ],
+      "times": {
+       "arms": 1.0,
+       "legs": 1.0
+      }
+     }
     }
    ],
    "military": [
@@ -67,10 +86,18 @@
       "amount": 20,
       "text": "Get 20 point blank kills"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -86,9 +113,14 @@
       "text": "Get 2 kills without reloading, 10 times"
      },
      "standing": "one-source",
+     "note": "A recording from before the release says level 39.",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -96,16 +128,21 @@
     {
      "id": "thunderhead",
      "name": "Thunderhead",
-     "level": 37,
+     "level": 59,
      "task": {
       "kind": "longshot",
       "amount": 30,
       "text": "Get 30 longshots"
      },
      "standing": "one-source",
+     "note": "A recording from before the release says level 60, when the weapon still had 60 levels.",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -120,14 +157,46 @@
     }
    ],
    "values": {
-    "military": {
-     "standing": "one-source",
+    "damage": {
+     "standing": "official",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+       "date": "2026-11-19"
+      }
+     ]
+    },
+    "military": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
+    }
+   },
+   "damage": {
+    "steps": [
+     {
+      "amount": 31,
+      "until": 20.32
+     },
+     {
+      "amount": 28,
+      "until": 41.15
+     },
+     {
+      "amount": 26
+     }
+    ],
+    "times": {
+     "arms": 1.0,
+     "stomach": 1.1
     }
    }
   },
@@ -179,6 +248,24 @@
        694,
        340
       ]
+     },
+     "damage": {
+      "steps": [
+       {
+        "amount": 33,
+        "until": 24.13
+       },
+       {
+        "amount": 24,
+        "until": 58.42
+       },
+       {
+        "amount": 20
+       }
+      ],
+      "times": {
+       "stomach": 1.1
+      }
      }
     }
    ],
@@ -202,10 +289,18 @@
       "amount": 20,
       "text": "Get 20 kills while mounted"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/type-73/",
+       "date": "2026-10-31"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -213,16 +308,24 @@
     {
      "id": "outcrop",
      "name": "Outcrop",
-     "level": 24,
+     "level": 45,
      "task": {
       "kind": "double-kill",
       "amount": 10,
       "text": "Get 10 double kills"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/type-73/",
+       "date": "2026-10-31"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -230,16 +333,24 @@
     {
      "id": "foxtrail",
      "name": "Foxtrail",
-     "level": 35,
+     "level": 65,
      "task": {
       "kind": "headshot",
       "amount": 40,
       "text": "Get 40 headshots"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/type-73/",
+       "date": "2026-10-31"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -254,14 +365,46 @@
     }
    ],
    "values": {
-    "military": {
-     "standing": "one-source",
+    "damage": {
+     "standing": "official",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
-       "date": "2026-12-03"
+       "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+       "date": "2026-11-19"
       }
      ]
+    },
+    "military": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/type-73/",
+       "date": "2026-10-31"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      }
+     ]
+    }
+   },
+   "damage": {
+    "steps": [
+     {
+      "amount": 23,
+      "until": 25.53
+     },
+     {
+      "amount": 21,
+      "until": 46.99
+     },
+     {
+      "amount": 20
+     }
+    ],
+    "times": {
+     "head": 1.3,
+     "stomach": 1.1
     }
    }
   },
@@ -336,10 +479,18 @@
       "amount": 20,
       "text": "Get 20 hipfire kills"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -353,10 +504,18 @@
       "amount": 20,
       "text": "Get 20 longshots"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -364,16 +523,24 @@
     {
      "id": "tiger-swipe",
      "name": "Tiger Swipe",
-     "level": 35,
+     "level": 56,
      "task": {
       "kind": "prone",
       "amount": 100,
       "text": "Get 100 kills while prone"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -388,14 +555,45 @@
     }
    ],
    "values": {
-    "military": {
-     "standing": "one-source",
+    "damage": {
+     "standing": "official",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+       "date": "2026-11-05"
+      }
+     ]
+    },
+    "military": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
+    }
+   },
+   "damage": {
+    "steps": [
+     {
+      "amount": 41,
+      "until": 22.99
+     },
+     {
+      "amount": 37,
+      "until": 48.26
+     },
+     {
+      "amount": 32
+     }
+    ],
+    "times": {
+     "head": 1.3
     }
    }
   }

@@ -41,10 +41,18 @@
       "amount": 10,
       "text": "Get 10 kills with a direct hit"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -58,10 +66,18 @@
       "amount": 5,
       "text": "Get 5 double kills"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -75,10 +91,18 @@
       "amount": 30,
       "text": "Destroy 30 killstreaks or vehicles"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -94,10 +118,14 @@
    ],
    "values": {
     "military": {
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -144,11 +172,19 @@
       "amount": 10,
       "text": "Get 10 kills while prone"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
-       "date": "2026-12-03"
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/rpg-8/",
+       "date": "2026-11-01"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
       }
      ]
     },
@@ -161,11 +197,19 @@
       "amount": 10,
       "text": "Get 10 longshots"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
-       "date": "2026-12-03"
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/rpg-8/",
+       "date": "2026-11-01"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
       }
      ]
     },
@@ -178,10 +222,18 @@
       "amount": 30,
       "text": "Destroy 30 killstreaks or vehicles"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/rpg-8/",
+       "date": "2026-11-01"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -197,11 +249,15 @@
    ],
    "values": {
     "military": {
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
-       "date": "2026-12-03"
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/rpg-8/",
+       "date": "2026-11-01"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
       }
      ]
     }
@@ -247,11 +303,19 @@
       "amount": 5,
       "text": "Get 5 double kills"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
-       "date": "2026-12-03"
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/jokr/",
+       "date": "2026-11-01"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
       }
      ]
     },
@@ -264,11 +328,19 @@
       "amount": 10,
       "text": "Get 10 longshots"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
-       "date": "2026-12-03"
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/jokr/",
+       "date": "2026-11-01"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
       }
      ]
     },
@@ -281,10 +353,18 @@
       "amount": 30,
       "text": "Destroy 30 killstreaks or vehicles"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/jokr/",
+       "date": "2026-11-01"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -300,11 +380,15 @@
    ],
    "values": {
     "military": {
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
-       "date": "2026-12-03"
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/jokr/",
+       "date": "2026-11-01"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
       }
      ]
     }
@@ -350,11 +434,19 @@
       "amount": 25,
       "text": "Get 25 kills with a direct hit"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
-       "date": "2026-12-03"
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/pm-40-anvil/",
+       "date": "2026-11-01"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
       }
      ]
     },
@@ -368,11 +460,19 @@
       "each": 2,
       "text": "Get 2 kills without reloading, 5 times"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
-       "date": "2026-12-03"
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/pm-40-anvil/",
+       "date": "2026-11-01"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
       }
      ]
     },
@@ -385,11 +485,19 @@
       "amount": 40,
       "text": "Get 40 kills while moving"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
-       "date": "2026-12-03"
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/pm-40-anvil/",
+       "date": "2026-11-01"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
       }
      ]
     }
@@ -404,11 +512,15 @@
    ],
    "values": {
     "military": {
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
-       "date": "2026-12-03"
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/pm-40-anvil/",
+       "date": "2026-11-01"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
       }
      ]
     }

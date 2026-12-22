@@ -20,6 +20,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python tools/sync_news.py --test
+      - run: python tools/read_notes.py --test
       - run: python tools/test_check.py
       # A pull request may bring a new file; the list in manifest.json is written on main.
       - run: python tools/stamp.py && python tools/check_data.py

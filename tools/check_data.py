@@ -18,7 +18,7 @@ LOADED = {"raw.githubusercontent.com", "clan.steamstatic.com"}
 LINKED = {
     "www.callofduty.com", "support.activision.com", "store.steampowered.com", "steamcommunity.com", "trello.com", "callofdutyleague.com", "x.com", "www.youtube.com",
     "github.com", "codmunity.gg", "codcentral.net", "gamerant.com", "www.gamerfuzion.com", "mw4.gg", "gamesatlas.com", "www.breakingpoint.gg", "breakingpoint.gg",
-    "rankkd.com", "www.rankkd.com", "hub.eeht.ch", "conquestcapped.com", "www.conquestcapped.com", "www.pcgamesn.com", "www.dexerto.com", "game8.co", "callofduty.fandom.com",
+    "docs.google.com", "rankkd.com", "www.rankkd.com", "hub.eeht.ch", "conquestcapped.com", "www.conquestcapped.com", "www.pcgamesn.com", "www.dexerto.com", "game8.co", "callofduty.fandom.com",
     "wzstats.gg", "wzhub.gg", "senseos.gg", "metaradar.gg", "codexhq.gg", "bestloadout.com", "www.2ndshift.gg", "happygamer.com", "www.theclick.gg", "twistedvoxel.com",
     "gaminghq.eu", "patchbot.io", "www.gamesradar.com", "dotesports.com", "www.charlieintel.com", "insider-gaming.com", "news.xbox.com", "truegamedata.com",
 }
@@ -37,9 +37,11 @@ SCHEMA = {
     "Classes": "classes:Class*",
     "Stats": "damage:int? range:int? accuracy:int? mobility:int? handling:int?",
     "Detail": "name:str value:str",
-    "Apex": "id:str name:str text:str blocks:str* fireRate:int? rounds:int? reserve:int? change:Stats? how:str? note:str? picture:Picture?",
+    "Damage": "steps:Step* times:num%?",
+    "Step": "amount:int until:num?",
+    "Apex": "id:str name:str text:str blocks:str* fireRate:int? rounds:int? reserve:int? change:Stats? damage:Damage? how:str? note:str? picture:Picture?",
     "Special": "id:str name:str level:int? task:Task tint:str? picture:Picture? standing:str note:str? sources:Source*?",
-    "Weapon": FACT + "id:str name:str season:int unlockLevel:int? unlockText:str? maxLevel:int rounds:int? reserve:int? fireRate:int? stats:Stats? "
+    "Weapon": FACT + "id:str name:str season:int unlockLevel:int? unlockText:str? maxLevel:int rounds:int? reserve:int? fireRate:int? stats:Stats? damage:Damage? "
               "details:Detail*? slots:str* apex:Apex* military:int* special:Special* picture:Picture?",
     "Weapons": "class:str weapons:Weapon*",
     "Stage": FACT + "id:str name:str group:str tint:str task:Task? text:str? picture:Picture?",
@@ -58,7 +60,8 @@ SCHEMA = {
     "Events": "events:Event*",
     "Playlist": "name:str text:str? maps:str* good:str*",
     "Playlists": "checked:str standing:str sources:Source* playlists:Playlist*",
-    "Patch": "date:str title:str url:str affects:str*",
+    "Patch": "date:str title:str url:str affects:str* changes:Change*?",
+    "Change": "id:str apex:str? part:str? name:str before:str? after:str better:bool?",
     "Patches": "patches:Patch*",
     "Map": FACT + "id:str name:str kind:str added:str page:str? hardpoint:str* bombs:Spots? flags:Spots? starts:str*? usable:str* names:str*?",
     "Spots": "a:str? b:str? c:str?",
@@ -258,9 +261,18 @@ for f, d in files.items():
             v = f"{w}.{s['id']}"
             unique(f"{x['id']}.{s['id']}", v); standing(s, v, x["sources"]); task(s["task"], v); tint(s.get("tint"), v); picture(s.get("picture"), v)
             if s.get("level") is not None and not 1 <= s["level"] <= x["maxLevel"]: err(f"{v}: level {s['level']} lies above the highest level {x['maxLevel']}")
+        # True for all 37 weapons so far. A lower number is usually what one player still had to unlock, not a level.
+        if x["maxLevel"] not in [s.get("level") for s in x["special"]]: warn(f"{w}: no special camo opens at the highest level {x['maxLevel']}")
         for a in x["apex"]:
             unique(f"{x['id']}.{a['id']}", w); picture(a.get("picture"), w)
             for b in a["blocks"]: known(b, x["slots"], f"{w}.{a['id']}.blocks")
+        for d in filter(None, [x.get("damage"), *(a.get("damage") for a in x["apex"])]):
+            amounts, ends = [s["amount"] for s in d["steps"]], [s.get("until") for s in d["steps"]]
+            if not amounts or amounts != sorted(set(amounts), reverse=True) or min(amounts) < 1: err(f"{w}.damage: must fall with the distance: {amounts}")
+            elif ends[-1] is not None or None in ends[:-1] or ends[:-1] != sorted(set(ends[:-1])): err(f"{w}.damage: distances must rise, and the last step has none: {ends}")
+            for k, n in (d.get("times") or {}).items():
+                known(k, {"head", "neck", "chest", "stomach", "arms", "legs"}, f"{w}.damage.times")
+                if not 0.5 <= n <= 3: err(f"{w}.damage.times: {k} {n} cannot be right")
         for t in [x.get("stats"), *(a.get("change") for a in x["apex"])]:
             for k, n in (t or {}).items():
                 if n is not None and not -100 <= n <= 100: err(f"{w}: {k} {n} is outside the bar")
@@ -348,6 +360,10 @@ for p in files["patches.json"]["patches"]:
     w = f"patches.json:{p['date']}"
     day(p["date"], w); link(p["url"], w, LINKED)
     for a in p["affects"]: known(a, set(ids) | {"all", "maps", "attachments"}, f"{w}.affects")
+    for c in p.get("changes") or []:
+        if c["id"] not in p["affects"]: err(f"{w}.changes: '{c['id']}' is missing under affects")
+        if c.get("apex"): known(f"{c['id']}.{c['apex']}", ids, f"{w}.changes")
+        if c.get("before") == c["after"]: err(f"{w}.changes: {c['id']} {c['name']} did not change")
 if [p["date"] for p in files["patches.json"]["patches"]] != sorted((p["date"] for p in files["patches.json"]["patches"]), reverse=True): err("patches.json: newest first")
 
 # ---- Cards, operators, reticles, levels

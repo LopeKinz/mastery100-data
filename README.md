@@ -26,6 +26,16 @@ All three can be edited on GitHub, also on an iPhone: open the file, tap the pen
 { "date": "2026-12-14", "title": "Weapon tuning", "url": "https://...", "affects": ["jak-12", "class-sniper"] }
 ```
 
+### After a weapon tuning
+
+Activision's [patch notes](https://www.callofduty.com/patchnotes) print old and new values as text. Save the page in a browser on a computer and run
+
+```
+python tools/read_notes.py saved-page.html
+```
+
+It writes every change into `patches.json` and the new damage by distance into the weapons. It reads the saved file and never goes online. What it does not understand is printed, and so is every old value that differs from ours: then something changed without being announced. Ordinary attachments are rarely in these notes.
+
 ## How sure is a value?
 
 Every entry has `sources` (address and date), `checked` (the day somebody last looked) and `standing`:

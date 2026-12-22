@@ -38,10 +38,18 @@
       "amount": 25,
       "text": "Get 25 kills while jumping"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -55,10 +63,18 @@
       "amount": 25,
       "text": "Get 25 kills with the heavy melee finisher"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -73,10 +89,18 @@
       "each": 2,
       "text": "Get 2 kills within 5 seconds, 25 times"
      },
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -92,10 +116,14 @@
    ],
    "values": {
     "military": {
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
@@ -139,11 +167,19 @@
       "amount": 25,
       "text": "Get 25 kills while jumping"
      },
-     "standing": "official",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons",
-       "date": "2026-12-22"
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons/knife/s1/zlr-talonhawk",
+       "date": "2026-11-19"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/zlr-talonhawk/",
+       "date": "2026-12-06"
       }
      ]
     },
@@ -153,14 +189,27 @@
      "level": 31,
      "task": {
       "kind": "heavy-finisher",
-      "amount": 30,
-      "text": "Get 30 kills with the heavy melee finisher"
+      "amount": 25,
+      "text": "Get 25 kills with the heavy melee finisher"
      },
-     "standing": "official",
+     "standing": "two-sources",
+     "note": "Activision's guide says 30. It was written before the weapon came out.",
      "sources": [
       {
-       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons",
-       "date": "2026-12-22"
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons/knife/s1/zlr-talonhawk",
+       "date": "2026-11-19"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/zlr-talonhawk/",
+       "date": "2026-12-06"
+      },
+      {
+       "url": "https://github.com/DannyRyman19/CamoTracker",
+       "date": "2026-12-05"
       }
      ]
     },
@@ -174,11 +223,19 @@
       "each": 2,
       "text": "Get 2 kills within 5 seconds, 25 times"
      },
-     "standing": "official",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons",
-       "date": "2026-12-22"
+       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+       "date": "2026-12-08"
+      },
+      {
+       "url": "https://www.callofduty.com/guides/modernwarfare4/weapons/knife/s1/zlr-talonhawk",
+       "date": "2026-11-19"
+      },
+      {
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/zlr-talonhawk/",
+       "date": "2026-12-06"
       }
      ]
     }
@@ -193,10 +250,14 @@
    ],
    "values": {
     "military": {
-     "standing": "one-source",
+     "standing": "two-sources",
      "sources": [
       {
-       "url": "https://github.com/ItchyBeard/Divergence",
+       "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/zlr-talonhawk/",
+       "date": "2026-12-06"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
        "date": "2026-12-03"
       }
      ]
