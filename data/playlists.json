@@ -24,7 +24,7 @@
   },
   {
    "name": "Frontline",
-   "text": "Both teams always respawn in the same place.",
+   "text": "Both teams always return to their own base.",
    "maps": [],
    "good": [
     "from-behind"
@@ -38,7 +38,7 @@
   },
   {
    "name": "Face Off",
-   "text": "5 against 5 on very small maps, without killstreaks and field upgrades.",
+   "text": "Small maps without killstreaks and field upgrades.",
    "maps": [],
    "good": [
     "point-blank",
