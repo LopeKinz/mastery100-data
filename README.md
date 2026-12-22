@@ -59,12 +59,24 @@ A single value can have its own standing under `values`, which then counts more 
 - A task of a new kind needs no change in the app: it shows the `text`.
 - Pictures are not stored here. `picture` holds the address of an official picture and the part of it to show.
 
+## Where the numbers of the attachments come from
+
+The 66 attachments of the Han 86 were read in the game. Everything else is **calculated**, and the files say so (`"standing": "estimated"`):
+
+1. The same attachment does the same on every weapon, give or take a point. So a value of the Han 86 counts wherever that attachment fits.
+2. For attachments that the Han 86 does not have, the gains and losses that the Gunsmith prints (one to three marks each) are turned into points. How much a mark is worth was learnt from the Han 86 and from the totals of published example builds.
+3. Builds that were left out of the calculation were then predicted: on average a whole build of five attachments is off by 0.3 points in range, 1.4 in accuracy, 0.6 in mobility and 0.9 in handling.
+
+Names of attachments on 19 weapons are still missing except for their optics. An entry without `change` means that nobody knows it yet, `"change": {}` means that it changes nothing.
+
 ## Files
 
 | File | Content |
 |---|---|
 | `data/classes.json` | The nine weapon classes with their Platinum and Harmonic Break tasks |
 | `data/weapons/*.json` | All weapons: levels, camo steps, special camos, Apex attachments |
+| `data/attachments.json`, `data/types.json` | The attachments by name, and what each kind of them does as a rule |
+| `data/attachments/*.json` | What fits on a weapon, the level that opens it and how it changes the five bars |
 | `data/camos.json` | The camos that all weapons share, up to Orion Reforged |
 | `data/tasks.json` | What counts as a longshot, a point blank kill and so on |
 | `data/maps.json`, `data/modes.json` | Order of the hills, bomb sites, flags, things to use; times and score limits |

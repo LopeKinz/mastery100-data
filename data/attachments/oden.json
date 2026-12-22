@@ -1,0 +1,403 @@
+{
+ "weapon": "oden",
+ "asOf": "2026-12-19",
+ "standing": "estimated",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there. For the others the gains and losses that the Gunsmith prints were turned into points, and checked with the totals of example builds: a whole build is off by about one point per bar.",
+ "sources": [
+  {
+   "url": "https://codcentral.net/mw4-weapons/oden/",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+   "date": "2026-12-08"
+  }
+ ],
+ "attachments": [
+  {
+   "id": "slimline-elite",
+   "level": 13,
+   "change": {}
+  },
+  {
+   "id": "iota-d",
+   "level": 30,
+   "change": {}
+  },
+  {
+   "id": "zlr-type-c",
+   "level": 34,
+   "change": {}
+  },
+  {
+   "id": "sz-prima-4-dot",
+   "level": 57,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 27,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 60,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 52,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 35,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 15,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 24,
+   "change": {}
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 43,
+   "change": {}
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 64,
+   "change": {}
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "level": 55,
+   "change": {}
+  },
+  {
+   "id": "cronen-r808",
+   "level": 22,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "gl-k230",
+   "level": 49,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "corio-bisect",
+   "level": 32,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -4
+   }
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "level": 9,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "level": 19,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "schlager-7x",
+   "level": 18,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -8
+   }
+  },
+  {
+   "id": "vlk-rize-40",
+   "level": 40,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "rvx9-thermo",
+   "level": 47,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "locus-px3-canted",
+   "level": 16,
+   "change": {
+    "accuracy": 9,
+    "mobility": -2,
+    "handling": -6
+   }
+  },
+  {
+   "id": "schlager-dogfight-gi",
+   "change": {
+    "accuracy": 9,
+    "mobility": -3,
+    "handling": -8
+   }
+  },
+  {
+   "id": "bryson-bullhide-90",
+   "change": {
+    "accuracy": 6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "oden-thunder-s",
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "k41a2-comp",
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "vlk-sh-s12",
+   "change": {
+    "range": -3,
+    "accuracy": 2
+   }
+  },
+  {
+   "id": "schlager-operator-s70",
+   "change": {
+    "accuracy": 1,
+    "handling": -3
+   }
+  },
+  {
+   "id": "tv-multical-77",
+   "change": {
+    "range": 10,
+    "accuracy": 4,
+    "mobility": -3,
+    "handling": -5
+   }
+  },
+  {
+   "id": "brch-9-v-2",
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "vgd-11-flash",
+   "change": {
+    "accuracy": 3
+   }
+  },
+  {
+   "id": "stonewall-12-barrel",
+   "change": {
+    "range": -8,
+    "accuracy": -1,
+    "mobility": 6,
+    "handling": 6
+   }
+  },
+  {
+   "id": "gl-block-12",
+   "change": {
+    "range": 11,
+    "accuracy": 2,
+    "mobility": -3,
+    "handling": -4
+   }
+  },
+  {
+   "id": "rockfall-900-barrel",
+   "change": {
+    "range": 11,
+    "accuracy": 8,
+    "mobility": -6,
+    "handling": -7
+   }
+  },
+  {
+   "id": "fss-fireline-grip",
+   "change": {
+    "accuracy": 7,
+    "handling": -4
+   }
+  },
+  {
+   "id": "fss-tac90-grip",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
+   "id": "mire-50-tac-grip",
+   "change": {
+    "accuracy": 5,
+    "mobility": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "gw-domi-9",
+   "change": {
+    "accuracy": 7
+   }
+  },
+  {
+   "id": "fss-beargrip",
+   "change": {
+    "accuracy": 6,
+    "mobility": 2,
+    "handling": -3
+   }
+  },
+  {
+   "id": "aa54-v-3-bipod",
+   "change": {}
+  },
+  {
+   "id": "miri-40mm",
+   "change": {}
+  },
+  {
+   "id": "tv-judicator",
+   "change": {}
+  },
+  {
+   "id": "30-round-mag",
+   "change": {
+    "mobility": -3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "kv-r98-comb",
+   "change": {
+    "accuracy": -2,
+    "handling": 3
+   }
+  },
+  {
+   "id": "nxk-9f-comb",
+   "change": {
+    "accuracy": 6,
+    "mobility": -1
+   }
+  },
+  {
+   "id": "gl-hox-20-stock",
+   "change": {
+    "accuracy": -4,
+    "mobility": 6
+   }
+  },
+  {
+   "id": "vlk-nvs-32-pad",
+   "change": {
+    "accuracy": -3,
+    "handling": 5
+   }
+  },
+  {
+   "id": "haebang-stal-w5",
+   "change": {
+    "accuracy": 6,
+    "mobility": -2
+   }
+  },
+  {
+   "id": "schlager-visiv-5",
+   "change": {
+    "accuracy": 2,
+    "handling": 5
+   }
+  },
+  {
+   "id": "xrk-clutch-ls",
+   "change": {
+    "handling": 2
+   }
+  },
+  {
+   "id": "expedite-21-cfr",
+   "change": {
+    "accuracy": -3
+   }
+  },
+  {
+   "id": "fjx-evr7",
+   "change": {
+    "accuracy": 6,
+    "mobility": 2
+   }
+  },
+  {
+   "id": "12-7x55mm-armor-piercing",
+   "change": {
+    "damage": 5
+   }
+  },
+  {
+   "id": "12-7x55mm-frangible",
+   "change": {
+    "damage": -3
+   }
+  },
+  {
+   "id": "12-7x55mm-hollow-point",
+   "change": {}
+  },
+  {
+   "id": "12-7x55mm-high-velocity",
+   "change": {
+    "range": 6
+   }
+  },
+  {
+   "id": "12-7x55mm-overpressured",
+   "change": {
+    "damage": 2
+   }
+  }
+ ]
+}

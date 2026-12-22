@@ -10,6 +10,25 @@
    "rounds": 30,
    "reserve": 90,
    "fireRate": 923,
+   "damage": {
+    "steps": [
+     {
+      "amount": 21,
+      "until": 13.97
+     },
+     {
+      "amount": 17,
+      "until": 22.99
+     },
+     {
+      "amount": 16
+     }
+    ],
+    "times": {
+     "arms": 1.0,
+     "legs": 1.0
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -169,25 +188,6 @@
       }
      ]
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 21,
-      "until": 13.97
-     },
-     {
-      "amount": 17,
-      "until": 22.99
-     },
-     {
-      "amount": 16
-     }
-    ],
-    "times": {
-     "arms": 1.0,
-     "legs": 1.0
-    }
    }
   },
   {
@@ -199,6 +199,28 @@
    "rounds": 40,
    "reserve": 120,
    "fireRate": 952,
+   "damage": {
+    "steps": [
+     {
+      "amount": 20,
+      "until": 9.65
+     },
+     {
+      "amount": 17,
+      "until": 16.51
+     },
+     {
+      "amount": 15,
+      "until": 24.13
+     },
+     {
+      "amount": 14
+     }
+    ],
+    "times": {
+     "arms": 1.0
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -360,28 +382,6 @@
      "standing": "official",
      "note": "From the table in Activision's post. The text about the weapon in the same post says 13."
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 20,
-      "until": 9.65
-     },
-     {
-      "amount": 17,
-      "until": 16.51
-     },
-     {
-      "amount": 15,
-      "until": 24.13
-     },
-     {
-      "amount": 14
-     }
-    ],
-    "times": {
-     "arms": 1.0
-    }
    }
   },
   {
@@ -393,6 +393,25 @@
    "rounds": 25,
    "reserve": 75,
    "fireRate": 651,
+   "damage": {
+    "steps": [
+     {
+      "amount": 27,
+      "until": 14.61
+     },
+     {
+      "amount": 23,
+      "until": 28.7
+     },
+     {
+      "amount": 21
+     }
+    ],
+    "times": {
+     "arms": 1.0,
+     "head": 1.4
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -580,25 +599,6 @@
      "standing": "official",
      "note": "From the table in Activision's post. The text about the weapon in the same post says 21."
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 27,
-      "until": 14.61
-     },
-     {
-      "amount": 23,
-      "until": 28.7
-     },
-     {
-      "amount": 21
-     }
-    ],
-    "times": {
-     "arms": 1.0,
-     "head": 1.4
-    }
    }
   },
   {
@@ -610,6 +610,27 @@
    "rounds": 71,
    "reserve": 71,
    "fireRate": 1110,
+   "damage": {
+    "steps": [
+     {
+      "amount": 19,
+      "until": 13.34
+     },
+     {
+      "amount": 16,
+      "until": 21.34
+     },
+     {
+      "amount": 14
+     }
+    ],
+    "times": {
+     "arms": 1.0,
+     "chest": 1.06,
+     "neck": 1.06,
+     "stomach": 1.06
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -774,27 +795,6 @@
      "standing": "official",
      "note": "From the table in Activision's post. The text about the weapon in the same post says 27."
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 19,
-      "until": 13.34
-     },
-     {
-      "amount": 16,
-      "until": 21.34
-     },
-     {
-      "amount": 14
-     }
-    ],
-    "times": {
-     "arms": 1.0,
-     "chest": 1.06,
-     "neck": 1.06,
-     "stomach": 1.06
-    }
    }
   },
   {
@@ -806,6 +806,29 @@
    "rounds": 40,
    "reserve": 120,
    "fireRate": 800,
+   "damage": {
+    "steps": [
+     {
+      "amount": 22,
+      "until": 13.97
+     },
+     {
+      "amount": 18,
+      "until": 21.59
+     },
+     {
+      "amount": 16,
+      "until": 29.72
+     },
+     {
+      "amount": 14
+     }
+    ],
+    "times": {
+     "arms": 1.0,
+     "head": 1.3
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -988,29 +1011,6 @@
      "standing": "official",
      "note": "From the table in Activision's post. The text about the weapon in the same post says 34."
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 22,
-      "until": 13.97
-     },
-     {
-      "amount": 18,
-      "until": 21.59
-     },
-     {
-      "amount": 16,
-      "until": 29.72
-     },
-     {
-      "amount": 14
-     }
-    ],
-    "times": {
-     "arms": 1.0,
-     "head": 1.3
-    }
    }
   },
   {
@@ -1022,9 +1022,35 @@
    "rounds": 28,
    "reserve": 112,
    "fireRate": 1200,
+   "stats": {
+    "damage": 22,
+    "range": 32,
+    "accuracy": 33,
+    "mobility": 69,
+    "handling": 68
+   },
+   "damage": {
+    "steps": [
+     {
+      "amount": 17,
+      "until": 12.7
+     },
+     {
+      "amount": 15,
+      "until": 25.4
+     },
+     {
+      "amount": 14
+     }
+    ],
+    "times": {
+     "legs": 1.0
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
+    "guard",
     "underbarrel",
     "magazine",
     "rear-grip",
@@ -1048,6 +1074,7 @@
      "text": "One CSG-35 in each hand.",
      "blocks": [
       "optic",
+      "guard",
       "underbarrel",
       "laser"
      ],
@@ -1183,24 +1210,29 @@
        "date": "2026-12-03"
       }
      ]
-    }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 17,
-      "until": 12.7
-     },
-     {
-      "amount": 15,
-      "until": 25.4
-     },
-     {
-      "amount": 14
-     }
-    ],
-    "times": {
-     "legs": 1.0
+    },
+    "slots": {
+     "standing": "one-source",
+     "note": "In the game it also has a guard. Activision's page lists the magazine twice instead.",
+     "sources": [
+      {
+       "url": "https://codcentral.net/mw4-weapons/csg-35/",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    "stats": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://codcentral.net/mw4-weapons/csg-35/",
+       "date": "2026-12-19"
+      },
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/csg-35",
+       "date": "2026-12-23"
+      }
+     ]
     }
    }
   }

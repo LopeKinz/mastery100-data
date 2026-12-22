@@ -1,0 +1,78 @@
+{
+ "weapon": "mojave-357",
+ "asOf": "2026-12-08",
+ "standing": "estimated",
+ "note": "Only the optics so far. What they change was read on the Han 86.",
+ "sources": [
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+   "date": "2026-12-08"
+  },
+  {
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
+  }
+ ],
+ "attachments": [
+  {
+   "id": "cronen-zero-k",
+   "level": 19,
+   "change": {}
+  },
+  {
+   "id": "bruen-clash-40",
+   "level": 34,
+   "change": {}
+  },
+  {
+   "id": "z-dot-9",
+   "level": 29,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 6,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 17,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 27,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 39,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 12,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 43,
+   "change": {}
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 32,
+   "change": {}
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 37,
+   "change": {}
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "level": 21,
+   "change": {}
+  }
+ ]
+}

@@ -10,6 +10,25 @@
    "rounds": 13,
    "reserve": 39,
    "fireRate": 370,
+   "damage": {
+    "steps": [
+     {
+      "amount": 40,
+      "until": 9.27
+     },
+     {
+      "amount": 33,
+      "until": 20.07
+     },
+     {
+      "amount": 28,
+      "until": 27.94
+     },
+     {
+      "amount": 24
+     }
+    ]
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -144,25 +163,6 @@
       }
      ]
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 40,
-      "until": 9.27
-     },
-     {
-      "amount": 33,
-      "until": 20.07
-     },
-     {
-      "amount": 28,
-      "until": 27.94
-     },
-     {
-      "amount": 24
-     }
-    ]
    }
   },
   {
@@ -174,6 +174,29 @@
    "rounds": 10,
    "reserve": 40,
    "fireRate": 260,
+   "damage": {
+    "steps": [
+     {
+      "amount": 46,
+      "until": 9.4
+     },
+     {
+      "amount": 40,
+      "until": 21.08
+     },
+     {
+      "amount": 34,
+      "until": 37.08
+     },
+     {
+      "amount": 32
+     }
+    ],
+    "times": {
+     "head": 1.4,
+     "stomach": 1.1
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -329,29 +352,6 @@
       }
      ]
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 46,
-      "until": 9.4
-     },
-     {
-      "amount": 40,
-      "until": 21.08
-     },
-     {
-      "amount": 34,
-      "until": 37.08
-     },
-     {
-      "amount": 32
-     }
-    ],
-    "times": {
-     "head": 1.4,
-     "stomach": 1.1
-    }
    }
   },
   {
@@ -363,6 +363,21 @@
    "rounds": 7,
    "reserve": 21,
    "fireRate": 166,
+   "damage": {
+    "steps": [
+     {
+      "amount": 70,
+      "until": 22.1
+     },
+     {
+      "amount": 58,
+      "until": 43.56
+     },
+     {
+      "amount": 46
+     }
+    ]
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -518,21 +533,6 @@
       }
      ]
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 70,
-      "until": 22.1
-     },
-     {
-      "amount": 58,
-      "until": 43.56
-     },
-     {
-      "amount": 46
-     }
-    ]
    }
   },
   {

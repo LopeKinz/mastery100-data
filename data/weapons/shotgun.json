@@ -10,6 +10,29 @@
    "rounds": 6,
    "reserve": 24,
    "fireRate": 150,
+   "damage": {
+    "steps": [
+     {
+      "amount": 100,
+      "until": 2.54
+     },
+     {
+      "amount": 34,
+      "until": 6.6
+     },
+     {
+      "amount": 25,
+      "until": 8.64
+     },
+     {
+      "amount": 20,
+      "until": 10.41
+     },
+     {
+      "amount": 15
+     }
+    ]
+   },
    "slots": [
     "optic",
     "bolt",
@@ -187,29 +210,6 @@
       }
      ]
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 100,
-      "until": 2.54
-     },
-     {
-      "amount": 34,
-      "until": 6.6
-     },
-     {
-      "amount": 25,
-      "until": 8.64
-     },
-     {
-      "amount": 20,
-      "until": 10.41
-     },
-     {
-      "amount": 15
-     }
-    ]
    }
   },
   {
@@ -221,6 +221,29 @@
    "rounds": 14,
    "reserve": 42,
    "fireRate": 105,
+   "damage": {
+    "steps": [
+     {
+      "amount": 70,
+      "until": 2.54
+     },
+     {
+      "amount": 34,
+      "until": 5.33
+     },
+     {
+      "amount": 25,
+      "until": 7.37
+     },
+     {
+      "amount": 18,
+      "until": 13.21
+     },
+     {
+      "amount": 14
+     }
+    ]
+   },
    "slots": [
     "optic",
     "bolt",
@@ -381,29 +404,6 @@
       }
      ]
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 70,
-      "until": 2.54
-     },
-     {
-      "amount": 34,
-      "until": 5.33
-     },
-     {
-      "amount": 25,
-      "until": 7.37
-     },
-     {
-      "amount": 18,
-      "until": 13.21
-     },
-     {
-      "amount": 14
-     }
-    ]
    }
   },
   {
@@ -415,6 +415,36 @@
    "rounds": 8,
    "reserve": 16,
    "fireRate": 323,
+   "stats": {
+    "damage": 64,
+    "range": 18,
+    "accuracy": 20,
+    "mobility": 67,
+    "handling": 47
+   },
+   "damage": {
+    "steps": [
+     {
+      "amount": 100,
+      "until": 2.54
+     },
+     {
+      "amount": 34,
+      "until": 4.57
+     },
+     {
+      "amount": 17,
+      "until": 10.16
+     },
+     {
+      "amount": 13,
+      "until": 20.32
+     },
+     {
+      "amount": 12
+     }
+    ]
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -594,30 +624,16 @@
        "date": "2026-12-22"
       }
      ]
+    },
+    "stats": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://codcentral.net/mw4-weapons/jak-12/",
+       "date": "2026-12-19"
+      }
+     ]
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 100,
-      "until": 2.54
-     },
-     {
-      "amount": 34,
-      "until": 4.57
-     },
-     {
-      "amount": 17,
-      "until": 10.16
-     },
-     {
-      "amount": 13,
-      "until": 20.32
-     },
-     {
-      "amount": 12
-     }
-    ]
    }
   }
  ]

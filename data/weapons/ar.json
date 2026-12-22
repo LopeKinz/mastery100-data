@@ -17,6 +17,22 @@
     "mobility": 58,
     "handling": 62
    },
+   "damage": {
+    "steps": [
+     {
+      "amount": 23,
+      "until": 32.0
+     },
+     {
+      "amount": 19
+     }
+    ],
+    "times": {
+     "chest": 1.0,
+     "head": 1.35,
+     "neck": 1.0
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -166,22 +182,6 @@
      "date": "2026-10-19"
     }
    ],
-   "damage": {
-    "steps": [
-     {
-      "amount": 23,
-      "until": 32.0
-     },
-     {
-      "amount": 19
-     }
-    ],
-    "times": {
-     "chest": 1.0,
-     "head": 1.35,
-     "neck": 1.0
-    }
-   },
    "values": {
     "damage": {
      "standing": "official",
@@ -203,6 +203,27 @@
    "rounds": 30,
    "reserve": 90,
    "fireRate": 810,
+   "stats": {
+    "damage": 26,
+    "range": 45,
+    "accuracy": 48,
+    "mobility": 59,
+    "handling": 64
+   },
+   "damage": {
+    "steps": [
+     {
+      "amount": 23,
+      "until": 35.31
+     },
+     {
+      "amount": 19
+     }
+    ],
+    "times": {
+     "head": 1.35
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -387,20 +408,19 @@
        "date": "2026-12-05"
       }
      ]
-    }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 23,
-      "until": 35.31
-     },
-     {
-      "amount": 19
-     }
-    ],
-    "times": {
-     "head": 1.35
+    },
+    "stats": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://codcentral.net/mw4-weapons/m4/",
+       "date": "2026-12-19"
+      },
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/m4",
+       "date": "2026-12-23"
+      }
+     ]
     }
    }
   },
@@ -413,6 +433,28 @@
    "rounds": 30,
    "reserve": 90,
    "fireRate": 375,
+   "stats": {
+    "damage": 36,
+    "range": 59,
+    "accuracy": 56,
+    "mobility": 54,
+    "handling": 58
+   },
+   "damage": {
+    "steps": [
+     {
+      "amount": 31,
+      "until": 29.21
+     },
+     {
+      "amount": 25
+     }
+    ],
+    "times": {
+     "chest": 1.13,
+     "neck": 1.13
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -602,21 +644,19 @@
        "date": "2026-12-17"
       }
      ]
-    }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 31,
-      "until": 29.21
-     },
-     {
-      "amount": 25
-     }
-    ],
-    "times": {
-     "chest": 1.13,
-     "neck": 1.13
+    },
+    "stats": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://codcentral.net/mw4-weapons/hyeon-burst/",
+       "date": "2026-12-19"
+      },
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/hyeon-burst",
+       "date": "2026-12-23"
+      }
+     ]
     }
    }
   },
@@ -629,6 +669,27 @@
    "rounds": 25,
    "reserve": 100,
    "fireRate": 645,
+   "stats": {
+    "damage": 35,
+    "range": 50,
+    "accuracy": 29,
+    "mobility": 52,
+    "handling": 55
+   },
+   "damage": {
+    "steps": [
+     {
+      "amount": 30,
+      "until": 35.56
+     },
+     {
+      "amount": 25
+     }
+    ],
+    "times": {
+     "head": 1.35
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -786,20 +847,19 @@
        "date": "2026-12-05"
       }
      ]
-    }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 30,
-      "until": 35.56
-     },
-     {
-      "amount": 25
-     }
-    ],
-    "times": {
-     "head": 1.35
+    },
+    "stats": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://codcentral.net/mw4-weapons/patriot-xmr/",
+       "date": "2026-12-19"
+      },
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/patriot-xmr",
+       "date": "2026-12-23"
+      }
+     ]
     }
    }
   },
@@ -812,6 +872,33 @@
    "rounds": 30,
    "reserve": 90,
    "fireRate": 600,
+   "stats": {
+    "damage": 35,
+    "range": 43,
+    "accuracy": 36,
+    "mobility": 53,
+    "handling": 56
+   },
+   "damage": {
+    "steps": [
+     {
+      "amount": 30,
+      "until": 28.7
+     },
+     {
+      "amount": 25,
+      "until": 44.07
+     },
+     {
+      "amount": 22
+     }
+    ],
+    "times": {
+     "chest": 1.1,
+     "head": 1.35,
+     "neck": 1.1
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -988,26 +1075,19 @@
        "date": "2026-10-29"
       }
      ]
-    }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 30,
-      "until": 28.7
-     },
-     {
-      "amount": 25,
-      "until": 44.07
-     },
-     {
-      "amount": 22
-     }
-    ],
-    "times": {
-     "chest": 1.1,
-     "head": 1.35,
-     "neck": 1.1
+    },
+    "stats": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://codcentral.net/mw4-weapons/kastov-762/",
+       "date": "2026-12-19"
+      },
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/kastov-762",
+       "date": "2026-12-23"
+      }
+     ]
     }
    }
   },
@@ -1020,6 +1100,34 @@
    "rounds": 20,
    "reserve": 60,
    "fireRate": 413,
+   "stats": {
+    "damage": 45,
+    "range": 56,
+    "accuracy": 21,
+    "mobility": 49,
+    "handling": 49
+   },
+   "damage": {
+    "steps": [
+     {
+      "amount": 41,
+      "until": 36.83
+     },
+     {
+      "amount": 36,
+      "until": 58.42
+     },
+     {
+      "amount": 34
+     }
+    ],
+    "times": {
+     "chest": 1.1,
+     "head": 1.48,
+     "neck": 1.1,
+     "stomach": 1.0
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -1184,27 +1292,15 @@
        "date": "2026-12-03"
       }
      ]
-    }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 41,
-      "until": 36.83
-     },
-     {
-      "amount": 36,
-      "until": 58.42
-     },
-     {
-      "amount": 34
-     }
-    ],
-    "times": {
-     "chest": 1.1,
-     "head": 1.48,
-     "neck": 1.1,
-     "stomach": 1.0
+    },
+    "stats": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://codcentral.net/mw4-weapons/oden/",
+       "date": "2026-12-19"
+      }
+     ]
     }
    }
   },
@@ -1217,6 +1313,31 @@
    "rounds": 30,
    "reserve": 90,
    "fireRate": 705,
+   "stats": {
+    "damage": 28,
+    "range": 35,
+    "accuracy": 40,
+    "mobility": 56,
+    "handling": 59
+   },
+   "damage": {
+    "steps": [
+     {
+      "amount": 24,
+      "until": 29.21
+     },
+     {
+      "amount": 22,
+      "until": 40.13
+     },
+     {
+      "amount": 20
+     }
+    ],
+    "times": {
+     "stomach": 1.1
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -1381,24 +1502,15 @@
        "date": "2026-12-03"
       }
      ]
-    }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 24,
-      "until": 29.21
-     },
-     {
-      "amount": 22,
-      "until": 40.13
-     },
-     {
-      "amount": 20
-     }
-    ],
-    "times": {
-     "stomach": 1.1
+    },
+    "stats": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://codcentral.net/mw4-weapons/axion/",
+       "date": "2026-12-19"
+      }
+     ]
     }
    }
   },
@@ -1411,6 +1523,32 @@
    "rounds": 20,
    "reserve": 80,
    "fireRate": 673,
+   "stats": {
+    "damage": 33,
+    "range": 51,
+    "accuracy": 43,
+    "mobility": 52,
+    "handling": 52
+   },
+   "damage": {
+    "steps": [
+     {
+      "amount": 29,
+      "until": 31.24
+     },
+     {
+      "amount": 26,
+      "until": 47.24
+     },
+     {
+      "amount": 24
+     }
+    ],
+    "times": {
+     "head": 1.45,
+     "stomach": 1.1
+    }
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -1418,7 +1556,7 @@
     "underbarrel",
     "magazine",
     "rear-grip",
-    "stock",
+    "comb",
     "laser",
     "ammunition"
    ],
@@ -1569,25 +1707,25 @@
        "date": "2026-12-03"
       }
      ]
-    }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 29,
-      "until": 31.24
-     },
-     {
-      "amount": 26,
-      "until": 47.24
-     },
-     {
-      "amount": 24
-     }
-    ],
-    "times": {
-     "head": 1.45,
-     "stomach": 1.1
+    },
+    "slots": {
+     "standing": "one-source",
+     "note": "In the game it has a comb. Activision's text says stock.",
+     "sources": [
+      {
+       "url": "https://codcentral.net/mw4-weapons/cronen-squall/",
+       "date": "2026-12-19"
+      }
+     ]
+    },
+    "stats": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://codcentral.net/mw4-weapons/cronen-squall/",
+       "date": "2026-12-19"
+      }
+     ]
     }
    }
   },
@@ -1600,6 +1738,28 @@
    "rounds": 30,
    "reserve": 90,
    "fireRate": 882,
+   "stats": {
+    "damage": 26,
+    "range": 53,
+    "accuracy": 42,
+    "mobility": 59,
+    "handling": 61
+   },
+   "damage": {
+    "steps": [
+     {
+      "amount": 21,
+      "until": 30.23
+     },
+     {
+      "amount": 18,
+      "until": 44.83
+     },
+     {
+      "amount": 16
+     }
+    ]
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -1766,22 +1926,20 @@
        "date": "2026-11-09"
       }
      ]
+    },
+    "stats": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://codcentral.net/mw4-weapons/cronen-osprey/",
+       "date": "2026-12-19"
+      },
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/cronen-osprey",
+       "date": "2026-12-23"
+      }
+     ]
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 21,
-      "until": 30.23
-     },
-     {
-      "amount": 18,
-      "until": 44.83
-     },
-     {
-      "amount": 16
-     }
-    ]
    }
   }
  ]

@@ -1,0 +1,184 @@
+{
+ "weapon": "mar-9",
+ "asOf": "2026-12-08",
+ "standing": "estimated",
+ "note": "Only the optics so far. What they change was read on the Han 86.",
+ "sources": [
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+   "date": "2026-12-08"
+  },
+  {
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
+  }
+ ],
+ "attachments": [
+  {
+   "id": "slimline-elite",
+   "level": 27,
+   "change": {}
+  },
+  {
+   "id": "iota-d",
+   "level": 7,
+   "change": {}
+  },
+  {
+   "id": "zlr-type-c",
+   "level": 37,
+   "change": {}
+  },
+  {
+   "id": "sz-prima-4-dot",
+   "level": 62,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 14,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 24,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 36,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 53,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 34,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 44,
+   "change": {}
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 25,
+   "change": {}
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 66,
+   "change": {}
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "level": 56,
+   "change": {}
+  },
+  {
+   "id": "cronen-r808",
+   "level": 17,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "gl-k230",
+   "level": 40,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "level": 64,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "level": 46,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "corio-bisect",
+   "level": 11,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -4
+   }
+  },
+  {
+   "id": "schlager-7x",
+   "level": 20,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -8
+   }
+  },
+  {
+   "id": "vlk-rize-40",
+   "level": 31,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "rvx9-thermo",
+   "level": 43,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "locus-px3-canted",
+   "level": 50,
+   "change": {
+    "accuracy": 9,
+    "mobility": -2,
+    "handling": -6
+   }
+  },
+  {
+   "id": "gw-lowe-55",
+   "level": 72
+  },
+  {
+   "id": "corio-d51-scope",
+   "level": 13
+  },
+  {
+   "id": "expedite-308-dr2",
+   "level": 28
+  },
+  {
+   "id": "luca-stormwatch",
+   "level": 48
+  },
+  {
+   "id": "corvus-avis-0",
+   "level": 59
+  }
+ ]
+}

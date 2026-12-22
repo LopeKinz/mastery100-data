@@ -17,7 +17,7 @@ LOADED = {"raw.githubusercontent.com", "clan.steamstatic.com"}
 # Pages that may be named as a source. Shops that sell levels or camos never are, and nobody links to them.
 LINKED = {
     "www.callofduty.com", "support.activision.com", "store.steampowered.com", "steamcommunity.com", "trello.com", "callofdutyleague.com", "x.com", "www.youtube.com",
-    "github.com", "codmunity.gg", "codcentral.net", "gamerant.com", "www.gamerfuzion.com", "mw4.gg", "gamesatlas.com", "www.breakingpoint.gg", "breakingpoint.gg",
+    "github.com", "codmunity.gg", "codcentral.net", "gamerant.com", "www.gamerfuzion.com", "mw4.gg", "gamesatlas.com", "www.gamesatlas.com", "www.breakingpoint.gg", "breakingpoint.gg",
     "docs.google.com", "rankkd.com", "www.rankkd.com", "hub.eeht.ch", "conquestcapped.com", "www.conquestcapped.com", "www.pcgamesn.com", "www.dexerto.com", "game8.co", "callofduty.fandom.com",
     "wzstats.gg", "wzhub.gg", "senseos.gg", "metaradar.gg", "codexhq.gg", "bestloadout.com", "www.2ndshift.gg", "happygamer.com", "www.theclick.gg", "twistedvoxel.com",
     "gaminghq.eu", "patchbot.io", "www.gamesradar.com", "dotesports.com", "www.charlieintel.com", "insider-gaming.com", "news.xbox.com", "truegamedata.com",
@@ -53,7 +53,7 @@ SCHEMA = {
     "Attachments": "attachments:Attachment*",
     "Fit": "id:str level:int? change:Stats? fireRate:int? rounds:int? reserve:int? details:Detail*?",
     "Fits": "weapon:str asOf:str standing:str note:str? sources:Source* attachments:Fit*",
-    "Type": "id:str name:str slot:str text:str change:Stats traits:str*?",
+    "Type": "id:str name:str slot:str text:str change:Stats? traits:str*?",
     "Types": FACT + "measuredOn:str types:Type*",
     "Moment": "date:str? time:str? zone:str? standing:str note:str?",
     "Event": FACT + "id:str name:str start:Moment? end:Moment text:str task:Task? counts:str? rewards:str* repeats:str?",
@@ -186,9 +186,9 @@ def unique(i, where):
     ids[i] = where
 
 
-def standing(row, where, inherited=()):
+def standing(row, where, inherited=(), more=frozenset()):
     """A value needs as many sources as its standing claims; a contradiction has to say what the other side says."""
-    known(row["standing"], STANDING, f"{where}.standing")
+    known(row["standing"], STANDING | more, f"{where}.standing")
     sources = row.get("sources") or []
     for s in sources: link(s["url"], f"{where}.sources", LINKED); day(s["date"], f"{where}.sources")
     if len({urlparse(s["url"]).netloc for s in sources or inherited}) < NEEDS.get(row["standing"], 0): err(f"{where}: '{row['standing']}' needs {NEEDS[row['standing']]} source(s) from different sites")
@@ -299,7 +299,9 @@ if types:
         if a.get("type") and (a["slot"], a["type"]) not in names: warn(f"attachments.json:{a['id']}: types.json does not explain '{a['type']}'")
 for f, d in files.items():
     if not f.startswith("attachments/"): continue
-    known(d["weapon"], weapons, f); standing(d, f); day(d["asOf"], f)
+    # "estimated" = calculated and not read in the game. Then the note has to say how.
+    known(d["weapon"], weapons, f); standing(d, f, more={"estimated"}); day(d["asOf"], f)
+    if d["standing"] == "estimated" and not d.get("note"): err(f"{f}: 'estimated' needs a note that says how the values were worked out")
     if f != f"attachments/{d['weapon']}.json": err(f"{f}: file name and weapon differ")
     seen = collections.Counter(a["id"] for a in d["attachments"])
     x = weapons.get(d["weapon"])
@@ -384,7 +386,7 @@ for f in ("generated/news.json", "generated/issues.json"):
 
 # ---- Leftovers in texts people read
 BANNED = re.compile(r"\b(TODO|FIXME|TBD|XXX|lorem|ipsum|undefined|null|NaN)\b|https?:|www\.|[—→·]|</?[a-z]+>|\*\*[^*]+\*\*", re.I)
-GERMAN = re.compile(r"[äöüß]|\b(und|nicht|oder|nach|beim|wird|sind|Waffe|Quelle)\b")
+GERMAN = re.compile(r"[äüß]|\b(und|nicht|oder|nach|beim|wird|sind|Waffe|Quelle)\b")
 
 
 def scan(obj, where):

@@ -1,0 +1,132 @@
+{
+ "weapon": "warlord",
+ "asOf": "2026-12-08",
+ "standing": "estimated",
+ "note": "Only the optics so far. What they change was read on the Han 86.",
+ "sources": [
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+   "date": "2026-12-08"
+  },
+  {
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
+  }
+ ],
+ "attachments": [
+  {
+   "id": "slimline-elite",
+   "level": 12,
+   "change": {}
+  },
+  {
+   "id": "iota-d",
+   "level": 58,
+   "change": {}
+  },
+  {
+   "id": "zlr-type-c",
+   "level": 31,
+   "change": {}
+  },
+  {
+   "id": "sz-prima-4-dot",
+   "level": 48,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 3,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 34,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 36,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 52,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 54,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 40,
+   "change": {}
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 26,
+   "change": {}
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 14,
+   "change": {}
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "level": 22,
+   "change": {}
+  },
+  {
+   "id": "cronen-r808",
+   "level": 50,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "gl-k230",
+   "level": 20,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "level": 33,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "level": 44,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "corio-bisect",
+   "level": 28,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -4
+   }
+  },
+  {
+   "id": "zlr-swordfish",
+   "level": 17
+  }
+ ]
+}

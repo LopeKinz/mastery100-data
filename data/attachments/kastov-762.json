@@ -1,0 +1,486 @@
+{
+ "weapon": "kastov-762",
+ "asOf": "2026-12-19",
+ "standing": "estimated",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there. For the others the gains and losses that the Gunsmith prints were turned into points, and checked with the totals of example builds: a whole build is off by about one point per bar.",
+ "sources": [
+  {
+   "url": "https://codcentral.net/mw4-weapons/kastov-762/",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+   "date": "2026-12-08"
+  }
+ ],
+ "attachments": [
+  {
+   "id": "cronen-zero-k",
+   "level": 34,
+   "change": {}
+  },
+  {
+   "id": "bruen-clash-40",
+   "level": 21,
+   "change": {}
+  },
+  {
+   "id": "z-dot-9",
+   "level": 9,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 7,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 48,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 59,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 66,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 18,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 35,
+   "change": {}
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 50,
+   "change": {}
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 60,
+   "change": {}
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "level": 11,
+   "change": {}
+  },
+  {
+   "id": "cronen-r808",
+   "level": 27,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "gl-k230",
+   "level": 22,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "corio-bisect",
+   "level": 38,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -4
+   }
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "level": 13,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "level": 54,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "schlager-7x",
+   "level": 58,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -8
+   }
+  },
+  {
+   "id": "vlk-rize-40",
+   "level": 52,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "rvx9-thermo",
+   "level": 44,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "locus-px3-canted",
+   "level": 20,
+   "change": {
+    "accuracy": 9,
+    "mobility": -2,
+    "handling": -6
+   }
+  },
+  {
+   "id": "schlager-dogfight-gi",
+   "change": {
+    "accuracy": 9,
+    "mobility": -3,
+    "handling": -8
+   }
+  },
+  {
+   "id": "exp-r3000-v",
+   "change": {
+    "accuracy": 6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "ft-hyperport-408",
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "field-tac-1-4-comp",
+   "change": {
+    "accuracy": 5,
+    "handling": -2
+   }
+  },
+  {
+   "id": "ivanov-qr600",
+   "change": {
+    "range": -4,
+    "accuracy": -5
+   }
+  },
+  {
+   "id": "ds-rkt-90",
+   "change": {
+    "accuracy": 1,
+    "handling": -3
+   }
+  },
+  {
+   "id": "gauge-12-mono",
+   "change": {
+    "range": 10,
+    "accuracy": 2,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
+   "id": "770-underbite",
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "usenko-308-1l",
+   "change": {
+    "accuracy": 3
+   }
+  },
+  {
+   "id": "hanbit-74u-206mm",
+   "change": {
+    "range": -8,
+    "accuracy": -3,
+    "mobility": 5,
+    "handling": 7
+   }
+  },
+  {
+   "id": "tt-414-r-hightac",
+   "change": {
+    "accuracy": -7,
+    "mobility": 9,
+    "handling": 5
+   }
+  },
+  {
+   "id": "stovl-206mm-agro",
+   "change": {
+    "range": -6,
+    "accuracy": -4,
+    "mobility": 5,
+    "handling": 7
+   }
+  },
+  {
+   "id": "bcs-k-589mm-barrel",
+   "change": {
+    "range": 12,
+    "accuracy": 2,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
+   "id": "haebang-mt-414mm",
+   "change": {
+    "range": 3,
+    "accuracy": 9,
+    "mobility": -5,
+    "handling": -5
+   }
+  },
+  {
+   "id": "fjx-ghostfire-16-3",
+   "change": {
+    "range": 5,
+    "accuracy": 5,
+    "handling": -4
+   }
+  },
+  {
+   "id": "fss-fireline-grip",
+   "change": {
+    "accuracy": 7,
+    "handling": -4
+   }
+  },
+  {
+   "id": "fss-tac90-grip",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
+   "id": "mire-50-tac-grip",
+   "change": {
+    "accuracy": 5,
+    "mobility": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "gw-domi-9",
+   "change": {
+    "accuracy": 7
+   }
+  },
+  {
+   "id": "fss-beargrip",
+   "change": {
+    "accuracy": 6,
+    "mobility": 2,
+    "handling": -3
+   }
+  },
+  {
+   "id": "aa54-v-3-bipod",
+   "change": {}
+  },
+  {
+   "id": "miri-40mm",
+   "change": {}
+  },
+  {
+   "id": "tv-judicator",
+   "change": {}
+  },
+  {
+   "id": "45-round-mag-7-62",
+   "change": {
+    "mobility": -3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "75-round-drum-mag-7-62",
+   "change": {
+    "mobility": -5,
+    "handling": -5
+   }
+  },
+  {
+   "id": "mugi-00-yk1-grip",
+   "change": {
+    "accuracy": 1,
+    "handling": 4
+   }
+  },
+  {
+   "id": "fjx-kastov-grip",
+   "change": {
+    "accuracy": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "hanbit-techgrip",
+   "change": {
+    "accuracy": 5
+   }
+  },
+  {
+   "id": "no-stock",
+   "change": {
+    "accuracy": -10,
+    "mobility": 9,
+    "handling": 7
+   }
+  },
+  {
+   "id": "kastov-dogfighter-27",
+   "change": {
+    "accuracy": -3,
+    "mobility": 8
+   }
+  },
+  {
+   "id": "hanbit-655l-m-stock",
+   "change": {
+    "accuracy": -3,
+    "handling": 5
+   }
+  },
+  {
+   "id": "kastov-combat-lite-stock",
+   "change": {
+    "accuracy": -5,
+    "mobility": 5,
+    "handling": 4
+   }
+  },
+  {
+   "id": "kastov-ridgewood-7",
+   "change": {
+    "accuracy": 6,
+    "mobility": -1
+   }
+  },
+  {
+   "id": "spetsnaz-s10-stock",
+   "change": {
+    "accuracy": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "hanbit-blitz-v-9",
+   "change": {
+    "accuracy": 13,
+    "mobility": -4,
+    "handling": -3
+   }
+  },
+  {
+   "id": "schlager-visiv-5",
+   "change": {
+    "accuracy": 2,
+    "handling": 5
+   }
+  },
+  {
+   "id": "xrk-clutch-ls",
+   "change": {
+    "handling": 2
+   }
+  },
+  {
+   "id": "qfl-s4-5",
+   "change": {
+    "accuracy": 7,
+    "handling": 2
+   }
+  },
+  {
+   "id": "pulse-mw-laser",
+   "change": {
+    "accuracy": 4
+   }
+  },
+  {
+   "id": "expedite-squad-304",
+   "change": {
+    "accuracy": -3
+   }
+  },
+  {
+   "id": "expedite-21-cfr",
+   "change": {
+    "accuracy": -3
+   }
+  },
+  {
+   "id": "fjx-evr7",
+   "change": {
+    "accuracy": 6,
+    "mobility": 2
+   }
+  },
+  {
+   "id": "7-62-soviet-armor-piercing",
+   "change": {
+    "damage": 5
+   }
+  },
+  {
+   "id": "7-62-soviet-frangible",
+   "change": {
+    "damage": -3
+   }
+  },
+  {
+   "id": "7-62-soviet-hollow-point",
+   "change": {}
+  },
+  {
+   "id": "7-62-soviet-high-velocity",
+   "change": {
+    "range": 7
+   }
+  },
+  {
+   "id": "7-62-soviet-overpressured",
+   "change": {
+    "damage": 2
+   }
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "weapon": "vel-46",
+ "asOf": "2026-12-08",
+ "standing": "estimated",
+ "note": "Only the optics so far. What they change was read on the Han 86.",
+ "sources": [
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+   "date": "2026-12-08"
+  },
+  {
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
+  }
+ ],
+ "attachments": [
+  {
+   "id": "slimline-elite",
+   "level": 7,
+   "change": {}
+  },
+  {
+   "id": "iota-d",
+   "level": 26,
+   "change": {}
+  },
+  {
+   "id": "zlr-type-c",
+   "level": 36,
+   "change": {}
+  },
+  {
+   "id": "sz-prima-4-dot",
+   "level": 48,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 17,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 21,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 29,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 41,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 11,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 24,
+   "change": {}
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 34,
+   "change": {}
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 44,
+   "change": {}
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "level": 58,
+   "change": {}
+  },
+  {
+   "id": "cronen-r808",
+   "level": 18,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "gl-k230",
+   "level": 32,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "level": 53,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "level": 38,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "corio-bisect",
+   "level": 59,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -4
+   }
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "weapon": "astaroth-57",
+ "asOf": "2026-12-08",
+ "standing": "estimated",
+ "note": "Only the optics so far. What they change was read on the Han 86.",
+ "sources": [
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+   "date": "2026-12-08"
+  },
+  {
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
+  }
+ ],
+ "attachments": [
+  {
+   "id": "cronen-r808",
+   "level": 2,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "gl-k230",
+   "level": 30,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "level": 22,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "level": 52,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "corio-bisect",
+   "level": 41,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -4
+   }
+  },
+  {
+   "id": "schlager-7x",
+   "level": 9,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -8
+   }
+  },
+  {
+   "id": "vlk-rize-40",
+   "level": 24,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "rvx9-thermo",
+   "level": 35,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "locus-px3-canted",
+   "level": 46,
+   "change": {
+    "accuracy": 9,
+    "mobility": -2,
+    "handling": -6
+   }
+  },
+  {
+   "id": "gw-lowe-55",
+   "level": 11
+  },
+  {
+   "id": "corio-d51-scope",
+   "level": 25
+  },
+  {
+   "id": "expedite-308-dr2",
+   "level": 38
+  },
+  {
+   "id": "luca-stormwatch",
+   "level": 47
+  },
+  {
+   "id": "corvus-avis-0",
+   "level": 53
+  },
+  {
+   "id": "signal-50-11-2x-scope",
+   "level": 21
+  },
+  {
+   "id": "kg-7-vulcan-11-2x-scope",
+   "level": 39
+  },
+  {
+   "id": "schlager-bigsky",
+   "level": 49
+  },
+  {
+   "id": "bruen-maestro",
+   "level": 14
+  },
+  {
+   "id": "hanbit-3080-fireline",
+   "level": 36
+  }
+ ]
+}

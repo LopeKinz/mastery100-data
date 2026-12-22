@@ -1,0 +1,272 @@
+{
+ "weapon": "csg-35",
+ "asOf": "2026-12-19",
+ "standing": "estimated",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there. For the others the gains and losses that the Gunsmith prints were turned into points, and checked with the totals of example builds: a whole build is off by about one point per bar.",
+ "sources": [
+  {
+   "url": "https://codcentral.net/mw4-weapons/csg-35/",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+   "date": "2026-12-08"
+  }
+ ],
+ "attachments": [
+  {
+   "id": "zlr-tko-35",
+   "change": {
+    "accuracy": 8,
+    "handling": -2
+   }
+  },
+  {
+   "id": "exp-forage-hvy",
+   "change": {
+    "range": 10,
+    "accuracy": 4,
+    "mobility": -3,
+    "handling": -5
+   }
+  },
+  {
+   "id": "ta-ration-424",
+   "change": {
+    "accuracy": -6,
+    "mobility": 7,
+    "handling": 3
+   }
+  },
+  {
+   "id": "ta-operator-6",
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "cqc-stop",
+   "change": {
+    "accuracy": 7,
+    "handling": -4
+   }
+  },
+  {
+   "id": "40-round-mag",
+   "change": {
+    "mobility": -1,
+    "handling": -1
+   }
+  },
+  {
+   "id": "matuzek-fire-pro",
+   "change": {
+    "accuracy": 5,
+    "handling": -3
+   }
+  },
+  {
+   "id": "cronen-zero-k",
+   "level": 20,
+   "change": {}
+  },
+  {
+   "id": "bruen-clash-40",
+   "level": 32,
+   "change": {}
+  },
+  {
+   "id": "z-dot-9",
+   "level": 6,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 42,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 14,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 38,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 26,
+   "change": {}
+  },
+  {
+   "id": "nil-rise-90-comp",
+   "change": {
+    "accuracy": 6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "rtr-8-pro",
+   "change": {
+    "accuracy": 5,
+    "handling": -2
+   }
+  },
+  {
+   "id": "exp-forage-lgt",
+   "change": {
+    "range": -3,
+    "accuracy": 1
+   }
+  },
+  {
+   "id": "exp-forage-tac",
+   "change": {
+    "accuracy": 1,
+    "handling": -3
+   }
+  },
+  {
+   "id": "matuzek-recourse-7",
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "ocr-9f",
+   "change": {
+    "accuracy": 5
+   }
+  },
+  {
+   "id": "grip-strap",
+   "change": {
+    "accuracy": 7
+   }
+  },
+  {
+   "id": "iv-m-hand-stop",
+   "change": {
+    "accuracy": 4,
+    "mobility": 3,
+    "handling": -3
+   }
+  },
+  {
+   "id": "xrk-tac-grip",
+   "change": {
+    "accuracy": -4,
+    "handling": 3
+   }
+  },
+  {
+   "id": "sakin-contour-7",
+   "change": {
+    "accuracy": 3,
+    "mobility": 1
+   }
+  },
+  {
+   "id": "xrk-slight-stock",
+   "change": {
+    "accuracy": -4,
+    "mobility": 4,
+    "handling": 3
+   }
+  },
+  {
+   "id": "xrk-fury-8",
+   "change": {
+    "accuracy": 6,
+    "handling": -3
+   }
+  },
+  {
+   "id": "rash-90-heavy-stock",
+   "change": {
+    "accuracy": 8,
+    "mobility": -2
+   }
+  },
+  {
+   "id": "sz-gen-6-peq",
+   "change": {
+    "accuracy": 1,
+    "handling": 7
+   }
+  },
+  {
+   "id": "sa-laz-500",
+   "change": {
+    "handling": 3
+   }
+  },
+  {
+   "id": "bruen-22-lpw",
+   "change": {
+    "accuracy": 7,
+    "handling": 3
+   }
+  },
+  {
+   "id": "stovl-irx-6",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
+   "id": "expedite-intra-5b",
+   "change": {}
+  },
+  {
+   "id": "corio-odspr",
+   "change": {
+    "accuracy": -1
+   }
+  },
+  {
+   "id": "corio-4dv-3",
+   "change": {
+    "accuracy": 4,
+    "mobility": 2
+   }
+  },
+  {
+   "id": "9mm-parabellum-frangible",
+   "change": {
+    "damage": -3
+   }
+  },
+  {
+   "id": "9mm-parabellum-hollow-point",
+   "change": {}
+  },
+  {
+   "id": "9mm-parabellum-high-velocity",
+   "change": {
+    "range": 6
+   }
+  },
+  {
+   "id": "9mm-parabellum-overpressured",
+   "change": {
+    "damage": 2
+   }
+  },
+  {
+   "id": "9mm-parabellum-armor-piercing",
+   "change": {
+    "damage": 5
+   }
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "weapon": "rezi-12",
+ "asOf": "2026-12-08",
+ "standing": "estimated",
+ "note": "Only the optics so far. What they change was read on the Han 86.",
+ "sources": [
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+   "date": "2026-12-08"
+  },
+  {
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
+  }
+ ],
+ "attachments": [
+  {
+   "id": "slimline-elite",
+   "level": 29,
+   "change": {}
+  },
+  {
+   "id": "iota-d",
+   "level": 43,
+   "change": {}
+  },
+  {
+   "id": "zlr-type-c",
+   "level": 14,
+   "change": {}
+  },
+  {
+   "id": "sz-prima-4-dot",
+   "level": 53,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 12,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 21,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 35,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 59,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 33,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 25,
+   "change": {}
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 39,
+   "change": {}
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 50,
+   "change": {}
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "level": 32,
+   "change": {}
+  },
+  {
+   "id": "cronen-r808",
+   "level": 19,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "gl-k230",
+   "level": 46,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "level": 55,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "level": 17,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "corio-bisect",
+   "level": 31,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -4
+   }
+  },
+  {
+   "id": "zlr-swordfish",
+   "level": 3
+  }
+ ]
+}

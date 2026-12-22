@@ -2,55 +2,90 @@
  "weapon": "han-86",
  "asOf": "2026-11-14",
  "standing": "one-source",
- "note": "Read in the game by toryuengine. The two losses of the 60 Round Drum are corrected: the reading has them as gains.",
+ "note": "Read in the game by toryuengine. The two losses of the 60 Round Drum are corrected: the reading has them as gains. Since early December the Locus PX3 Canted costs one point more handling, as COD Central found.",
  "sources": [
   {
    "url": "https://github.com/toryuengine/mw4-data-analysis",
    "date": "2026-11-14"
+  },
+  {
+   "url": "https://codcentral.net/mw4-weapons/han-86/",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+   "date": "2026-12-08"
   }
  ],
  "attachments": [
   {
-   "id": "slimline-elite"
+   "id": "slimline-elite",
+   "level": 55,
+   "change": {}
   },
   {
-   "id": "iota-d"
+   "id": "iota-d",
+   "level": 44,
+   "change": {}
   },
   {
-   "id": "zlr-type-c"
+   "id": "zlr-type-c",
+   "level": 27,
+   "change": {}
   },
   {
-   "id": "sz-prima-4-dot"
+   "id": "sz-prima-4-dot",
+   "level": 38,
+   "change": {}
   },
   {
-   "id": "sz-micro-d-3"
+   "id": "sz-micro-d-3",
+   "level": 5,
+   "change": {}
   },
   {
-   "id": "vlk-trimmer"
+   "id": "vlk-trimmer",
+   "level": 33,
+   "change": {}
   },
   {
-   "id": "sz-sre-7"
+   "id": "sz-sre-7",
+   "level": 52,
+   "change": {}
   },
   {
-   "id": "fjx-708-pro"
+   "id": "fjx-708-pro",
+   "level": 66,
+   "change": {}
   },
   {
-   "id": "sz-lonewolf-holo"
+   "id": "sz-lonewolf-holo",
+   "level": 63,
+   "change": {}
   },
   {
-   "id": "sz-echelon-holo"
+   "id": "sz-echelon-holo",
+   "level": 13,
+   "change": {}
   },
   {
-   "id": "sz-helios-holo"
+   "id": "sz-helios-holo",
+   "level": 36,
+   "change": {}
   },
   {
-   "id": "kv-corsac-holo"
+   "id": "kv-corsac-holo",
+   "level": 48,
+   "change": {}
   },
   {
-   "id": "bruen-thrm-60-optic"
+   "id": "bruen-thrm-60-optic",
+   "level": 67,
+   "change": {}
   },
   {
    "id": "cronen-r808",
+   "level": 19,
    "change": {
     "accuracy": 6,
     "mobility": -2,
@@ -59,6 +94,7 @@
   },
   {
    "id": "gl-k230",
+   "level": 60,
    "change": {
     "accuracy": 6,
     "mobility": -2,
@@ -67,6 +103,7 @@
   },
   {
    "id": "corio-bisect",
+   "level": 26,
    "change": {
     "accuracy": 6,
     "mobility": -3,
@@ -75,6 +112,7 @@
   },
   {
    "id": "sz-lonewolf-flip",
+   "level": 43,
    "change": {
     "accuracy": 6,
     "mobility": -2,
@@ -83,6 +121,7 @@
   },
   {
    "id": "schlager-night-view-pro",
+   "level": 71,
    "change": {
     "accuracy": 6,
     "mobility": -3,
@@ -91,6 +130,7 @@
   },
   {
    "id": "schlager-7x",
+   "level": 23,
    "change": {
     "accuracy": 9,
     "mobility": -4,
@@ -99,6 +139,7 @@
   },
   {
    "id": "vlk-rize-40",
+   "level": 12,
    "change": {
     "accuracy": 9,
     "mobility": -4,
@@ -107,6 +148,7 @@
   },
   {
    "id": "rvx9-thermo",
+   "level": 40,
    "change": {
     "accuracy": 9,
     "mobility": -4,
@@ -115,10 +157,11 @@
   },
   {
    "id": "locus-px3-canted",
+   "level": 20,
    "change": {
     "accuracy": 9,
     "mobility": -2,
-    "handling": -5
+    "handling": -6
    }
   },
   {
@@ -274,13 +317,16 @@
    }
   },
   {
-   "id": "aa54-v-3-bipod"
+   "id": "aa54-v-3-bipod",
+   "change": {}
   },
   {
-   "id": "miri-40mm"
+   "id": "miri-40mm",
+   "change": {}
   },
   {
-   "id": "tv-judicator"
+   "id": "tv-judicator",
+   "change": {}
   },
   {
    "id": "45-round-mag",
@@ -408,7 +454,8 @@
    }
   },
   {
-   "id": "5-56-nato-hollow-point"
+   "id": "5-56-nato-hollow-point",
+   "change": {}
   },
   {
    "id": "5-56-nato-high-velocity",

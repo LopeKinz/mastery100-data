@@ -1,0 +1,443 @@
+{
+ "weapon": "cronen-squall",
+ "asOf": "2026-12-19",
+ "standing": "estimated",
+ "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there. For the others the gains and losses that the Gunsmith prints were turned into points, and checked with the totals of example builds: a whole build is off by about one point per bar.",
+ "sources": [
+  {
+   "url": "https://codcentral.net/mw4-weapons/cronen-squall/",
+   "date": "2026-12-19"
+  },
+  {
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
+  },
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+   "date": "2026-12-08"
+  }
+ ],
+ "attachments": [
+  {
+   "id": "slimline-elite",
+   "level": 27,
+   "change": {}
+  },
+  {
+   "id": "iota-d",
+   "level": 43,
+   "change": {}
+  },
+  {
+   "id": "zlr-type-c",
+   "level": 62,
+   "change": {}
+  },
+  {
+   "id": "sz-prima-4-dot",
+   "level": 16,
+   "change": {}
+  },
+  {
+   "id": "sz-micro-d-3",
+   "level": 23,
+   "change": {}
+  },
+  {
+   "id": "vlk-trimmer",
+   "level": 11,
+   "change": {}
+  },
+  {
+   "id": "sz-sre-7",
+   "level": 37,
+   "change": {}
+  },
+  {
+   "id": "fjx-708-pro",
+   "level": 58,
+   "change": {}
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "level": 26,
+   "change": {}
+  },
+  {
+   "id": "sz-echelon-holo",
+   "level": 41,
+   "change": {}
+  },
+  {
+   "id": "sz-helios-holo",
+   "level": 53,
+   "change": {}
+  },
+  {
+   "id": "kv-corsac-holo",
+   "level": 64,
+   "change": {}
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "level": 5,
+   "change": {}
+  },
+  {
+   "id": "cronen-r808",
+   "level": 15,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "gl-k230",
+   "level": 56,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "corio-bisect",
+   "level": 30,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -4
+   }
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "level": 18,
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "level": 50,
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "schlager-7x",
+   "level": 34,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -8
+   }
+  },
+  {
+   "id": "vlk-rize-40",
+   "level": 66,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "rvx9-thermo",
+   "level": 21,
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "locus-px3-canted",
+   "level": 55,
+   "change": {
+    "accuracy": 9,
+    "mobility": -2,
+    "handling": -6
+   }
+  },
+  {
+   "id": "schlager-dogfight-gi",
+   "change": {
+    "accuracy": 9,
+    "mobility": -3,
+    "handling": -8
+   }
+  },
+  {
+   "id": "octa-63-comp",
+   "change": {
+    "accuracy": 6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "sq68-large-brake",
+   "change": {
+    "accuracy": 10,
+    "handling": -5
+   }
+  },
+  {
+   "id": "het-s6-comp",
+   "change": {
+    "accuracy": 6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "cronen-viel-68-suppressor",
+   "change": {
+    "range": 11,
+    "accuracy": 1,
+    "mobility": -3,
+    "handling": -7
+   }
+  },
+  {
+   "id": "zlr-cold-echo",
+   "change": {
+    "accuracy": 2,
+    "handling": -3
+   }
+  },
+  {
+   "id": "exp-undertow-gen-2",
+   "change": {
+    "range": 10,
+    "accuracy": 4,
+    "mobility": -4,
+    "handling": -6
+   }
+  },
+  {
+   "id": "tv-bitelock",
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "matuzek-blackveil",
+   "change": {
+    "accuracy": 3
+   }
+  },
+  {
+   "id": "dawnstrike-op-16-5",
+   "change": {
+    "range": -9,
+    "accuracy": -2,
+    "mobility": 6,
+    "handling": 7
+   }
+  },
+  {
+   "id": "cronen-eaglehawk-19",
+   "change": {
+    "accuracy": -7,
+    "mobility": 8,
+    "handling": 4
+   }
+  },
+  {
+   "id": "bryson-longhorn-20",
+   "change": {
+    "range": 4,
+    "accuracy": 11,
+    "mobility": -5,
+    "handling": -5
+   }
+  },
+  {
+   "id": "fjx-sypher-27",
+   "change": {
+    "range": 10,
+    "accuracy": 8,
+    "mobility": -7,
+    "handling": -7
+   }
+  },
+  {
+   "id": "fss-fireline-grip",
+   "change": {
+    "accuracy": 7,
+    "handling": -4
+   }
+  },
+  {
+   "id": "fss-tac90-grip",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
+   "id": "mire-50-tac-grip",
+   "change": {
+    "accuracy": 5,
+    "mobility": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "gw-domi-9",
+   "change": {
+    "accuracy": 7
+   }
+  },
+  {
+   "id": "fss-beargrip",
+   "change": {
+    "accuracy": 6,
+    "mobility": 2,
+    "handling": -3
+   }
+  },
+  {
+   "id": "sq-st-68-bipod",
+   "change": {}
+  },
+  {
+   "id": "miri-40mm",
+   "change": {}
+  },
+  {
+   "id": "tv-judicator",
+   "change": {}
+  },
+  {
+   "id": "30-round-mag",
+   "change": {
+    "mobility": -2,
+    "handling": -2
+   }
+  },
+  {
+   "id": "60-round-drum",
+   "change": {
+    "mobility": -3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "cronen-sql-grip",
+   "change": {
+    "accuracy": -4,
+    "handling": 5
+   }
+  },
+  {
+   "id": "fss-grip-50",
+   "change": {
+    "accuracy": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "fss-sq-xt2",
+   "change": {
+    "accuracy": 4
+   }
+  },
+  {
+   "id": "exp-fco-44",
+   "change": {
+    "accuracy": 5,
+    "handling": -3
+   }
+  },
+  {
+   "id": "fjx-c-band",
+   "change": {
+    "accuracy": -2,
+    "handling": 4
+   }
+  },
+  {
+   "id": "bryson-n40-comb",
+   "change": {
+    "accuracy": 4,
+    "mobility": -1
+   }
+  },
+  {
+   "id": "sz-gen-6-peq",
+   "change": {
+    "accuracy": 2,
+    "handling": 8
+   }
+  },
+  {
+   "id": "sa-laz-500",
+   "change": {
+    "handling": 3
+   }
+  },
+  {
+   "id": "bruen-22-lpw",
+   "change": {
+    "accuracy": 8,
+    "handling": 3
+   }
+  },
+  {
+   "id": "stovl-irx-6",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
+   "id": "expedite-intra-5b",
+   "change": {}
+  },
+  {
+   "id": "corio-odspr",
+   "change": {
+    "accuracy": -1
+   }
+  },
+  {
+   "id": "corio-4dv-3",
+   "change": {
+    "accuracy": 4,
+    "mobility": 2
+   }
+  },
+  {
+   "id": "6-8-wrath-armor-piercing",
+   "change": {
+    "damage": 5
+   }
+  },
+  {
+   "id": "6-8-wrath-frangible",
+   "change": {
+    "damage": -3
+   }
+  },
+  {
+   "id": "6-8-wrath-hollow-point",
+   "change": {}
+  },
+  {
+   "id": "6-8-wrath-high-velocity",
+   "change": {
+    "range": 6
+   }
+  },
+  {
+   "id": "6-8-wrath-overpressured",
+   "change": {
+    "damage": 2
+   }
+  }
+ ]
+}

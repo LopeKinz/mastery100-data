@@ -503,6 +503,265 @@
    "change": {
     "damage": 2
    }
+  },
+  {
+   "id": "type-light-short-barrel",
+   "name": "Light Short Barrel",
+   "slot": "barrel",
+   "text": "The quickest barrel. Costs range and control.",
+   "change": {
+    "range": -4,
+    "accuracy": -4,
+    "mobility": 6,
+    "handling": 6
+   }
+  },
+  {
+   "id": "type-heavy-short-barrel",
+   "name": "Heavy Short Barrel",
+   "slot": "barrel",
+   "text": "Quick while aiming and steadier from the hip. Costs a lot of range.",
+   "change": {
+    "range": -9,
+    "accuracy": 1,
+    "mobility": 3,
+    "handling": 1
+   }
+  },
+  {
+   "id": "type-ergonomic-comb",
+   "name": "Ergonomic Comb",
+   "slot": "comb",
+   "text": "Hits you take shake the aim far less.",
+   "change": {
+    "accuracy": 5,
+    "mobility": -1
+   }
+  },
+  {
+   "id": "type-heavy-comb",
+   "name": "Heavy Comb",
+   "slot": "comb",
+   "text": "Less recoil, slower to aim.",
+   "change": {
+    "accuracy": 5,
+    "handling": -3
+   }
+  },
+  {
+   "id": "type-tactical-comb",
+   "name": "Tactical Comb",
+   "slot": "comb",
+   "text": "Quicker to aim, a little more recoil.",
+   "change": {
+    "accuracy": -2,
+    "handling": 3
+   }
+  },
+  {
+   "id": "type-light-guard",
+   "name": "Light Guard",
+   "slot": "guard",
+   "text": "Faster on foot, more recoil.",
+   "change": {
+    "accuracy": -6,
+    "mobility": 7,
+    "handling": 3
+   }
+  },
+  {
+   "id": "type-tactical-guard",
+   "name": "Tactical Guard",
+   "slot": "guard",
+   "text": "Much less recoil, slower.",
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "type-choke",
+   "name": "Choke",
+   "slot": "muzzle",
+   "text": "Keeps the pellets closer together, for more range.",
+   "change": {
+    "range": 4,
+    "accuracy": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "type-ergonomic-grip",
+   "name": "Ergonomic Grip",
+   "slot": "rear-grip",
+   "text": "Hits you take shake the aim less.",
+   "change": {
+    "accuracy": 3,
+    "mobility": 1
+   }
+  },
+  {
+   "id": "type-skeleton-grip",
+   "name": "Skeleton Grip",
+   "slot": "rear-grip",
+   "text": "Quicker to aim and to fire after a sprint. More recoil.",
+   "change": {
+    "accuracy": -4,
+    "handling": 6
+   }
+  },
+  {
+   "id": "type-sniper-grip",
+   "name": "Sniper Grip",
+   "slot": "rear-grip",
+   "text": "Hits you take shake the aim far less.",
+   "change": {
+    "accuracy": 8,
+    "mobility": -1,
+    "handling": -2
+   }
+  },
+  {
+   "id": "type-heavy-assault-stock",
+   "name": "Heavy Assault Stock",
+   "slot": "stock",
+   "text": "Much steadier while aiming, slower.",
+   "change": {
+    "accuracy": 13,
+    "mobility": -4,
+    "handling": -3
+   }
+  },
+  {
+   "id": "type-no-stock",
+   "name": "No Stock",
+   "slot": "stock",
+   "text": "The quickest choice, with the most recoil while aiming.",
+   "change": {
+    "accuracy": -9,
+    "mobility": 9,
+    "handling": 7
+   },
+   "traits": [
+    "no-stock"
+   ]
+  },
+  {
+   "id": "type-skeleton-stock",
+   "name": "Skeleton Stock",
+   "slot": "stock",
+   "text": "Quicker on foot and to aim, a little more recoil.",
+   "change": {
+    "accuracy": -4,
+    "mobility": 4,
+    "handling": 3
+   }
+  },
+  {
+   "id": "type-light-tactical-stock",
+   "name": "Light Tactical Stock",
+   "slot": "stock",
+   "text": "Quicker on foot and to aim, more recoil.",
+   "change": {
+    "accuracy": -5,
+    "mobility": 5,
+    "handling": 4
+   }
+  },
+  {
+   "id": "type-chainsaw-grip",
+   "name": "Chainsaw Grip",
+   "slot": "stock",
+   "text": "Steady from the hip and quick. Kicks while aiming.",
+   "change": {
+    "accuracy": 4,
+    "mobility": 6,
+    "handling": 6
+   }
+  },
+  {
+   "id": "type-ergonomic-foregrip",
+   "name": "Ergonomic Foregrip",
+   "slot": "underbarrel",
+   "text": "Less recoil while aiming, slower to aim.",
+   "change": {
+    "accuracy": 7,
+    "handling": -4
+   }
+  },
+  {
+   "id": "type-tactical-foregrip",
+   "name": "Tactical Foregrip",
+   "slot": "underbarrel",
+   "text": "Steadier from the hip.",
+   "change": {
+    "accuracy": 7
+   }
+  },
+  {
+   "id": "type-assault-foregrip",
+   "name": "Assault Foregrip",
+   "slot": "underbarrel",
+   "text": "Steadier from the hip and faster on foot, slower to aim.",
+   "change": {
+    "accuracy": 4,
+    "mobility": 3,
+    "handling": -3
+   }
+  },
+  {
+   "id": "type-shotgun-scope",
+   "name": "Shotgun Scope",
+   "slot": "optic",
+   "text": "Zoom and less kick, slower to aim.",
+   "change": {
+    "accuracy": 8,
+    "mobility": -3,
+    "handling": -5
+   },
+   "traits": [
+    "scope"
+   ]
+  },
+  {
+   "id": "type-marksman-scope",
+   "name": "Marksman Scope",
+   "slot": "optic",
+   "text": "Strong zoom, made for marksman and sniper rifles.",
+   "traits": [
+    "scope"
+   ]
+  },
+  {
+   "id": "type-sniper-scope",
+   "name": "Sniper Scope",
+   "slot": "optic",
+   "text": "The strongest zoom, for sniper rifles.",
+   "traits": [
+    "scope"
+   ]
+  },
+  {
+   "id": "type-slug",
+   "name": "Slug",
+   "slot": "ammunition",
+   "text": "One heavy projectile instead of pellets."
+  },
+  {
+   "id": "type-small-magazine",
+   "name": "Small Magazine",
+   "slot": "magazine",
+   "text": "Fewer rounds, but a quicker reload."
+  },
+  {
+   "id": "type-custom-silencer",
+   "name": "Custom Silencer",
+   "slot": "muzzle",
+   "text": "A silencer made for one weapon. What else it does differs.",
+   "traits": [
+    "suppressor"
+   ]
   }
  ],
  "measuredOn": "han-86",
@@ -517,5 +776,21 @@
    "url": "https://codcentral.net/mw4-weapons/han-86/",
    "date": "2026-12-19"
   }
- ]
+ ],
+ "values": {
+  "types": {
+   "standing": "one-source",
+   "note": "25 kinds do not exist on the Han 86. For 20 of them the change is calculated from other weapons. The other five differ too much from weapon to weapon, or nobody has published enough about them.",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/m4/",
+     "date": "2026-12-19"
+    },
+    {
+     "url": "https://github.com/toryuengine/mw4-data-analysis",
+     "date": "2026-11-14"
+    }
+   ]
+  }
+ }
 }

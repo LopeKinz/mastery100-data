@@ -1,0 +1,33 @@
+{
+ "weapon": "50-gs",
+ "asOf": "2026-12-08",
+ "standing": "estimated",
+ "note": "Only the optics so far. What they change was read on the Han 86.",
+ "sources": [
+  {
+   "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+   "date": "2026-12-08"
+  },
+  {
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
+  }
+ ],
+ "attachments": [
+  {
+   "id": "cronen-zero-k",
+   "level": 5,
+   "change": {}
+  },
+  {
+   "id": "bruen-clash-40",
+   "level": 12,
+   "change": {}
+  },
+  {
+   "id": "z-dot-9",
+   "level": 18,
+   "change": {}
+  }
+ ]
+}

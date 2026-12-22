@@ -10,6 +10,21 @@
    "rounds": 20,
    "reserve": 60,
    "fireRate": 315,
+   "damage": {
+    "steps": [
+     {
+      "amount": 50,
+      "until": 21.34
+     },
+     {
+      "amount": 42,
+      "until": 30.23
+     },
+     {
+      "amount": 37
+     }
+    ]
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -185,21 +200,6 @@
       }
      ]
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 50,
-      "until": 21.34
-     },
-     {
-      "amount": 42,
-      "until": 30.23
-     },
-     {
-      "amount": 37
-     }
-    ]
    }
   },
   {
@@ -211,6 +211,25 @@
    "rounds": 10,
    "reserve": 30,
    "fireRate": 89,
+   "damage": {
+    "steps": [
+     {
+      "amount": 95,
+      "until": 21.59
+     },
+     {
+      "amount": 84,
+      "until": 30.48
+     },
+     {
+      "amount": 70,
+      "until": 46.0
+     },
+     {
+      "amount": 63
+     }
+    ]
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -370,25 +389,6 @@
       }
      ]
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 95,
-      "until": 21.59
-     },
-     {
-      "amount": 84,
-      "until": 30.48
-     },
-     {
-      "amount": 70,
-      "until": 46.0
-     },
-     {
-      "amount": 63
-     }
-    ]
    }
   },
   {
@@ -400,6 +400,21 @@
    "rounds": 5,
    "reserve": 15,
    "fireRate": 44,
+   "damage": {
+    "steps": [
+     {
+      "amount": 91,
+      "until": 40.64
+     },
+     {
+      "amount": 86,
+      "until": 58.42
+     },
+     {
+      "amount": 68
+     }
+    ]
+   },
    "slots": [
     "optic",
     "muzzle",
@@ -558,21 +573,6 @@
       }
      ]
     }
-   },
-   "damage": {
-    "steps": [
-     {
-      "amount": 91,
-      "until": 40.64
-     },
-     {
-      "amount": 86,
-      "until": 58.42
-     },
-     {
-      "amount": 68
-     }
-    ]
    }
   }
  ]
