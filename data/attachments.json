@@ -1,0 +1,1135 @@
+{
+ "attachments": [
+  {
+   "id": "slimline-elite",
+   "name": "Slimline Elite",
+   "slot": "optic",
+   "type": "Mini Reflex",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "iota-d",
+   "name": "IOTA-D",
+   "slot": "optic",
+   "type": "Mini Reflex",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "zlr-type-c",
+   "name": "ZLR Type C",
+   "slot": "optic",
+   "type": "Mini Reflex",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "sz-prima-4-dot",
+   "name": "SZ Prima-4 Dot",
+   "slot": "optic",
+   "type": "Mini Reflex",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "sz-micro-d-3",
+   "name": "SZ Micro D-3",
+   "slot": "optic",
+   "type": "Reflex",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "vlk-trimmer",
+   "name": "VLK Trimmer",
+   "slot": "optic",
+   "type": "Reflex",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "sz-sre-7",
+   "name": "SZ SRE-7",
+   "slot": "optic",
+   "type": "Reflex",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "fjx-708-pro",
+   "name": "FJX 708 Pro",
+   "slot": "optic",
+   "type": "Reflex",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "sz-lonewolf-holo",
+   "name": "SZ Lonewolf Holo",
+   "slot": "optic",
+   "type": "Holo",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "sz-echelon-holo",
+   "name": "SZ Echelon Holo",
+   "slot": "optic",
+   "type": "Holo",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "sz-helios-holo",
+   "name": "SZ Helios Holo",
+   "slot": "optic",
+   "type": "Holo",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "kv-corsac-holo",
+   "name": "KV Corsac Holo",
+   "slot": "optic",
+   "type": "Holo",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "bruen-thrm-60-optic",
+   "name": "Bruen THRM-60 Optic",
+   "slot": "optic",
+   "type": "Holo",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "cronen-r808",
+   "name": "Cronen R808",
+   "slot": "optic",
+   "type": "4x Scope",
+   "traits": [
+    "scope"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "gl-k230",
+   "name": "GL K230",
+   "slot": "optic",
+   "type": "4x Scope",
+   "traits": [
+    "scope"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "corio-bisect",
+   "name": "Corio Bisect",
+   "slot": "optic",
+   "type": "4x Scope",
+   "traits": [
+    "scope"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "name": "SZ Lonewolf Flip",
+   "slot": "optic",
+   "type": "4x Scope",
+   "traits": [
+    "scope"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "name": "Schlager Night View Pro",
+   "slot": "optic",
+   "type": "4x Scope",
+   "traits": [
+    "scope"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "schlager-7x",
+   "name": "Schlager 7x",
+   "slot": "optic",
+   "type": "Rifle Scope",
+   "traits": [
+    "scope"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "vlk-rize-40",
+   "name": "VLK Rize-40",
+   "slot": "optic",
+   "type": "Rifle Scope",
+   "traits": [
+    "scope"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "rvx9-thermo",
+   "name": "RVX9 Thermo",
+   "slot": "optic",
+   "type": "Rifle Scope",
+   "traits": [
+    "scope"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "locus-px3-canted",
+   "name": "Locus PX3 Canted",
+   "slot": "optic",
+   "type": "Rifle Scope",
+   "traits": [
+    "scope"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "schlager-dogfight-gi",
+   "name": "Schlager Dogfight GI",
+   "slot": "optic",
+   "type": "Rifle Scope",
+   "traits": [
+    "scope"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "zlr-reverb90",
+   "name": "ZLR Reverb90",
+   "slot": "muzzle",
+   "type": "Vertical Comp",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "corvus-lvl-40",
+   "name": "Corvus LVL-40",
+   "slot": "muzzle",
+   "type": "Horizontal Comp",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "ftac-dominion",
+   "name": "FTAC Dominion",
+   "slot": "muzzle",
+   "type": "Balanced Comp",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "fss-is40",
+   "name": "FSS IS40",
+   "slot": "muzzle",
+   "type": "Light Silencer",
+   "traits": [
+    "suppressor"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "xrk-mil-tac-suppressor",
+   "name": "XRK Mil-Tac Suppressor",
+   "slot": "muzzle",
+   "type": "Tactical Silencer",
+   "traits": [
+    "suppressor"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "fss-is300",
+   "name": "FSS IS300",
+   "slot": "muzzle",
+   "type": "Heavy Silencer",
+   "traits": [
+    "suppressor"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "b16-helical",
+   "name": "B16 Helical",
+   "slot": "muzzle",
+   "type": "Breacher",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "tzl-110-v1",
+   "name": "TZL-110 V1",
+   "slot": "muzzle",
+   "type": "Flash Hider",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "hanbit-combat-s-264mm",
+   "name": "Hanbit Combat-S 264mm",
+   "slot": "barrel",
+   "type": "Short Barrel",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "sa-k556-16",
+   "name": "SA K556 16\"",
+   "slot": "barrel",
+   "type": "Light Barrel",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "sa-h86-465mm",
+   "name": "SA H86 465mm",
+   "slot": "barrel",
+   "type": "Long Barrel",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "hanbit-rk8-406mm",
+   "name": "Hanbit RK8 406mm",
+   "slot": "barrel",
+   "type": "Heavy Barrel",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "hanbit-lightning-7-465mm",
+   "name": "Hanbit Lightning-7 465mm",
+   "slot": "barrel",
+   "type": "Heavy Long Barrel",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "han-86-silenced-413mm",
+   "name": "HAN 86 Silenced 413mm",
+   "slot": "barrel",
+   "type": "Silenced Barrel",
+   "traits": [
+    "suppressor"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "fss-fireline-grip",
+   "name": "FSS Fireline Grip",
+   "slot": "underbarrel",
+   "type": "Angled Grip",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "fss-tac90-grip",
+   "name": "FSS Tac90 Grip",
+   "slot": "underbarrel",
+   "type": "Angled Short Grip",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "mire-50-tac-grip",
+   "name": "Mire-50 Tac Grip",
+   "slot": "underbarrel",
+   "type": "Vertical Grip",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "gw-domi-9",
+   "name": "GW Domi-9",
+   "slot": "underbarrel",
+   "type": "Vertical Short Grip",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "fss-beargrip",
+   "name": "FSS Beargrip",
+   "slot": "underbarrel",
+   "type": "Bipod Grip",
+   "traits": [
+    "bipod"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "aa54-v-3-bipod",
+   "name": "AA54 V.3 Bipod",
+   "slot": "underbarrel",
+   "type": "Bipod",
+   "traits": [
+    "bipod"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "miri-40mm",
+   "name": "Miri 40mm",
+   "slot": "underbarrel",
+   "type": "Underbarrel Launcher",
+   "traits": [
+    "launcher"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "tv-judicator",
+   "name": "TV Judicator",
+   "slot": "underbarrel",
+   "type": "Underbarrel Shotgun",
+   "traits": [
+    "launcher"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "45-round-mag",
+   "name": "45 Round Mag",
+   "slot": "magazine",
+   "type": "Extended Magazine",
+   "traits": [
+    "large-magazine"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "60-round-drum",
+   "name": "60 Round Drum",
+   "slot": "magazine",
+   "type": "Drum",
+   "traits": [
+    "large-magazine"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "xrk-justice-ii-grip",
+   "name": "XRK Justice II Grip",
+   "slot": "rear-grip",
+   "type": "Tactical Grip",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "hanbit-h86-grip",
+   "name": "Hanbit H86 Grip",
+   "slot": "rear-grip",
+   "type": "Assault Grip",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "ftac-griplord-80",
+   "name": "FTAC Griplord 80",
+   "slot": "rear-grip",
+   "type": "Aim Grip",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "meiko-l9p-fold",
+   "name": "Meiko L9P-Fold",
+   "slot": "stock",
+   "type": "Light Stock",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "fr4-retractable-stock",
+   "name": "FR4 Retractable Stock",
+   "slot": "stock",
+   "type": "Tactical Stock",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "xrk-firewrath-stock",
+   "name": "XRK Firewrath Stock",
+   "slot": "stock",
+   "type": "Heavy Stock",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "exp-umbral-pro-7",
+   "name": "EXP Umbral Pro 7",
+   "slot": "stock",
+   "type": "Assault Stock",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "schlager-visiv-5",
+   "name": "Schlager Visiv-5",
+   "slot": "laser",
+   "type": "Bright ADS Laser",
+   "traits": [
+    "visible-laser"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "xrk-clutch-ls",
+   "name": "XRK Clutch-LS",
+   "slot": "laser",
+   "type": "Dim ADS Laser",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "qfl-s4-5",
+   "name": "QFL-S4.5",
+   "slot": "laser",
+   "type": "Bright Hip Laser",
+   "traits": [
+    "visible-laser"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "pulse-mw-laser",
+   "name": "Pulse-MW Laser",
+   "slot": "laser",
+   "type": "Dim Hip Laser",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "expedite-squad-304",
+   "name": "Expedite Squad-304",
+   "slot": "laser",
+   "type": "Canted Laser",
+   "traits": [
+    "visible-laser"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "expedite-21-cfr",
+   "name": "Expedite 21 CFR",
+   "slot": "laser",
+   "type": "Canted Laser",
+   "traits": [
+    "visible-laser"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "fjx-evr7",
+   "name": "FJX EVR7",
+   "slot": "laser",
+   "type": "Flashlight",
+   "traits": [
+    "visible-laser"
+   ],
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "5-56-nato-armor-piercing",
+   "name": "5.56 NATO Armor Piercing",
+   "slot": "ammunition",
+   "type": "Armor Piercing",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "5-56-nato-frangible",
+   "name": "5.56 NATO Frangible",
+   "slot": "ammunition",
+   "type": "Frangible",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "5-56-nato-hollow-point",
+   "name": "5.56 NATO Hollow Point",
+   "slot": "ammunition",
+   "type": "Hollow Point",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "5-56-nato-high-velocity",
+   "name": "5.56 NATO High Velocity",
+   "slot": "ammunition",
+   "type": "High Velocity",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  {
+   "id": "5-56-nato-overpressured",
+   "name": "5.56 NATO Overpressured",
+   "slot": "ammunition",
+   "type": "Overpressured",
+   "pros": [],
+   "cons": [],
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/han-86/",
+     "date": "2026-12-19"
+    }
+   ]
+  }
+ ]
+}

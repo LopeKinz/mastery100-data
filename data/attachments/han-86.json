@@ -1,0 +1,426 @@
+{
+ "weapon": "han-86",
+ "asOf": "2026-11-14",
+ "standing": "one-source",
+ "note": "Read in the game by toryuengine. The two losses of the 60 Round Drum are corrected: the reading has them as gains.",
+ "sources": [
+  {
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
+  }
+ ],
+ "attachments": [
+  {
+   "id": "slimline-elite"
+  },
+  {
+   "id": "iota-d"
+  },
+  {
+   "id": "zlr-type-c"
+  },
+  {
+   "id": "sz-prima-4-dot"
+  },
+  {
+   "id": "sz-micro-d-3"
+  },
+  {
+   "id": "vlk-trimmer"
+  },
+  {
+   "id": "sz-sre-7"
+  },
+  {
+   "id": "fjx-708-pro"
+  },
+  {
+   "id": "sz-lonewolf-holo"
+  },
+  {
+   "id": "sz-echelon-holo"
+  },
+  {
+   "id": "sz-helios-holo"
+  },
+  {
+   "id": "kv-corsac-holo"
+  },
+  {
+   "id": "bruen-thrm-60-optic"
+  },
+  {
+   "id": "cronen-r808",
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "gl-k230",
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "corio-bisect",
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -4
+   }
+  },
+  {
+   "id": "sz-lonewolf-flip",
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   }
+  },
+  {
+   "id": "schlager-night-view-pro",
+   "change": {
+    "accuracy": 6,
+    "mobility": -3,
+    "handling": -6
+   }
+  },
+  {
+   "id": "schlager-7x",
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -8
+   }
+  },
+  {
+   "id": "vlk-rize-40",
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "rvx9-thermo",
+   "change": {
+    "accuracy": 9,
+    "mobility": -4,
+    "handling": -4
+   }
+  },
+  {
+   "id": "locus-px3-canted",
+   "change": {
+    "accuracy": 9,
+    "mobility": -2,
+    "handling": -5
+   }
+  },
+  {
+   "id": "schlager-dogfight-gi",
+   "change": {
+    "accuracy": 9,
+    "mobility": -3,
+    "handling": -8
+   }
+  },
+  {
+   "id": "zlr-reverb90",
+   "change": {
+    "accuracy": 6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "corvus-lvl-40",
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "ftac-dominion",
+   "change": {
+    "accuracy": 8,
+    "handling": -2
+   }
+  },
+  {
+   "id": "fss-is40",
+   "change": {
+    "range": -3,
+    "accuracy": 2
+   }
+  },
+  {
+   "id": "xrk-mil-tac-suppressor",
+   "change": {
+    "accuracy": 3,
+    "handling": -3
+   }
+  },
+  {
+   "id": "fss-is300",
+   "change": {
+    "range": 10,
+    "accuracy": 5,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
+   "id": "b16-helical",
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "tzl-110-v1",
+   "change": {
+    "accuracy": 2
+   }
+  },
+  {
+   "id": "hanbit-combat-s-264mm",
+   "change": {
+    "range": -8,
+    "accuracy": -1,
+    "mobility": 5,
+    "handling": 4
+   }
+  },
+  {
+   "id": "sa-k556-16",
+   "change": {
+    "accuracy": -7,
+    "mobility": 8,
+    "handling": 3
+   }
+  },
+  {
+   "id": "sa-h86-465mm",
+   "change": {
+    "range": 12,
+    "accuracy": 2,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
+   "id": "hanbit-rk8-406mm",
+   "change": {
+    "range": 3,
+    "accuracy": 9,
+    "mobility": -5,
+    "handling": -5
+   }
+  },
+  {
+   "id": "hanbit-lightning-7-465mm",
+   "change": {
+    "range": 10,
+    "accuracy": 6,
+    "mobility": -6,
+    "handling": -6
+   }
+  },
+  {
+   "id": "han-86-silenced-413mm",
+   "change": {
+    "range": 7,
+    "accuracy": 5,
+    "handling": -4
+   }
+  },
+  {
+   "id": "fss-fireline-grip",
+   "change": {
+    "accuracy": 7,
+    "handling": -4
+   }
+  },
+  {
+   "id": "fss-tac90-grip",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
+   "id": "mire-50-tac-grip",
+   "change": {
+    "accuracy": 5,
+    "mobility": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "gw-domi-9",
+   "change": {
+    "accuracy": 7
+   }
+  },
+  {
+   "id": "fss-beargrip",
+   "change": {
+    "accuracy": 6,
+    "mobility": 2,
+    "handling": -3
+   }
+  },
+  {
+   "id": "aa54-v-3-bipod"
+  },
+  {
+   "id": "miri-40mm"
+  },
+  {
+   "id": "tv-judicator"
+  },
+  {
+   "id": "45-round-mag",
+   "change": {
+    "accuracy": 1,
+    "mobility": -3,
+    "handling": -3
+   },
+   "rounds": 45,
+   "reserve": 135
+  },
+  {
+   "id": "60-round-drum",
+   "change": {
+    "accuracy": 1,
+    "mobility": -5,
+    "handling": -4
+   },
+   "rounds": 60,
+   "reserve": 120
+  },
+  {
+   "id": "xrk-justice-ii-grip",
+   "change": {
+    "accuracy": -2,
+    "handling": 3
+   }
+  },
+  {
+   "id": "hanbit-h86-grip",
+   "change": {
+    "accuracy": 5,
+    "handling": -2
+   }
+  },
+  {
+   "id": "ftac-griplord-80",
+   "change": {
+    "accuracy": 4
+   }
+  },
+  {
+   "id": "meiko-l9p-fold",
+   "change": {
+    "accuracy": -3,
+    "mobility": 7
+   }
+  },
+  {
+   "id": "fr4-retractable-stock",
+   "change": {
+    "accuracy": -3,
+    "handling": 4
+   }
+  },
+  {
+   "id": "xrk-firewrath-stock",
+   "change": {
+    "accuracy": 6,
+    "mobility": -1
+   }
+  },
+  {
+   "id": "exp-umbral-pro-7",
+   "change": {
+    "accuracy": 5,
+    "handling": -3
+   }
+  },
+  {
+   "id": "schlager-visiv-5",
+   "change": {
+    "accuracy": 2,
+    "handling": 5
+   }
+  },
+  {
+   "id": "xrk-clutch-ls",
+   "change": {
+    "handling": 2
+   }
+  },
+  {
+   "id": "qfl-s4-5",
+   "change": {
+    "accuracy": 7,
+    "handling": 2
+   }
+  },
+  {
+   "id": "pulse-mw-laser",
+   "change": {
+    "accuracy": 4
+   }
+  },
+  {
+   "id": "expedite-squad-304",
+   "change": {
+    "accuracy": -3
+   }
+  },
+  {
+   "id": "expedite-21-cfr",
+   "change": {
+    "accuracy": -3
+   }
+  },
+  {
+   "id": "fjx-evr7",
+   "change": {
+    "accuracy": 6,
+    "mobility": 2
+   }
+  },
+  {
+   "id": "5-56-nato-armor-piercing",
+   "change": {
+    "damage": 5
+   }
+  },
+  {
+   "id": "5-56-nato-frangible",
+   "change": {
+    "damage": -3
+   }
+  },
+  {
+   "id": "5-56-nato-hollow-point"
+  },
+  {
+   "id": "5-56-nato-high-velocity",
+   "change": {
+    "range": 6
+   }
+  },
+  {
+   "id": "5-56-nato-overpressured",
+   "change": {
+    "damage": 2
+   }
+  }
+ ]
+}

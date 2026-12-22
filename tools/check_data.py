@@ -50,7 +50,9 @@ SCHEMA = {
     "Attachment": FACT + "id:str name:str slot:str type:str? traits:str*? text:str? pros:str* cons:str* picture:Picture?",
     "Attachments": "attachments:Attachment*",
     "Fit": "id:str level:int? change:Stats? fireRate:int? rounds:int? reserve:int? details:Detail*?",
-    "Fits": "weapon:str asOf:str standing:str sources:Source* attachments:Fit*",
+    "Fits": "weapon:str asOf:str standing:str note:str? sources:Source* attachments:Fit*",
+    "Type": "id:str name:str slot:str text:str change:Stats traits:str*?",
+    "Types": FACT + "measuredOn:str types:Type*",
     "Moment": "date:str? time:str? zone:str? standing:str note:str?",
     "Event": FACT + "id:str name:str start:Moment? end:Moment text:str task:Task? counts:str? rewards:str* repeats:str?",
     "Events": "events:Event*",
@@ -80,7 +82,7 @@ SCHEMA = {
 SCHEMA = {t: [re.fullmatch(r"(\w+):(\w+)([*%]?)(\??)", f).groups() for f in fields.split()] for t, fields in SCHEMA.items()}
 KINDS = {"classes.json": "Classes", "camos.json": "Camos", "tasks.json": "Kinds", "attachments.json": "Attachments", "events.json": "Events", "playlists.json": "Playlists",
          "patches.json": "Patches", "maps.json": "Maps", "modes.json": "Modes", "cards.json": "Cards", "operators.json": "Operators", "reticles.json": "Reticles",
-         "levels.json": "Levels", "generated/news.json": "News", "generated/issues.json": "Issues"}
+         "levels.json": "Levels", "types.json": "Types", "generated/news.json": "News", "generated/issues.json": "Issues"}
 FOLDERS = {"weapons/": "Weapons", "attachments/": "Fits"}
 STANDING = {"official", "in-game", "two-sources", "one-source", "conflict"}
 NEEDS = {"official": 1, "in-game": 0, "two-sources": 2, "one-source": 1, "conflict": 2}
@@ -273,6 +275,16 @@ for a in (files.get("attachments.json") or {"attachments": []})["attachments"]:
     pool[a["id"]] = a
     unique(f"attachment-{a['id']}", w); fact(a, w); picture(a.get("picture"), w); known(a["slot"], SLOTS, f"{w}.slot")
     for t in a.get("traits") or []: known(t, TRAITS, f"{w}.traits")
+types = files.get("types.json")
+if types:
+    fact(types, "types.json"); known(types["measuredOn"], weapons, "types.json.measuredOn")
+    for t in types["types"]:
+        w = f"types.json:{t['id']}"
+        unique(t["id"], w); known(t["slot"], SLOTS, f"{w}.slot")
+        for x in t.get("traits") or []: known(x, TRAITS, f"{w}.traits")
+    names = {(t["slot"], t["name"]) for t in types["types"]}
+    for a in pool.values():
+        if a.get("type") and (a["slot"], a["type"]) not in names: warn(f"attachments.json:{a['id']}: types.json does not explain '{a['type']}'")
 for f, d in files.items():
     if not f.startswith("attachments/"): continue
     known(d["weapon"], weapons, f); standing(d, f); day(d["asOf"], f)

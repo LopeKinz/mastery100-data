@@ -1,0 +1,521 @@
+{
+ "types": [
+  {
+   "id": "type-mini-reflex",
+   "name": "Mini Reflex",
+   "slot": "optic",
+   "text": "Small and clear sight without zoom.",
+   "change": {}
+  },
+  {
+   "id": "type-reflex",
+   "name": "Reflex",
+   "slot": "optic",
+   "text": "Clear sight without zoom.",
+   "change": {}
+  },
+  {
+   "id": "type-holo",
+   "name": "Holo",
+   "slot": "optic",
+   "text": "Clear sight with 2.1x zoom.",
+   "change": {}
+  },
+  {
+   "id": "type-4x-scope",
+   "name": "4x Scope",
+   "slot": "optic",
+   "text": "Steadier recoil and about 4x zoom, but slower to aim. Its glint gives you away.",
+   "change": {
+    "accuracy": 6,
+    "mobility": -2,
+    "handling": -4
+   },
+   "traits": [
+    "scope"
+   ]
+  },
+  {
+   "id": "type-rifle-scope",
+   "name": "Rifle Scope",
+   "slot": "optic",
+   "text": "Strong zoom and much steadier recoil, but slow to aim. Its glint gives you away.",
+   "change": {
+    "accuracy": 9,
+    "mobility": -3,
+    "handling": -6
+   },
+   "traits": [
+    "scope"
+   ]
+  },
+  {
+   "id": "type-vertical-comp",
+   "name": "Vertical Comp",
+   "slot": "muzzle",
+   "text": "Less climb. Louder on the radar.",
+   "change": {
+    "accuracy": 6,
+    "handling": -2
+   }
+  },
+  {
+   "id": "type-horizontal-comp",
+   "name": "Horizontal Comp",
+   "slot": "muzzle",
+   "text": "Less drift to the side. Louder on the radar.",
+   "change": {
+    "accuracy": 7,
+    "handling": -2
+   }
+  },
+  {
+   "id": "type-balanced-comp",
+   "name": "Balanced Comp",
+   "slot": "muzzle",
+   "text": "Less recoil in every direction. Louder on the radar.",
+   "change": {
+    "accuracy": 8,
+    "handling": -2
+   }
+  },
+  {
+   "id": "type-light-silencer",
+   "name": "Light Silencer",
+   "slot": "muzzle",
+   "text": "Quiet. Costs a little range.",
+   "change": {
+    "range": -3,
+    "accuracy": 2
+   },
+   "traits": [
+    "suppressor"
+   ]
+  },
+  {
+   "id": "type-tactical-silencer",
+   "name": "Tactical Silencer",
+   "slot": "muzzle",
+   "text": "Quiet and steady, a little slower to aim.",
+   "change": {
+    "accuracy": 3,
+    "handling": -3
+   },
+   "traits": [
+    "suppressor"
+   ]
+  },
+  {
+   "id": "type-heavy-silencer",
+   "name": "Heavy Silencer",
+   "slot": "muzzle",
+   "text": "Quiet and with more range, but slower in everything.",
+   "change": {
+    "range": 10,
+    "accuracy": 5,
+    "mobility": -4,
+    "handling": -5
+   },
+   "traits": [
+    "suppressor"
+   ]
+  },
+  {
+   "id": "type-breacher",
+   "name": "Breacher",
+   "slot": "muzzle",
+   "text": "For melee: more damage and a longer lunge.",
+   "change": {
+    "damage": 6,
+    "range": 2
+   }
+  },
+  {
+   "id": "type-flash-hider",
+   "name": "Flash Hider",
+   "slot": "muzzle",
+   "text": "Hides the muzzle flash.",
+   "change": {
+    "accuracy": 2
+   }
+  },
+  {
+   "id": "type-short-barrel",
+   "name": "Short Barrel",
+   "slot": "barrel",
+   "text": "Fast to aim and to move, less range.",
+   "change": {
+    "range": -8,
+    "accuracy": -1,
+    "mobility": 5,
+    "handling": 4
+   }
+  },
+  {
+   "id": "type-light-barrel",
+   "name": "Light Barrel",
+   "slot": "barrel",
+   "text": "The fastest barrel. Costs control.",
+   "change": {
+    "accuracy": -7,
+    "mobility": 8,
+    "handling": 3
+   }
+  },
+  {
+   "id": "type-long-barrel",
+   "name": "Long Barrel",
+   "slot": "barrel",
+   "text": "More range, slower to aim.",
+   "change": {
+    "range": 12,
+    "accuracy": 2,
+    "mobility": -4,
+    "handling": -5
+   }
+  },
+  {
+   "id": "type-heavy-barrel",
+   "name": "Heavy Barrel",
+   "slot": "barrel",
+   "text": "Much less recoil, slower to aim and to move.",
+   "change": {
+    "range": 3,
+    "accuracy": 9,
+    "mobility": -5,
+    "handling": -5
+   }
+  },
+  {
+   "id": "type-heavy-long-barrel",
+   "name": "Heavy Long Barrel",
+   "slot": "barrel",
+   "text": "More range and less recoil, the slowest barrel.",
+   "change": {
+    "range": 10,
+    "accuracy": 6,
+    "mobility": -6,
+    "handling": -6
+   }
+  },
+  {
+   "id": "type-silenced-barrel",
+   "name": "Silenced Barrel",
+   "slot": "barrel",
+   "text": "Quiet with more range. Leaves the muzzle free.",
+   "change": {
+    "range": 7,
+    "accuracy": 5,
+    "handling": -4
+   },
+   "traits": [
+    "suppressor"
+   ]
+  },
+  {
+   "id": "type-angled-grip",
+   "name": "Angled Grip",
+   "slot": "underbarrel",
+   "text": "Less recoil while aiming, a little slower to aim.",
+   "change": {
+    "accuracy": 7,
+    "handling": -4
+   }
+  },
+  {
+   "id": "type-angled-short-grip",
+   "name": "Angled Short Grip",
+   "slot": "underbarrel",
+   "text": "Steadier while aiming, at no cost to the bars.",
+   "change": {
+    "accuracy": 6
+   }
+  },
+  {
+   "id": "type-vertical-grip",
+   "name": "Vertical Grip",
+   "slot": "underbarrel",
+   "text": "Steadier from the hip.",
+   "change": {
+    "accuracy": 5,
+    "mobility": 3,
+    "handling": -2
+   }
+  },
+  {
+   "id": "type-vertical-short-grip",
+   "name": "Vertical Short Grip",
+   "slot": "underbarrel",
+   "text": "Less sway from the hip, at no cost to the bars.",
+   "change": {
+    "accuracy": 7
+   }
+  },
+  {
+   "id": "type-bipod-grip",
+   "name": "Bipod Grip",
+   "slot": "underbarrel",
+   "text": "Can be mounted on the ground and on edges.",
+   "change": {
+    "accuracy": 6,
+    "mobility": 2,
+    "handling": -3
+   },
+   "traits": [
+    "bipod"
+   ]
+  },
+  {
+   "id": "type-bipod",
+   "name": "Bipod",
+   "slot": "underbarrel",
+   "text": "Can be mounted on the ground and on edges.",
+   "change": {},
+   "traits": [
+    "bipod"
+   ]
+  },
+  {
+   "id": "type-underbarrel-launcher",
+   "name": "Underbarrel Launcher",
+   "slot": "underbarrel",
+   "text": "40mm grenades under the barrel.",
+   "change": {},
+   "traits": [
+    "launcher"
+   ]
+  },
+  {
+   "id": "type-underbarrel-shotgun",
+   "name": "Underbarrel Shotgun",
+   "slot": "underbarrel",
+   "text": "A shotgun under the barrel.",
+   "change": {},
+   "traits": [
+    "launcher"
+   ]
+  },
+  {
+   "id": "type-extended-magazine",
+   "name": "Extended Magazine",
+   "slot": "magazine",
+   "text": "More rounds, a little slower in everything.",
+   "change": {
+    "accuracy": 1,
+    "mobility": -3,
+    "handling": -3
+   },
+   "traits": [
+    "large-magazine"
+   ]
+  },
+  {
+   "id": "type-drum",
+   "name": "Drum",
+   "slot": "magazine",
+   "text": "Many more rounds, slower in everything.",
+   "change": {
+    "accuracy": 1,
+    "mobility": -5,
+    "handling": -4
+   },
+   "traits": [
+    "large-magazine"
+   ]
+  },
+  {
+   "id": "type-tactical-grip",
+   "name": "Tactical Grip",
+   "slot": "rear-grip",
+   "text": "Faster to aim, less control.",
+   "change": {
+    "accuracy": -2,
+    "handling": 3
+   }
+  },
+  {
+   "id": "type-assault-grip",
+   "name": "Assault Grip",
+   "slot": "rear-grip",
+   "text": "Less recoil, slower to aim.",
+   "change": {
+    "accuracy": 5,
+    "handling": -2
+   }
+  },
+  {
+   "id": "type-aim-grip",
+   "name": "Aim Grip",
+   "slot": "rear-grip",
+   "text": "Steadier under fire, at no cost to the bars.",
+   "change": {
+    "accuracy": 4
+   }
+  },
+  {
+   "id": "type-light-stock",
+   "name": "Light Stock",
+   "slot": "stock",
+   "text": "Faster on your feet while aiming, less steady.",
+   "change": {
+    "accuracy": -3,
+    "mobility": 7
+   }
+  },
+  {
+   "id": "type-tactical-stock",
+   "name": "Tactical Stock",
+   "slot": "stock",
+   "text": "Faster to aim, less control.",
+   "change": {
+    "accuracy": -3,
+    "handling": 4
+   }
+  },
+  {
+   "id": "type-heavy-stock",
+   "name": "Heavy Stock",
+   "slot": "stock",
+   "text": "Much steadier while aiming.",
+   "change": {
+    "accuracy": 6,
+    "mobility": -1
+   }
+  },
+  {
+   "id": "type-assault-stock",
+   "name": "Assault Stock",
+   "slot": "stock",
+   "text": "Less recoil, slower to aim.",
+   "change": {
+    "accuracy": 5,
+    "handling": -3
+   }
+  },
+  {
+   "id": "type-bright-ads-laser",
+   "name": "Bright ADS Laser",
+   "slot": "laser",
+   "text": "Faster to aim and to fire after a sprint. Enemies see it while you aim.",
+   "change": {
+    "accuracy": 2,
+    "handling": 5
+   },
+   "traits": [
+    "visible-laser"
+   ]
+  },
+  {
+   "id": "type-dim-ads-laser",
+   "name": "Dim ADS Laser",
+   "slot": "laser",
+   "text": "A little faster to aim, invisible to enemies.",
+   "change": {
+    "handling": 2
+   }
+  },
+  {
+   "id": "type-bright-hip-laser",
+   "name": "Bright Hip Laser",
+   "slot": "laser",
+   "text": "Tighter from the hip and faster after a sprint. Enemies see it.",
+   "change": {
+    "accuracy": 7,
+    "handling": 2
+   },
+   "traits": [
+    "visible-laser"
+   ]
+  },
+  {
+   "id": "type-dim-hip-laser",
+   "name": "Dim Hip Laser",
+   "slot": "laser",
+   "text": "Tighter from the hip, invisible to enemies.",
+   "change": {
+    "accuracy": 4
+   }
+  },
+  {
+   "id": "type-canted-laser",
+   "name": "Canted Laser",
+   "slot": "laser",
+   "text": "Aim with the weapon tilted. Enemies see it.",
+   "change": {
+    "accuracy": -3
+   },
+   "traits": [
+    "visible-laser"
+   ]
+  },
+  {
+   "id": "type-flashlight",
+   "name": "Flashlight",
+   "slot": "laser",
+   "text": "Blinds up close and shows where you are.",
+   "change": {
+    "accuracy": 6,
+    "mobility": 2
+   },
+   "traits": [
+    "visible-laser"
+   ]
+  },
+  {
+   "id": "type-armor-piercing",
+   "name": "Armor Piercing",
+   "slot": "ammunition",
+   "text": "More damage through cover.",
+   "change": {
+    "damage": 5
+   }
+  },
+  {
+   "id": "type-frangible",
+   "name": "Frangible",
+   "slot": "ammunition",
+   "text": "Hindering rounds, as the game calls them. Less damage.",
+   "change": {
+    "damage": -3
+   }
+  },
+  {
+   "id": "type-hollow-point",
+   "name": "Hollow Point",
+   "slot": "ammunition",
+   "text": "Wounding rounds, as the game calls them.",
+   "change": {}
+  },
+  {
+   "id": "type-high-velocity",
+   "name": "High Velocity",
+   "slot": "ammunition",
+   "text": "Bullets fly faster.",
+   "change": {
+    "range": 6
+   }
+  },
+  {
+   "id": "type-overpressured",
+   "name": "Overpressured",
+   "slot": "ammunition",
+   "text": "Enemies flinch more.",
+   "change": {
+    "damage": 2
+   }
+  }
+ ],
+ "measuredOn": "han-86",
+ "standing": "one-source",
+ "checked": "2026-12-23",
+ "sources": [
+  {
+   "url": "https://github.com/toryuengine/mw4-data-analysis",
+   "date": "2026-11-14"
+  },
+  {
+   "url": "https://codcentral.net/mw4-weapons/han-86/",
+   "date": "2026-12-19"
+  }
+ ]
+}
