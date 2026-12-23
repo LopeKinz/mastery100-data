@@ -14,6 +14,7 @@
    "harmonic": {
     "kind": "double-kill",
     "amount": 25,
+    "each": 2,
     "text": "Get 25 double kills"
    },
    "standing": "official",

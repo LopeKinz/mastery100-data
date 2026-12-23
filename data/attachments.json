@@ -2392,6 +2392,9 @@
    "name": "30 Round Belt",
    "slot": "magazine",
    "type": "Small Magazine",
+   "traits": [
+    "small-magazine"
+   ],
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -3466,6 +3469,9 @@
    "name": "20 Round Mag",
    "slot": "magazine",
    "type": "Small Magazine",
+   "traits": [
+    "small-magazine"
+   ],
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -5387,6 +5393,9 @@
    "name": "75 Round Box Mag",
    "slot": "magazine",
    "type": "Small Magazine",
+   "traits": [
+    "small-magazine"
+   ],
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -7635,6 +7644,9 @@
    "name": "6 Round Mag",
    "slot": "magazine",
    "type": "Small Magazine",
+   "traits": [
+    "small-magazine"
+   ],
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -8732,6 +8744,9 @@
    "name": "10 Round Mag",
    "slot": "magazine",
    "type": "Small Magazine",
+   "traits": [
+    "small-magazine"
+   ],
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -10302,6 +10317,9 @@
    "name": "6 Round Mag",
    "slot": "magazine",
    "type": "Small Magazine",
+   "traits": [
+    "small-magazine"
+   ],
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -11008,6 +11026,9 @@
    "name": "35 Round Mag",
    "slot": "magazine",
    "type": "Small Magazine",
+   "traits": [
+    "small-magazine"
+   ],
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -11024,6 +11045,9 @@
    "name": "53 Round Mag",
    "slot": "magazine",
    "type": "Small Magazine",
+   "traits": [
+    "small-magazine"
+   ],
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -12093,6 +12117,9 @@
    "name": "5 Round Mag",
    "slot": "magazine",
    "type": "Small Magazine",
+   "traits": [
+    "small-magazine"
+   ],
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -12534,6 +12561,9 @@
    "name": "30 Round Mag",
    "slot": "magazine",
    "type": "Small Magazine",
+   "traits": [
+    "small-magazine"
+   ],
    "pros": [],
    "cons": [],
    "standing": "one-source",

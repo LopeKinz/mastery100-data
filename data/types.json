@@ -668,7 +668,10 @@
    "change": {
     "mobility": 3,
     "handling": 5
-   }
+   },
+   "traits": [
+    "small-magazine"
+   ]
   },
   {
    "id": "type-choke",

@@ -10,11 +10,6 @@
    "kind": "feature"
   },
   {
-   "level": 5,
-   "name": "VEL 46",
-   "kind": "weapon"
-  },
-  {
    "level": 6,
    "name": "Bomb Glider",
    "kind": "killstreak"
@@ -81,6 +76,11 @@
   },
   {
    "level": 13,
+   "name": "VEL 46",
+   "kind": "weapon"
+  },
+  {
+   "level": 13,
    "name": "Proximity Mine",
    "kind": "equipment"
   },
@@ -115,11 +115,6 @@
    "kind": "equipment"
   },
   {
-   "level": 18,
-   "name": "WZ.55 Striga",
-   "kind": "weapon"
-  },
-  {
    "level": 19,
    "name": "Seeker Drone",
    "kind": "field upgrade"
@@ -133,6 +128,11 @@
    "level": 20,
    "name": "Crossfire",
    "kind": "killstreak"
+  },
+  {
+   "level": 21,
+   "name": "WZ.55 Striga",
+   "kind": "weapon"
   },
   {
    "level": 21,
@@ -408,6 +408,10 @@
      "date": "2026-11-13"
     }
    ]
+  },
+  "unlocks": {
+   "standing": "official",
+   "note": "For VEL 46 and WZ.55 Striga Activision's post names two levels each, 5 and 13, 18 and 21. The higher one is shown."
   }
  }
 }

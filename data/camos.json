@@ -431,6 +431,40 @@
      "date": "2026-10-19"
     }
    ]
+  },
+  {
+   "id": "deepfield",
+   "name": "Deepfield",
+   "group": "prestige",
+   "tint": "#D2502A",
+   "text": "Hidden. Reach Weapon Prestige Master level 250 on 33 weapons.",
+   "standing": "one-source",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://github.com/DannyRyman19/CamoTracker",
+     "date": "2026-12-05"
+    }
+   ]
+  },
+  {
+   "id": "flashpoint",
+   "name": "Flashpoint",
+   "group": "hidden",
+   "tint": "#8E919C",
+   "text": "Hidden. Finish all nine mastery camos, three each in Multiplayer, DMZ and Warzone.",
+   "standing": "two-sources",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://github.com/DannyRyman19/CamoTracker",
+     "date": "2026-12-05"
+    }
+   ]
   }
  ]
 }

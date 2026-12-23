@@ -92,7 +92,7 @@ STANDING = {"official", "in-game", "two-sources", "one-source", "conflict"}
 NEEDS = {"official": 1, "in-game": 0, "two-sources": 2, "one-source": 1, "conflict": 2}
 SLOTS = {"optic", "muzzle", "barrel", "underbarrel", "magazine", "rear-grip", "comb", "stock", "laser", "ammunition", "bolt", "guard", "trigger-action", "cylinder", "fire-mods"}
 # What a wish can ask for by name ("with a suppressor", "no visible laser").
-TRAITS = {"suppressor", "scope", "thermal", "bipod", "launcher", "underbarrel-shotgun", "visible-laser", "large-magazine", "akimbo", "no-stock"}
+TRAITS = {"suppressor", "scope", "thermal", "bipod", "launcher", "underbarrel-shotgun", "visible-laser", "large-magazine", "small-magazine", "akimbo", "no-stock"}
 
 
 def is_type(v, kind):
@@ -222,6 +222,10 @@ kind_ids = {k["id"] for k in files["tasks.json"]["kinds"]}
 def task(t, where):
     if not t: return
     if (t.get("amount") is not None and t["amount"] < 1) or (t.get("each") is not None and t["each"] < 1): err(f"{where}: amount and each start at 1")
+    # The app compares tasks by the kills they need: ten double kills are twenty.
+    several = re.match(r"Get (\d+) kills .+, \d+ times$", t["text"])
+    each = 2 if t.get("kind") == "double-kill" else int(several[1]) if several else None
+    if each and t.get("each") != each: err(f"{where}: '{t['text']}' needs each {each}")
     # A new kind of task must not stop new data: the app shows its text.
     if t.get("kind") and t["kind"] not in kind_ids: warn(f"{where}: tasks.json does not explain '{t['kind']}'")
     if t.get("bug"): link(t["bug"]["url"], f"{where}.bug", LINKED); day(t["bug"]["since"], f"{where}.bug")
@@ -407,6 +411,9 @@ for s in (files.get("cards.json") or {"sets": []})["sets"]:
         if c.get("tiers") and c["tiers"] != sorted(set(c["tiers"])): err(f"{w}:{c['name']}: tiers must rise")
 for name in ("operators.json", "reticles.json", "levels.json"):
     if name in files: fact(files[name], name)
+opens = {x["name"]: x["unlockLevel"] for x in weapons.values() if x.get("unlockLevel")}
+for u in (files.get("levels.json") or {"unlocks": []})["unlocks"]:
+    if opens.get(u["name"], u["level"]) != u["level"]: err(f"levels.json: {u['name']} at level {u['level']}, but the weapon itself says {opens[u['name']]}")
 for o in (files.get("operators.json") or {"operators": []})["operators"]:
     unique(f"operator-{o['id']}", "operators.json"); known(o["way"], {"free", "multiplayer", "campaign", "dmz", "paid", "level"}, f"operators.json:{o['id']}.way"); task(o.get("task"), f"operators.json:{o['id']}")
 for g in (files.get("reticles.json") or {"groups": []})["groups"]: unique(f"reticles-{g['id']}", "reticles.json")

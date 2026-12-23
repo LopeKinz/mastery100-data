@@ -345,6 +345,7 @@
      "task": {
       "kind": "double-kill",
       "amount": 10,
+      "each": 2,
       "text": "Get 10 double kills"
      },
      "standing": "two-sources",

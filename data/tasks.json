@@ -332,16 +332,16 @@
    ],
    "modes": [
     {
-     "mode": "combat-outpost",
-     "text": "Long lines of sight. A sniper can hit from where nobody aims back."
+     "mode": "any",
+     "text": "In Hardcore a hit mostly kills you anyway, so nearly every short streak is free of damage."
     },
     {
      "mode": "domination",
      "text": "Fire a launcher at the flag from cover. Often two enemies stand on it."
     },
     {
-     "mode": "any",
-     "text": "In Hardcore a hit mostly kills you anyway, so nearly every short streak is free of damage."
+     "mode": "combat-outpost",
+     "text": "Long lines of sight. A sniper can hit from where nobody aims back."
     }
    ],
    "tips": [
@@ -480,7 +480,7 @@
    ],
    "tips": [
     "Aim at the chest or the head, not at arms and legs.",
-    "Stay inside the distance of full damage. The page of the weapon shows it.",
+    "Stay inside the distance of full damage, if the page of the weapon lists it.",
     "Outside Hardcore the MAR-9 needs at least two hits to the body. Take it to Hardcore for this."
    ],
    "standing": "official",
@@ -772,12 +772,12 @@
    "not": [],
    "modes": [
     {
-     "mode": "combat-outpost",
-     "text": "Ground War has the longest sightlines. The best place for sniper rifles."
-    },
-    {
      "mode": "frontline",
      "text": "Both teams start from their own base, so one long lane keeps bringing new targets."
+    },
+    {
+     "mode": "combat-outpost",
+     "text": "Ground War has the longest sightlines. The best place for sniper rifles."
     },
     {
      "mode": "any",

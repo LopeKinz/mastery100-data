@@ -884,13 +884,7 @@
    "name": "Shipment",
    "kind": "small",
    "added": "2026-10-27",
-   "hardpoint": [
-    "Center",
-    "Port Corner",
-    "Back Wall",
-    "Port Spawn",
-    "Car Hill"
-   ],
+   "hardpoint": [],
    "usable": [],
    "standing": "official",
    "checked": "2026-12-22",
@@ -899,19 +893,7 @@
      "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-maps-modes",
      "date": "2026-10-21"
     }
-   ],
-   "values": {
-    "hardpoint": {
-     "standing": "one-source",
-     "note": "Order not confirmed.",
-     "sources": [
-      {
-       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
-       "date": "2026-12-22"
-      }
-     ]
-    }
-   }
+   ]
   },
   {
    "id": "backstab",
@@ -995,13 +977,7 @@
    "kind": "6v6",
    "added": "2026-11-06",
    "page": "https://www.callofduty.com/guides/modernwarfare4/multiplayer-maps/s1/shoothouse",
-   "hardpoint": [
-    "Center",
-    "Shanty Town",
-    "Containers",
-    "Junkyard",
-    "Truck"
-   ],
+   "hardpoint": [],
    "usable": [],
    "standing": "official",
    "checked": "2026-12-22",
@@ -1010,19 +986,7 @@
      "url": "https://store.steampowered.com/news/externalpost/steam_community_announcements/1847920302231964",
      "date": "2026-10-28"
     }
-   ],
-   "values": {
-    "hardpoint": {
-     "standing": "one-source",
-     "note": "Order not confirmed.",
-     "sources": [
-      {
-       "url": "https://gamesatlas.com/articles/all-hardpoint-rotations-in-mw4-maps-2026",
-       "date": "2026-12-22"
-      }
-     ]
-    }
-   }
+   ]
   },
   {
    "id": "ministry",

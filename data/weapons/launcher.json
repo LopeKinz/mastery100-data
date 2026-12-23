@@ -64,6 +64,7 @@
      "task": {
       "kind": "double-kill",
       "amount": 5,
+      "each": 2,
       "text": "Get 5 double kills"
      },
      "standing": "two-sources",
@@ -335,6 +336,7 @@
      "task": {
       "kind": "double-kill",
       "amount": 5,
+      "each": 2,
       "text": "Get 5 double kills"
      },
      "standing": "two-sources",

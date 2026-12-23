@@ -330,6 +330,7 @@
      "task": {
       "kind": "double-kill",
       "amount": 20,
+      "each": 2,
       "text": "Get 20 double kills"
      },
      "standing": "two-sources",
@@ -530,7 +531,7 @@
     {
      "id": "fractal-snow",
      "name": "Fractal Snow",
-     "level": 47,
+     "level": 48,
      "task": {
       "kind": "without-reloading",
       "amount": 10,
@@ -538,7 +539,7 @@
       "text": "Get 2 kills without reloading, 10 times"
      },
      "standing": "one-source",
-     "note": "Another tracker says level 48.",
+     "note": "One tracker says level 47, another 48. The higher one is shown.",
      "sources": [
       {
        "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",

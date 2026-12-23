@@ -112,6 +112,7 @@
      "task": {
       "kind": "double-kill",
       "amount": 10,
+      "each": 2,
       "text": "Get 10 double kills"
      },
      "standing": "two-sources",
@@ -211,7 +212,7 @@
    "id": "vel-46",
    "name": "VEL 46",
    "season": 0,
-   "unlockLevel": 5,
+   "unlockLevel": 13,
    "maxLevel": 60,
    "rounds": 40,
    "reserve": 120,
@@ -407,7 +408,7 @@
     },
     "unlockLevel": {
      "standing": "official",
-     "note": "From the table in Activision's post. The text about the weapon in the same post says 13."
+     "note": "From the text about the weapon in Activision's post. The table in the same post says 5. The higher one is shown."
     }
    },
    "stats": {
@@ -422,7 +423,7 @@
    "id": "wz-55-striga",
    "name": "WZ.55 Striga",
    "season": 0,
-   "unlockLevel": 18,
+   "unlockLevel": 21,
    "maxLevel": 60,
    "rounds": 25,
    "reserve": 75,
@@ -641,7 +642,7 @@
     },
     "unlockLevel": {
      "standing": "official",
-     "note": "From the table in Activision's post. The text about the weapon in the same post says 21."
+     "note": "From the text about the weapon in Activision's post. The table in the same post says 18. The higher one is shown."
     }
    },
    "stats": {
@@ -742,6 +743,7 @@
      "task": {
       "kind": "double-kill",
       "amount": 10,
+      "each": 2,
       "text": "Get 10 double kills"
      },
      "standing": "two-sources",
@@ -864,7 +866,7 @@
     },
     "unlockLevel": {
      "standing": "official",
-     "note": "From the table in Activision's post. The text about the weapon in the same post says 27."
+     "note": "From the table in Activision's post. The text about the weapon in the same post says 27. The higher one is shown."
     }
    },
    "stats": {
@@ -1106,7 +1108,7 @@
     },
     "unlockLevel": {
      "standing": "official",
-     "note": "From the table in Activision's post. The text about the weapon in the same post says 34."
+     "note": "From the table in Activision's post. The text about the weapon in the same post says 34. The higher one is shown."
     }
    },
    "stats": {
