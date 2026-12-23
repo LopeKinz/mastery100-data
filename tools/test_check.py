@@ -54,6 +54,7 @@ MISTAKES = [
     ("camos.json", lambda d: d["stages"].pop(8), "the app needs 'gold'"),
     ("cards.json", lambda d: first(d)["cards"][0].update(tiers=[20, 60, 50, 300]), "tiers must rise"),
     ("tasks.json", lambda d: d["kinds"][0].update(tips=["Siehe https://example.com"]), "leftover"),
+    ("tasks.json", lambda d: by_id(d["kinds"], "longshot").update(classes=["sniper"]), "tasks.json says that 'ar' cannot do 'longshot'"),
     ("weapons/launcher.json", lambda d: weapon("pila")(d).update(maxLevel=0), "the highest level is at least 1"),
     ("weapons/ar.json", lambda d: weapon("m4")(d).update(stats={"damage": 26, "range": 45}), "all five bars or none"),
     ("weapons/ar.json", lambda d: weapon("han-86")(d)["special"][0].update(id="gold"), "belongs to a camo that all weapons share"),

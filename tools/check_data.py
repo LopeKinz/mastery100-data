@@ -48,7 +48,7 @@ SCHEMA = {
     "Stage": FACT + "id:str name:str group:str tint:str task:Task? text:str? picture:Picture?",
     "Camos": "stages:Stage*",
     "Hint": "mode:str text:str",
-    "Kind": FACT + "id:str name:str counts:str* not:str* modes:Hint* tips:str* equip:str?",
+    "Kind": FACT + "id:str name:str classes:str*? counts:str* not:str* modes:Hint* tips:str* equip:str?",
     "Kinds": "kinds:Kind*",
     "Attachment": FACT + "id:str name:str slot:str type:str? traits:str*? blocks:str*? needs:str*? how:str? text:str? pros:str* cons:str* picture:Picture?",
     "Attachments": "attachments:Attachment*",
@@ -216,18 +216,21 @@ def tint(c, where):
     if c and not re.fullmatch(r"#[0-9A-F]{6}", c): err(f"{where}: colour must look like #1C4DB8")
 
 
-kind_ids = {k["id"] for k in files["tasks.json"]["kinds"]}
+kinds = {k["id"]: k for k in files["tasks.json"]["kinds"]}
 
 
-def task(t, where):
+def task(t, where, group=None):
     if not t: return
+    # `classes` says which weapons can do it at all. The app promises a daily challenge only with those.
+    can = kinds.get(t.get("kind"), {}).get("classes")
+    if group and can and group not in can: err(f"{where}: tasks.json says that '{group}' cannot do '{t['kind']}'")
     if (t.get("amount") is not None and t["amount"] < 1) or (t.get("each") is not None and t["each"] < 1): err(f"{where}: amount and each start at 1")
     # The app compares tasks by the kills they need: ten double kills are twenty.
     several = re.match(r"Get (\d+) kills .+, \d+ times$", t["text"])
     each = 2 if t.get("kind") == "double-kill" else int(several[1]) if several else None
     if each and t.get("each") != each: err(f"{where}: '{t['text']}' needs each {each}")
     # A new kind of task must not stop new data: the app shows its text.
-    if t.get("kind") and t["kind"] not in kind_ids: warn(f"{where}: tasks.json does not explain '{t['kind']}'")
+    if t.get("kind") and t["kind"] not in kinds: warn(f"{where}: tasks.json does not explain '{t['kind']}'")
     if t.get("bug"): link(t["bug"]["url"], f"{where}.bug", LINKED); day(t["bug"]["since"], f"{where}.bug")
 
 
@@ -235,7 +238,7 @@ def task(t, where):
 classes = {c["id"]: c for c in files["classes.json"]["classes"]}
 for c in classes.values():
     w = f"classes.json:{c['id']}"
-    unique(f"class-{c['id']}", w); fact(c, w); task(c["platinum"], w); task(c["harmonic"], w)
+    unique(f"class-{c['id']}", w); fact(c, w); task(c["platinum"], w, c["id"]); task(c["harmonic"], w, c["id"])
 stages = files["camos.json"]["stages"]
 for s in stages:
     w = f"camos.json:{s['id']}"
@@ -249,7 +252,8 @@ for need in [f"military-{n}" for n in range(1, 9)] + ["gold", "platinum", "harmo
 weapons = {}
 for f, d in files.items():
     if not f.startswith("weapons/"): continue
-    known(d["class"], classes, f)
+    group = d["class"]
+    known(group, classes, f)
     if f != f"weapons/{d['class']}.json": err(f"{f}: file name and class differ")
     for x in d["weapons"]:
         w = f"{f}:{x['id']}"
@@ -268,7 +272,7 @@ for f, d in files.items():
         if len(x["special"]) != 3: err(f"{w}: expected 3 special camos, got {len(x['special'])}")
         for s in x["special"]:
             v = f"{w}.{s['id']}"
-            unique(f"{x['id']}.{s['id']}", v); standing(s, v, x["sources"]); task(s["task"], v); tint(s.get("tint"), v); picture(s.get("picture"), v)
+            unique(f"{x['id']}.{s['id']}", v); standing(s, v, x["sources"]); task(s["task"], v, group); tint(s.get("tint"), v); picture(s.get("picture"), v)
             if s["id"] in order: err(f"{v}: this id belongs to a camo that all weapons share")
             if s.get("level") is not None and not 1 <= s["level"] <= x["maxLevel"]: err(f"{v}: level {s['level']} lies above the highest level {x['maxLevel']}")
         # True for all 37 weapons so far. A lower number is usually what one player still had to unlock, not a level.
@@ -352,6 +356,7 @@ for k in files["tasks.json"]["kinds"]:
     w = f"tasks.json:{k['id']}"
     unique(f"kind-{k['id']}", w); fact(k, w)
     for h in k["modes"]: known(h["mode"], modes | {"any"}, f"{w}.modes")
+    for c in k.get("classes") or []: known(c, classes, f"{w}.classes")
 for m in (files.get("modes.json") or {"modes": []})["modes"]: unique(f"mode-{m['id']}", "modes.json"); fact(m, f"modes.json:{m['id']}"); day(m["added"], f"modes.json:{m['id']}")
 bombs = collections.defaultdict(list)
 for m in (files.get("maps.json") or {"maps": []})["maps"]:
@@ -390,7 +395,7 @@ standing(playlists, "playlists.json")
 map_ids = {m["id"] for m in (files.get("maps.json") or {"maps": []})["maps"]}
 for p in playlists["playlists"]:
     for m in p["maps"]: known(m, map_ids, f"playlists.json:{p['name']}.maps")
-    for k in p["good"]: known(k, kind_ids | {"any"}, f"playlists.json:{p['name']}.good")
+    for k in p["good"]: known(k, set(kinds) | {"any"}, f"playlists.json:{p['name']}.good")
 for p in files["patches.json"]["patches"]:
     w = f"patches.json:{p['date']}"
     day(p["date"], w); link(p["url"], w, LINKED)

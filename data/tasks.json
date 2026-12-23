@@ -77,6 +77,15 @@
   {
    "id": "headshot",
    "name": "Headshot",
+   "classes": [
+    "ar",
+    "smg",
+    "shotgun",
+    "lmg",
+    "marksman",
+    "sniper",
+    "pistol"
+   ],
    "counts": [
     "Kills of players with a hit to the head."
    ],
@@ -172,6 +181,15 @@
   {
    "id": "hipfire",
    "name": "Hipfire",
+   "classes": [
+    "ar",
+    "smg",
+    "shotgun",
+    "lmg",
+    "marksman",
+    "sniper",
+    "pistol"
+   ],
    "counts": [
     "Kills while you fire from the hip, without aiming down sights."
    ],
@@ -231,6 +249,16 @@
   {
    "id": "without-reloading",
    "name": "Without reloading",
+   "classes": [
+    "ar",
+    "smg",
+    "shotgun",
+    "lmg",
+    "marksman",
+    "sniper",
+    "pistol",
+    "launcher"
+   ],
    "counts": [
     "All kills of a set without a reload in between. The task names no time limit."
    ],
@@ -380,6 +408,11 @@
   {
    "id": "without-releasing",
    "name": "Trigger held",
+   "classes": [
+    "ar",
+    "smg",
+    "lmg"
+   ],
    "counts": [
     "The trigger stays down from the first kill of a set to the last."
    ],
@@ -419,6 +452,16 @@
   {
    "id": "prone",
    "name": "Prone",
+   "classes": [
+    "ar",
+    "smg",
+    "shotgun",
+    "lmg",
+    "marksman",
+    "sniper",
+    "pistol",
+    "launcher"
+   ],
    "counts": [
     "Kills of players while you lie flat on the ground."
    ],
@@ -460,6 +503,16 @@
   {
    "id": "one-shot",
    "name": "One shot",
+   "classes": [
+    "ar",
+    "smg",
+    "shotgun",
+    "lmg",
+    "marksman",
+    "sniper",
+    "pistol",
+    "launcher"
+   ],
    "counts": [
     "One hit has to kill. It need not be the head."
    ],
@@ -601,6 +654,15 @@
   {
    "id": "mounted",
    "name": "Mounted",
+   "classes": [
+    "ar",
+    "smg",
+    "shotgun",
+    "lmg",
+    "marksman",
+    "sniper",
+    "pistol"
+   ],
    "counts": [
     "A wall is enough: low walls, ledges and corners all work, without any attachment.",
     "With a bipod you can also mount while you lie on the ground.",
@@ -725,6 +787,16 @@
   {
    "id": "point-blank",
    "name": "Point blank",
+   "classes": [
+    "ar",
+    "smg",
+    "shotgun",
+    "lmg",
+    "marksman",
+    "sniper",
+    "pistol",
+    "melee"
+   ],
    "counts": [
     "Kills from very close. There is a limit, but the game names no number.",
     "Infinity Ward raised the limit on 28 October."
@@ -765,6 +837,16 @@
   {
    "id": "longshot",
    "name": "Longshot",
+   "classes": [
+    "ar",
+    "smg",
+    "shotgun",
+    "lmg",
+    "marksman",
+    "sniper",
+    "pistol",
+    "launcher"
+   ],
    "counts": [
     "Kills from far enough away. How far depends on the class: farthest with sniper rifles, nearest with shotguns.",
     "Infinity Ward shortened the distance on 28 October. The game names no number."
@@ -825,6 +907,16 @@
   {
    "id": "ads",
    "name": "Aiming down sights",
+   "classes": [
+    "ar",
+    "smg",
+    "shotgun",
+    "lmg",
+    "marksman",
+    "sniper",
+    "pistol",
+    "launcher"
+   ],
    "counts": [
     "Every kill while you aim down sights."
    ],
@@ -1001,6 +1093,10 @@
   {
    "id": "quickscope",
    "name": "Quickscope",
+   "classes": [
+    "marksman",
+    "sniper"
+   ],
    "counts": [
     "You raise the scope and fire right away, in one go."
    ],
@@ -1052,6 +1148,15 @@
   {
    "id": "focused",
    "name": "Focused",
+   "classes": [
+    "ar",
+    "smg",
+    "shotgun",
+    "lmg",
+    "marksman",
+    "sniper",
+    "pistol"
+   ],
    "counts": [
     "Kills while you aim and use Focus, which steadies the weapon like holding your breath."
    ],
@@ -1102,6 +1207,9 @@
   {
    "id": "akimbo",
    "name": "Akimbo",
+   "classes": [
+    "pistol"
+   ],
    "counts": [
     "Kills with the SANG 9mm while the Akimbo grip is on it."
    ],
@@ -1140,6 +1248,9 @@
   {
    "id": "ledge",
    "name": "Hanging on a ledge",
+   "classes": [
+    "pistol"
+   ],
    "counts": [
     "Kills of players while you hang from a ledge."
    ],
@@ -1192,6 +1303,9 @@
   {
    "id": "direct-hit",
    "name": "Direct hit",
+   "classes": [
+    "launcher"
+   ],
    "counts": [
     "The missile or grenade itself hits the player and kills."
    ],
@@ -1309,6 +1423,9 @@
   {
    "id": "heavy-finisher",
    "name": "Heavy melee finisher",
+   "classes": [
+    "melee"
+   ],
    "counts": [],
    "not": [],
    "modes": [
