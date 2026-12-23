@@ -2,7 +2,7 @@
  "weapon": "50-gs",
  "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others.",
  "sources": [
   {
    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/50-gs/stats",
@@ -29,15 +29,24 @@
     "accuracy": 6,
     "mobility": -2,
     "handling": -4
-   }
+   },
+   "needs": [
+    "tt-iron-guard-kit"
+   ]
   },
   {
    "id": "bruen-thrm-60-optic",
-   "change": {}
+   "change": {},
+   "needs": [
+    "tt-iron-guard-kit"
+   ]
   },
   {
    "id": "kv-corsac-holo",
-   "change": {}
+   "change": {},
+   "needs": [
+    "tt-iron-guard-kit"
+   ]
   },
   {
    "id": "gl-k230",
@@ -45,7 +54,10 @@
     "accuracy": 6,
     "mobility": -2,
     "handling": -4
-   }
+   },
+   "needs": [
+    "tt-iron-guard-kit"
+   ]
   },
   {
    "id": "bruen-field-op"
@@ -56,15 +68,24 @@
     "accuracy": 6,
     "mobility": -3,
     "handling": -6
-   }
+   },
+   "needs": [
+    "tt-iron-guard-kit"
+   ]
   },
   {
    "id": "sz-helios-holo",
-   "change": {}
+   "change": {},
+   "needs": [
+    "tt-iron-guard-kit"
+   ]
   },
   {
    "id": "sz-lonewolf-holo",
-   "change": {}
+   "change": {},
+   "needs": [
+    "tt-iron-guard-kit"
+   ]
   },
   {
    "id": "z-dot-9",
@@ -78,23 +99,38 @@
   },
   {
    "id": "sz-echelon-holo",
-   "change": {}
+   "change": {},
+   "needs": [
+    "tt-iron-guard-kit"
+   ]
   },
   {
    "id": "sz-micro-d-3",
-   "change": {}
+   "change": {},
+   "needs": [
+    "tt-iron-guard-kit"
+   ]
   },
   {
    "id": "sz-sre-7",
-   "change": {}
+   "change": {},
+   "needs": [
+    "tt-iron-guard-kit"
+   ]
   },
   {
    "id": "vlk-trimmer",
-   "change": {}
+   "change": {},
+   "needs": [
+    "tt-iron-guard-kit"
+   ]
   },
   {
    "id": "fjx-708-pro",
-   "change": {}
+   "change": {},
+   "needs": [
+    "tt-iron-guard-kit"
+   ]
   },
   {
    "id": "zlr-igni-p5",
@@ -108,8 +144,8 @@
    "id": "bruen-retort-50",
    "level": 16,
    "change": {
-    "accuracy": 2,
-    "handling": -4
+    "accuracy": 3,
+    "handling": -3
    }
   },
   {
@@ -117,17 +153,16 @@
    "level": 26,
    "change": {
     "range": 10,
-    "accuracy": 4,
+    "accuracy": 5,
     "mobility": -4,
-    "handling": -6
+    "handling": -5
    }
   },
   {
    "id": "lm-tenderizer",
    "level": 11,
    "change": {
-    "damage": 6,
-    "range": 2
+    "damage": 6
    }
   },
   {
@@ -135,7 +170,7 @@
    "level": 2,
    "change": {
     "range": -3,
-    "accuracy": 1
+    "accuracy": 2
    }
   },
   {
@@ -150,7 +185,7 @@
    "id": "xrk-portmaster-v2",
    "level": 19,
    "change": {
-    "accuracy": 7,
+    "accuracy": 8,
     "handling": -2
    }
   },
@@ -158,7 +193,7 @@
    "id": "pcr90-flash-hider",
    "level": 35,
    "change": {
-    "accuracy": 3
+    "accuracy": 2
    }
   },
   {
@@ -167,8 +202,8 @@
    "change": {
     "range": -8,
     "accuracy": -1,
-    "mobility": 5,
-    "handling": 7
+    "mobility": 6,
+    "handling": 5
    }
   },
   {
@@ -177,18 +212,18 @@
    "change": {
     "range": 13,
     "accuracy": 2,
-    "mobility": -3,
-    "handling": -8
+    "mobility": -4,
+    "handling": -6
    }
   },
   {
    "id": "matuzek-monarch",
    "level": 23,
    "change": {
-    "range": 9,
+    "range": 10,
     "accuracy": 7,
     "mobility": -6,
-    "handling": -8
+    "handling": -5
    }
   },
   {
@@ -211,22 +246,27 @@
    "level": 10,
    "change": {
     "mobility": -3,
-    "handling": -4
-   }
+    "handling": -2
+   },
+   "rounds": 14,
+   "reserve": 56
   },
   {
    "id": "25-round-drum-mag",
    "level": 29,
    "change": {
+    "accuracy": 1,
     "mobility": -5,
-    "handling": -7
-   }
+    "handling": -5
+   },
+   "rounds": 25,
+   "reserve": 75
   },
   {
    "id": "tt-bulkkot-grip",
    "level": 31,
    "change": {
-    "accuracy": -3,
+    "accuracy": -2,
     "handling": 2
    }
   },
@@ -241,8 +281,8 @@
    "id": "bruen-operator-50-grip",
    "level": 4,
    "change": {
-    "accuracy": 4,
-    "handling": -4
+    "accuracy": 5,
+    "handling": -3
    }
   },
   {
@@ -253,13 +293,13 @@
    "level": 22,
    "change": {
     "accuracy": 2,
-    "handling": 6
+    "handling": 4
    }
   },
   {
    "id": "fss-phosphor-40",
    "change": {
-    "accuracy": 5
+    "accuracy": 4
    }
   },
   {
@@ -272,14 +312,14 @@
   {
    "id": "gw-700-v",
    "change": {
-    "handling": 3
+    "handling": 2
    }
   },
   {
    "id": "xt-100",
    "level": 15,
    "change": {
-    "accuracy": 5,
+    "accuracy": 6,
     "mobility": 2
    }
   },
@@ -287,7 +327,7 @@
    "id": "50-pistol-armor-piercing",
    "level": 17,
    "change": {
-    "damage": 4
+    "damage": 5
    }
   },
   {
@@ -306,7 +346,7 @@
    "id": "50-pistol-frangible",
    "level": 14,
    "change": {
-    "damage": -2
+    "damage": -3
    }
   },
   {
@@ -318,18 +358,21 @@
   },
   {
    "id": "corio-lightning-n6",
-   "level": 32
+   "level": 32,
+   "fireRate": 207
   },
   {
    "id": "rcn-7x-light",
-   "level": 28
+   "level": 28,
+   "fireRate": 188
   },
   {
    "id": "schlager-gs-match",
    "level": 6,
    "change": {
-    "handling": 3
-   }
+    "handling": 2
+   },
+   "fireRate": 160
   }
  ]
 }

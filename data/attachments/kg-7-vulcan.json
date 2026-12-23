@@ -2,7 +2,7 @@
  "weapon": "kg-7-vulcan",
  "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others.",
  "sources": [
   {
    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/kg-7-vulcan/stats",
@@ -26,7 +26,7 @@
    "id": "gw-lowe-55",
    "level": 12,
    "change": {
-    "accuracy": -9,
+    "accuracy": -8,
     "handling": 1
    }
   },
@@ -34,7 +34,7 @@
    "id": "corio-d51-scope",
    "level": 24,
    "change": {
-    "accuracy": -9,
+    "accuracy": -8,
     "handling": 1
    }
   },
@@ -65,14 +65,14 @@
    "id": "luca-stormwatch",
    "level": 46,
    "change": {
-    "accuracy": -9,
+    "accuracy": -8,
     "handling": 1
    }
   },
   {
    "id": "schlager-indigo-rf",
    "change": {
-    "accuracy": -9,
+    "accuracy": -8,
     "handling": 1
    }
   },
@@ -85,15 +85,15 @@
    "id": "hanbit-3080-fireline",
    "level": 14,
    "change": {
-    "handling": 3
+    "handling": 7
    }
   },
   {
    "id": "corvus-avis-0",
    "level": 62,
    "change": {
-    "accuracy": -9,
-    "handling": 3
+    "accuracy": -8,
+    "handling": 7
    }
   },
   {
@@ -197,45 +197,44 @@
    "id": "gauge-12-mono",
    "change": {
     "range": 10,
-    "accuracy": 2,
+    "accuracy": 5,
     "mobility": -4,
-    "handling": -3
+    "handling": -5
    }
   },
   {
    "id": "770-underbite",
    "level": 18,
    "change": {
-    "damage": 6,
-    "range": 2
+    "damage": 6
    }
   },
   {
    "id": "usenko-308-1l",
    "change": {
-    "accuracy": 3
+    "accuracy": 2
    }
   },
   {
    "id": "ds-rkt-90",
    "level": 4,
    "change": {
-    "accuracy": 1,
+    "accuracy": 3,
     "handling": -3
    }
   },
   {
    "id": "field-tac-1-4-comp",
    "change": {
-    "accuracy": 5,
+    "accuracy": 8,
     "handling": -2
    }
   },
   {
    "id": "ivanov-qr600",
    "change": {
-    "range": -4,
-    "accuracy": -5
+    "range": -3,
+    "accuracy": 2
    }
   },
   {
@@ -249,48 +248,48 @@
    "id": "tt-solgae-f7",
    "level": 38,
    "change": {
-    "range": 10,
-    "accuracy": 4,
-    "mobility": -4,
-    "handling": -4
+    "range": 11,
+    "accuracy": 5,
+    "mobility": -3,
+    "handling": -5
    }
   },
   {
    "id": "tt-baem-12",
    "level": 5,
    "change": {
-    "range": -8,
+    "range": -6,
     "accuracy": -1,
-    "mobility": 7,
-    "handling": 6
+    "mobility": 6,
+    "handling": 5
    }
   },
   {
    "id": "haebang-rmt762-29",
    "level": 43,
    "change": {
-    "range": 13,
+    "range": 12,
     "accuracy": 2,
     "mobility": -4,
-    "handling": -4
+    "handling": -6
    }
   },
   {
    "id": "haebang-naseon-v-5-26",
    "level": 22,
    "change": {
-    "accuracy": -6,
-    "mobility": 10,
-    "handling": 4
+    "accuracy": -7,
+    "mobility": 8,
+    "handling": 3
    }
   },
   {
    "id": "tt-x541-2-26",
    "level": 58,
    "change": {
-    "accuracy": 11,
-    "mobility": -4,
-    "handling": -1
+    "accuracy": 12,
+    "mobility": -3,
+    "handling": -3
    }
   },
   {
@@ -302,17 +301,20 @@
    "id": "6-round-mag",
    "level": 11,
    "change": {
-    "mobility": 4,
-    "handling": 6
-   }
+    "mobility": 3,
+    "handling": 7
+   },
+   "rounds": 6
   },
   {
    "id": "15-round-mag",
    "level": 69,
    "change": {
-    "mobility": -6,
-    "handling": -2
-   }
+    "mobility": -4,
+    "handling": -3
+   },
+   "rounds": 15,
+   "reserve": 45
   },
   {
    "id": "haebang-ync-45",
@@ -327,7 +329,7 @@
    "level": 6,
    "change": {
     "accuracy": 5,
-    "mobility": -2
+    "mobility": -1
    }
   },
   {
@@ -335,23 +337,25 @@
    "level": 51,
    "change": {
     "accuracy": 5,
-    "handling": -2
+    "handling": -3
    }
   },
   {
    "id": "kt76-light-bolt",
-   "level": 64
+   "level": 64,
+   "fireRate": 52
   },
   {
    "id": "twist76-heavy-bolt",
-   "level": 10
+   "level": 10,
+   "fireRate": 36
   },
   {
    "id": "hanbit-rtr-mk-i",
    "level": 2,
    "change": {
     "accuracy": -3,
-    "mobility": 10
+    "mobility": 8
    }
   },
   {
@@ -359,7 +363,7 @@
    "level": 47,
    "change": {
     "accuracy": -3,
-    "handling": 4
+    "handling": 7
    }
   },
   {
@@ -367,7 +371,7 @@
    "level": 27,
    "change": {
     "accuracy": 6,
-    "mobility": -2
+    "mobility": -1
    }
   },
   {
@@ -399,7 +403,7 @@
   {
    "id": "7-62x54mmr-armor-piercing",
    "change": {
-    "damage": 4
+    "damage": 5
    }
   },
   {
@@ -415,7 +419,7 @@
   {
    "id": "7-62x54mmr-frangible",
    "change": {
-    "damage": -2
+    "damage": -3
    }
   },
   {

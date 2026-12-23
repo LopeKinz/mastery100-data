@@ -2,7 +2,7 @@
  "weapon": "mar-9",
  "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others.",
  "sources": [
   {
    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/mar-9/stats",
@@ -29,7 +29,7 @@
    "change": {
     "accuracy": 9,
     "mobility": -4,
-    "handling": -2
+    "handling": -4
    }
   },
   {
@@ -38,7 +38,7 @@
    "change": {
     "accuracy": 9,
     "mobility": -4,
-    "handling": -2
+    "handling": -4
    }
   },
   {
@@ -47,7 +47,7 @@
    "change": {
     "accuracy": 9,
     "mobility": -4,
-    "handling": -6
+    "handling": -8
    }
   },
   {
@@ -90,18 +90,18 @@
    "id": "gw-lowe-55",
    "level": 72,
    "change": {
-    "accuracy": 10,
-    "mobility": -4,
-    "handling": -7
+    "accuracy": 13,
+    "mobility": -3,
+    "handling": -9
    }
   },
   {
    "id": "luca-stormwatch",
    "level": 48,
    "change": {
-    "accuracy": 10,
-    "mobility": -4,
-    "handling": -7
+    "accuracy": 13,
+    "mobility": -3,
+    "handling": -9
    }
   },
   {
@@ -109,33 +109,33 @@
    "change": {
     "accuracy": 9,
     "mobility": -3,
-    "handling": -6
+    "handling": -8
    }
   },
   {
    "id": "expedite-308-dr2",
    "level": 28,
    "change": {
-    "accuracy": 8,
-    "mobility": -4,
-    "handling": -7
+    "accuracy": 5,
+    "mobility": -3,
+    "handling": -9
    }
   },
   {
    "id": "corio-d51-scope",
    "level": 13,
    "change": {
-    "accuracy": 10,
-    "mobility": -4,
-    "handling": -7
+    "accuracy": 13,
+    "mobility": -3,
+    "handling": -9
    }
   },
   {
    "id": "corvus-avis-0",
    "level": 59,
    "change": {
-    "accuracy": 10,
-    "mobility": -4,
+    "accuracy": 13,
+    "mobility": -3,
     "handling": -5
    }
   },
@@ -220,9 +220,9 @@
   {
    "id": "schlager-indigo-rf",
    "change": {
-    "accuracy": 10,
-    "mobility": -4,
-    "handling": -7
+    "accuracy": 13,
+    "mobility": -3,
+    "handling": -9
    }
   },
   {
@@ -235,7 +235,7 @@
   {
    "id": "zlr-cold-echo",
    "change": {
-    "accuracy": 2,
+    "accuracy": 3,
     "handling": -3
    }
   },
@@ -243,7 +243,7 @@
    "id": "exp-undertow-gen-2",
    "change": {
     "range": 10,
-    "accuracy": 4,
+    "accuracy": 5,
     "mobility": -4,
     "handling": -5
    }
@@ -251,15 +251,15 @@
   {
    "id": "tv-bitelock",
    "change": {
-    "damage": 6,
-    "range": 2
+    "damage": 6
    }
   },
   {
    "id": "meiko-30cal-sp",
    "level": 2,
    "change": {
-    "range": -3
+    "range": -3,
+    "accuracy": 2
    }
   },
   {
@@ -273,24 +273,24 @@
   {
    "id": "het-s6-comp",
    "change": {
-    "accuracy": 7,
+    "accuracy": 8,
     "handling": -2
    }
   },
   {
    "id": "matuzek-blackveil",
    "change": {
-    "accuracy": 3
+    "accuracy": 2
    }
   },
   {
    "id": "bruen-ironhide-76",
    "level": 49,
    "change": {
-    "range": -8,
+    "range": -11,
     "accuracy": -1,
     "mobility": 6,
-    "handling": 6
+    "handling": 8
    }
   },
   {
@@ -308,9 +308,9 @@
    "level": 22,
    "change": {
     "range": 7,
-    "accuracy": 4,
+    "accuracy": 5,
     "mobility": -2,
-    "handling": -4
+    "handling": -5
    }
   },
   {
@@ -358,16 +358,20 @@
    "level": 6,
    "change": {
     "mobility": 3,
-    "handling": 7
-   }
+    "handling": 5
+   },
+   "rounds": 10,
+   "reserve": 50
   },
   {
    "id": "30-round-mag-mar-9",
    "level": 42,
    "change": {
-    "mobility": -4,
+    "mobility": -3,
     "handling": -3
-   }
+   },
+   "rounds": 30,
+   "reserve": 120
   },
   {
    "id": "hanbit-agrs-1-pro",
@@ -381,7 +385,7 @@
    "id": "hanbit-wrap-76",
    "level": 38,
    "change": {
-    "accuracy": 4,
+    "accuracy": 5,
     "handling": -3
    }
   },
@@ -428,19 +432,19 @@
   {
    "id": "corio-odspr",
    "change": {
-    "accuracy": -1
+    "accuracy": -3
    }
   },
   {
    "id": "sa-laz-500",
    "change": {
-    "handling": 3
+    "handling": 2
    }
   },
   {
    "id": "corio-4dv-3",
    "change": {
-    "accuracy": 4,
+    "accuracy": 6,
     "mobility": 2
    }
   },
@@ -479,15 +483,17 @@
    "id": "mg-tac-trigger",
    "level": 61,
    "change": {
-    "accuracy": -13
-   }
+    "accuracy": -3
+   },
+   "fireRate": 347
   },
   {
    "id": "mil-56-9-heavy-trigger",
    "level": 33,
    "change": {
     "handling": 3
-   }
+   },
+   "fireRate": 296
   }
  ]
 }

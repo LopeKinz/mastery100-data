@@ -34,7 +34,7 @@ Activision's [patch notes](https://www.callofduty.com/patchnotes) print old and 
 python tools/read_notes.py saved-page.html
 ```
 
-It writes every change into `patches.json` and the new damage by distance into the weapons. It reads the saved file and never goes online. What it does not understand is printed, and so is every old value that differs from ours: then something changed without being announced. Ordinary attachments are rarely in these notes.
+It writes every change into `patches.json` and the new damage by distance into the weapons. A page only changes what it names, and what was added by hand stays. It reads the saved file and never goes online. What it does not understand is printed, and so is every old value that differs from ours: then something changed without being announced. Ordinary attachments are rarely in these notes.
 
 ## How sure is a value?
 
@@ -63,11 +63,13 @@ A single value can have its own standing under `values`, which then counts more 
 
 The 66 attachments of the Han 86 were read in the game. Everything else is **calculated**, and the files say so (`"standing": "estimated"`):
 
-1. The same attachment does the same on every weapon, give or take a point. So a value of the Han 86 counts wherever that attachment fits.
-2. For the others, what the game prints about them (gains and losses, or a percentage) is turned into points. How much each of these is worth was learnt from the Han 86 and from the totals of published example builds.
-3. Then builds that had been left out were predicted. On the twelve weapons with example builds, a whole build of five attachments is off by 0.3 points in range, 1.4 in accuracy, 0.6 in mobility and 0.9 in handling on average. On weapons without any, it is about 0.9, 1.9, 1.0 and 1.5.
+1. The same attachment does the same on every weapon. With one whole number per attachment and bar, all 129 published example builds of twelve weapons come out exactly, in all five bars.
+2. Where the builds leave a choice, an attachment that prints the same effects as a known one gets its values. For the others the printed percentages and milliseconds are turned into points; how much each is worth was learnt from the certain values.
+3. As a test every weapon was left out once and its builds were predicted from the others. A whole build of five attachments is then off by 0.7 points in range, 1.6 in accuracy, 0.8 in mobility and 0.9 in handling on average. Accuracy is the weak spot: one point on assault rifles, three on other weapons.
 
-An entry without `change` means that nobody knows it yet, mostly a sight on a sniper rifle. `"change": {}` means that it changes nothing. `level` is the weapon level that opens an attachment there; for many only the weapon that opens it first is known. `blocks` and `needs` say what does not go together.
+An entry without `change` means that nobody knows it yet, mostly a sight on a sniper rifle. `"change": {}` means that it changes none of the five bars.
+
+`level` is the weapon level that opens an attachment there. One weapon unlocks it for all, so for many only that weapon is known; `elsewhere` means that this weapon never opens it itself. `how` names another way to get it. `blocks` and `needs` say what does not go together; `needs` can also name an Apex attachment, and in the file of a weapon it only counts there.
 
 Names, slots and levels were compared between [COD Central](https://codcentral.net), [ggranked](https://ggranked.com) and the [community workbook by Axolwaffles](https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit). Their own tables of values are not copied here: for those, visit them.
 

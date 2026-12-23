@@ -187,7 +187,24 @@
        "date": "2026-12-03"
       }
      ]
+    },
+    "stats": {
+     "standing": "one-source",
+     "note": "As the weapon came out. Tunings since then may have moved a bar.",
+     "sources": [
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/",
+       "date": "2026-12-22"
+      }
+     ]
     }
+   },
+   "stats": {
+    "damage": 25,
+    "range": 33,
+    "accuracy": 38,
+    "mobility": 69,
+    "handling": 71
    }
   },
   {
@@ -378,10 +395,27 @@
       }
      ]
     },
+    "stats": {
+     "standing": "one-source",
+     "note": "As the weapon came out. Tunings since then may have moved a bar.",
+     "sources": [
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/",
+       "date": "2026-12-22"
+      }
+     ]
+    },
     "unlockLevel": {
      "standing": "official",
      "note": "From the table in Activision's post. The text about the weapon in the same post says 13."
     }
+   },
+   "stats": {
+    "damage": 24,
+    "range": 35,
+    "accuracy": 37,
+    "mobility": 68,
+    "handling": 76
    }
   },
   {
@@ -595,10 +629,27 @@
       }
      ]
     },
+    "stats": {
+     "standing": "one-source",
+     "note": "As the weapon came out. Tunings since then may have moved a bar.",
+     "sources": [
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/",
+       "date": "2026-12-22"
+      }
+     ]
+    },
     "unlockLevel": {
      "standing": "official",
      "note": "From the table in Activision's post. The text about the weapon in the same post says 21."
     }
+   },
+   "stats": {
+    "damage": 30,
+    "range": 25,
+    "accuracy": 40,
+    "mobility": 79,
+    "handling": 78
    }
   },
   {
@@ -801,10 +852,27 @@
       }
      ]
     },
+    "stats": {
+     "standing": "one-source",
+     "note": "As the weapon came out. Tunings since then may have moved a bar.",
+     "sources": [
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/",
+       "date": "2026-12-22"
+      }
+     ]
+    },
     "unlockLevel": {
      "standing": "official",
      "note": "From the table in Activision's post. The text about the weapon in the same post says 27."
     }
+   },
+   "stats": {
+    "damage": 23,
+    "range": 35,
+    "accuracy": 35,
+    "mobility": 64,
+    "handling": 61
    }
   },
   {
@@ -1026,10 +1094,27 @@
       }
      ]
     },
+    "stats": {
+     "standing": "one-source",
+     "note": "As the weapon came out. Tunings since then may have moved a bar.",
+     "sources": [
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/",
+       "date": "2026-12-22"
+      }
+     ]
+    },
     "unlockLevel": {
      "standing": "official",
      "note": "From the table in Activision's post. The text about the weapon in the same post says 34."
     }
+   },
+   "stats": {
+    "damage": 26,
+    "range": 29,
+    "accuracy": 49,
+    "mobility": 68,
+    "handling": 68
    }
   },
   {
@@ -1127,12 +1212,21 @@
      }
     }
    ],
-   "military": [],
+   "military": [
+    11,
+    15,
+    19,
+    23,
+    27,
+    31,
+    35,
+    39
+   ],
    "special": [
     {
      "id": "polyhedron",
      "name": "Polyhedron",
-     "level": 15,
+     "level": 16,
      "task": {
       "kind": "without-dying",
       "amount": 20,
@@ -1140,7 +1234,7 @@
       "text": "Get 3 kills without dying, 20 times"
      },
      "standing": "one-source",
-     "note": "The task is official. Only one tracker gives a level.",
+     "note": "The task is official. Only one tracker gives a level. Lists count weapon unlocks here, and nobody has said whether the level is the same number or one more. The higher one is shown.",
      "sources": [
       {
        "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
@@ -1155,7 +1249,7 @@
     {
      "id": "rind",
      "name": "Rind",
-     "level": 28,
+     "level": 29,
      "task": {
       "kind": "suppressed",
       "amount": 50,
@@ -1163,7 +1257,7 @@
       "equip": "Any suppressor"
      },
      "standing": "one-source",
-     "note": "The task is official. Only one tracker gives a level.",
+     "note": "The task is official. Only one tracker gives a level. Lists count weapon unlocks here, and nobody has said whether the level is the same number or one more. The higher one is shown.",
      "sources": [
       {
        "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
@@ -1217,16 +1311,12 @@
      ]
     },
     "military": {
-     "standing": "conflict",
-     "note": "Every page gives other levels, so none is shown.",
+     "standing": "one-source",
+     "note": "Lists count weapon unlocks here, and nobody has said whether the level is the same number or one more. The higher one is shown.",
      "sources": [
       {
-       "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
-       "date": "2026-12-08"
-      },
-      {
-       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
-       "date": "2026-12-03"
+       "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/csg-35/stats",
+       "date": "2026-12-15"
       }
      ]
     },

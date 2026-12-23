@@ -2,7 +2,7 @@
  "weapon": "oris-8-6",
  "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others.",
  "sources": [
   {
    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/oris-86/stats",
@@ -90,16 +90,16 @@
    "id": "gw-lowe-55",
    "level": 69,
    "change": {
-    "accuracy": 10,
+    "accuracy": 13,
     "mobility": -4,
-    "handling": -8
+    "handling": -9
    }
   },
   {
    "id": "corvus-avis-0",
    "level": 58,
    "change": {
-    "accuracy": 10,
+    "accuracy": 13,
     "mobility": -4,
     "handling": -5
    }
@@ -116,35 +116,35 @@
    "id": "luca-stormwatch-oris-8-6",
    "level": 59,
    "change": {
-    "accuracy": 10,
+    "accuracy": 13,
     "mobility": -4,
-    "handling": -8
+    "handling": -9
    }
   },
   {
    "id": "corio-d51-scope",
    "level": 63,
    "change": {
-    "accuracy": 10,
+    "accuracy": 13,
     "mobility": -4,
-    "handling": -8
+    "handling": -9
    }
   },
   {
    "id": "expedite-308-dr2",
    "level": 54,
    "change": {
-    "accuracy": 8,
+    "accuracy": 5,
     "mobility": -4,
-    "handling": -8
+    "handling": -9
    }
   },
   {
    "id": "schlager-indigo-rf",
    "change": {
-    "accuracy": 10,
+    "accuracy": 13,
     "mobility": -4,
-    "handling": -8
+    "handling": -9
    }
   },
   {
@@ -229,9 +229,9 @@
    "id": "sz-cnt-r6-optic",
    "level": 27,
    "change": {
-    "accuracy": 10,
+    "accuracy": 13,
     "mobility": -4,
-    "handling": -8
+    "handling": -9
    }
   },
   {
@@ -244,7 +244,7 @@
   {
    "id": "zlr-cold-echo",
    "change": {
-    "accuracy": 2,
+    "accuracy": 3,
     "handling": -3
    }
   },
@@ -252,7 +252,7 @@
    "id": "exp-undertow-gen-2",
    "change": {
     "range": 10,
-    "accuracy": 4,
+    "accuracy": 5,
     "mobility": -4,
     "handling": -5
    }
@@ -261,14 +261,14 @@
    "id": "tv-bitelock",
    "level": 2,
    "change": {
-    "damage": 6,
-    "range": 2
+    "damage": 6
    }
   },
   {
    "id": "meiko-30cal-sp",
    "change": {
-    "range": -3
+    "range": -3,
+    "accuracy": 2
    }
   },
   {
@@ -281,7 +281,7 @@
   {
    "id": "het-s6-comp",
    "change": {
-    "accuracy": 7,
+    "accuracy": 8,
     "handling": -2
    }
   },
@@ -289,7 +289,7 @@
    "id": "matuzek-blackveil",
    "level": 14,
    "change": {
-    "accuracy": 3
+    "accuracy": 2
    }
   },
   {
@@ -299,7 +299,7 @@
     "range": -8,
     "accuracy": -1,
     "mobility": 6,
-    "handling": 6
+    "handling": 5
    }
   },
   {
@@ -307,7 +307,7 @@
    "level": 55,
    "change": {
     "range": 7,
-    "accuracy": 4,
+    "accuracy": 5,
     "handling": -4
    }
   },
@@ -318,7 +318,7 @@
     "range": 13,
     "accuracy": 2,
     "mobility": -4,
-    "handling": -6
+    "handling": -5
    }
   },
   {
@@ -326,7 +326,6 @@
    "level": 5,
    "change": {
     "range": 4,
-    "accuracy": 1,
     "mobility": -2,
     "handling": -2
    }
@@ -376,16 +375,20 @@
    "level": 11,
    "change": {
     "mobility": 3,
-    "handling": 6
-   }
+    "handling": 5
+   },
+   "rounds": 6,
+   "reserve": 36
   },
   {
    "id": "20-round-mag-oris-8-6",
    "level": 61,
    "change": {
-    "mobility": -3,
-    "handling": -3
-   }
+    "mobility": -2,
+    "handling": -2
+   },
+   "rounds": 20,
+   "reserve": 100
   },
   {
    "id": "ops-45-xp-grip",
@@ -399,7 +402,7 @@
    "id": "bruen-c-wrap-60",
    "level": 49,
    "change": {
-    "accuracy": 4,
+    "accuracy": 5,
     "handling": -3
    }
   },
@@ -412,19 +415,21 @@
   },
   {
    "id": "lightfire-5-quick-bolt",
-   "level": 45
+   "level": 45,
+   "fireRate": 116
   },
   {
    "id": "vx86-heavy-bolt",
-   "level": 10
+   "level": 10,
+   "fireRate": 79
   },
   {
    "id": "no-stock-oris-8-6",
    "level": 3,
    "change": {
     "accuracy": -10,
-    "mobility": 8,
-    "handling": 8
+    "mobility": 11,
+    "handling": 7
    }
   },
   {
@@ -440,7 +445,7 @@
    "level": 42,
    "change": {
     "accuracy": -3,
-    "mobility": 7
+    "mobility": 8
    }
   },
   {
@@ -479,7 +484,10 @@
   },
   {
    "id": "8-6mm-blackout-armor-piercing",
-   "level": 20
+   "level": 20,
+   "change": {
+    "damage": 5
+   }
   },
   {
    "id": "8-6mm-blackout-frangible",

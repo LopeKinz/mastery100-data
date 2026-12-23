@@ -2,7 +2,7 @@
  "weapon": "vel-46",
  "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others.",
  "sources": [
   {
    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/vel-46/stats",
@@ -67,7 +67,7 @@
    "change": {
     "accuracy": 6,
     "mobility": -2,
-    "handling": -6
+    "handling": -4
    }
   },
   {
@@ -76,7 +76,7 @@
    "change": {
     "accuracy": 6,
     "mobility": -3,
-    "handling": -6
+    "handling": -4
    }
   },
   {
@@ -139,7 +139,7 @@
   {
    "id": "xrk-herder-40",
    "change": {
-    "accuracy": 2,
+    "accuracy": 3,
     "handling": -3
    }
   },
@@ -148,7 +148,7 @@
    "level": 4,
    "change": {
     "range": 10,
-    "accuracy": 4,
+    "accuracy": 5,
     "mobility": -4,
     "handling": -5
    }
@@ -157,16 +157,14 @@
    "id": "hanbit-chevron",
    "level": 13,
    "change": {
-    "damage": 6,
-    "range": 2,
-    "handling": -1
+    "damage": 6
    }
   },
   {
    "id": "demo-ironshade",
    "change": {
     "range": -3,
-    "accuracy": 1
+    "accuracy": 2
    }
   },
   {
@@ -180,23 +178,23 @@
    "id": "ta-tacpro-56",
    "level": 42,
    "change": {
-    "accuracy": 7,
+    "accuracy": 8,
     "handling": -2
    }
   },
   {
    "id": "ta-lightning-r3m",
    "change": {
-    "accuracy": 3
+    "accuracy": 2
    }
   },
   {
    "id": "rv-b-v2-barrel",
    "level": 45,
    "change": {
-    "accuracy": -6,
+    "accuracy": -7,
     "mobility": 8,
-    "handling": 4
+    "handling": 3
    }
   },
   {
@@ -205,8 +203,8 @@
    "change": {
     "range": 13,
     "accuracy": 2,
-    "mobility": -3,
-    "handling": -7
+    "mobility": -4,
+    "handling": -6
    }
   },
   {
@@ -215,15 +213,15 @@
    "change": {
     "range": 3,
     "accuracy": 10,
-    "mobility": -5,
-    "handling": -5
+    "mobility": -6,
+    "handling": -4
    }
   },
   {
    "id": "fss-fireline-grip",
    "change": {
     "accuracy": 7,
-    "handling": -5
+    "handling": -4
    }
   },
   {
@@ -251,23 +249,28 @@
    "id": "30-round-mag-vel-46",
    "level": 8,
    "change": {
-    "mobility": 1,
-    "handling": 4
-   }
+    "mobility": 2,
+    "handling": 3
+   },
+   "rounds": 30,
+   "reserve": 180
   },
   {
    "id": "60-round-drum-vel-46",
    "level": 33,
    "change": {
-    "mobility": -4,
+    "accuracy": 1,
+    "mobility": -5,
     "handling": -4
-   }
+   },
+   "rounds": 60,
+   "reserve": 240
   },
   {
    "id": "lm-combat-grip",
    "level": 40,
    "change": {
-    "accuracy": -3,
+    "accuracy": -2,
     "handling": 3
    }
   },
@@ -275,7 +278,7 @@
    "id": "v46-r-skel-grip",
    "level": 9,
    "change": {
-    "accuracy": 4,
+    "accuracy": 5,
     "handling": -3
    }
   },
@@ -291,7 +294,7 @@
    "level": 37,
    "change": {
     "accuracy": -3,
-    "mobility": 7
+    "mobility": 8
    }
   },
   {
@@ -300,7 +303,7 @@
    "change": {
     "accuracy": 3,
     "mobility": -2,
-    "handling": -3
+    "handling": -2
    }
   },
   {
@@ -341,8 +344,7 @@
   {
    "id": "pulse-mw-laser",
    "change": {
-    "accuracy": 4,
-    "handling": -1
+    "accuracy": 4
    }
   },
   {
@@ -355,7 +357,7 @@
    "id": "qfl-s4-5",
    "change": {
     "accuracy": 7,
-    "handling": 1
+    "handling": 2
    }
   },
   {

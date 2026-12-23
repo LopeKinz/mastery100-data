@@ -209,7 +209,24 @@
        "date": "2026-12-05"
       }
      ]
+    },
+    "stats": {
+     "standing": "one-source",
+     "note": "As the weapon came out. Tunings since then may have moved a bar.",
+     "sources": [
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/",
+       "date": "2026-12-22"
+      }
+     ]
     }
+   },
+   "stats": {
+    "damage": 72,
+    "range": 18,
+    "accuracy": 28,
+    "mobility": 66,
+    "handling": 41
    }
   },
   {
@@ -412,7 +429,24 @@
        "date": "2026-12-15"
       }
      ]
+    },
+    "stats": {
+     "standing": "one-source",
+     "note": "As the weapon came out. Tunings since then may have moved a bar.",
+     "sources": [
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/",
+       "date": "2026-12-22"
+      }
+     ]
     }
+   },
+   "stats": {
+    "damage": 70,
+    "range": 17,
+    "accuracy": 25,
+    "mobility": 59,
+    "handling": 30
    }
   },
   {
@@ -499,7 +533,7 @@
        }
       ]
      },
-     "note": "In the game it blocks magazine and ammunition as well. Activision's text only names the laser.",
+     "note": "In the game it blocks magazine and ammunition as well. Activision's text only names the laser. Its change of the bars is calculated from example builds.",
      "picture": {
       "url": "https://clan.steamstatic.com/images/42501705/ee6adebf2fe6d5fc568039cf116d149be140b1d8.jpg",
       "crop": [
@@ -508,24 +542,29 @@
        694,
        340
       ]
+     },
+     "change": {
+      "damage": 9,
+      "range": 19,
+      "accuracy": 8
      }
     }
    ],
    "military": [
-    10,
-    17,
-    24,
-    31,
-    38,
-    44,
-    51,
-    57
+    11,
+    18,
+    25,
+    32,
+    39,
+    45,
+    52,
+    58
    ],
    "special": [
     {
      "id": "landfall",
      "name": "Landfall",
-     "level": 20,
+     "level": 21,
      "task": {
       "kind": "jumping",
       "amount": 20,
@@ -545,12 +584,13 @@
        "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/jak-12/",
        "date": "2026-12-03"
       }
-     ]
+     ],
+     "note": "Lists count weapon unlocks here, and nobody has said whether the level is the same number or one more. The higher one is shown."
     },
     {
      "id": "high-woods",
      "name": "High Woods",
-     "level": 40,
+     "level": 41,
      "task": {
       "kind": "stationary",
       "amount": 30,
@@ -570,7 +610,8 @@
        "url": "https://codcentral.net/blog/mw4-dmz-camo-challenges/jak-12/",
        "date": "2026-12-03"
       }
-     ]
+     ],
+     "note": "Lists count weapon unlocks here, and nobody has said whether the level is the same number or one more. The higher one is shown."
     },
     {
      "id": "lowtac",
@@ -632,7 +673,8 @@
        "url": "https://codmunity.gg/camo-tracker/mw4",
        "date": "2026-12-22"
       }
-     ]
+     ],
+     "note": "Lists count weapon unlocks here, and nobody has said whether the level is the same number or one more. The higher one is shown."
     },
     "stats": {
      "standing": "one-source",

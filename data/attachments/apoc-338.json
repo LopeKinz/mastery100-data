@@ -2,7 +2,7 @@
  "weapon": "apoc-338",
  "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others.",
  "sources": [
   {
    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/apoc-338/stats",
@@ -29,7 +29,7 @@
    "change": {
     "accuracy": 6,
     "mobility": -3,
-    "handling": -4
+    "handling": -6
    }
   },
   {
@@ -38,7 +38,7 @@
    "change": {
     "accuracy": 6,
     "mobility": -2,
-    "handling": -2
+    "handling": -4
    }
   },
   {
@@ -47,7 +47,7 @@
    "change": {
     "accuracy": 6,
     "mobility": -2,
-    "handling": -2
+    "handling": -4
    }
   },
   {
@@ -61,7 +61,7 @@
    "change": {
     "accuracy": 6,
     "mobility": -2,
-    "handling": -2
+    "handling": -4
    }
   },
   {
@@ -70,7 +70,7 @@
    "change": {
     "accuracy": 9,
     "mobility": -4,
-    "handling": -4
+    "handling": -8
    }
   },
   {
@@ -79,7 +79,7 @@
    "change": {
     "accuracy": 6,
     "mobility": -3,
-    "handling": -2
+    "handling": -4
    }
   },
   {
@@ -87,7 +87,8 @@
    "level": 29,
    "change": {
     "accuracy": 9,
-    "mobility": -4
+    "mobility": -4,
+    "handling": -4
    }
   },
   {
@@ -95,7 +96,8 @@
    "level": 50,
    "change": {
     "accuracy": 9,
-    "mobility": -4
+    "mobility": -4,
+    "handling": -4
    }
   },
   {
@@ -162,7 +164,7 @@
    "change": {
     "accuracy": 9,
     "mobility": -3,
-    "handling": -4
+    "handling": -8
    }
   },
   {
@@ -176,7 +178,7 @@
   {
    "id": "schlager-operator-s70",
    "change": {
-    "accuracy": 1,
+    "accuracy": 3,
     "handling": -3
    }
   },
@@ -185,16 +187,15 @@
    "level": 2,
    "change": {
     "range": 10,
-    "accuracy": 4,
-    "mobility": -3,
+    "accuracy": 5,
+    "mobility": -4,
     "handling": -5
    }
   },
   {
    "id": "brch-9-v-2",
    "change": {
-    "damage": 6,
-    "range": 2
+    "damage": 6
    }
   },
   {
@@ -202,7 +203,7 @@
    "level": 19,
    "change": {
     "range": -3,
-    "accuracy": 1
+    "accuracy": 2
    }
   },
   {
@@ -217,7 +218,7 @@
    "id": "k41a2-comp",
    "level": 14,
    "change": {
-    "accuracy": 7,
+    "accuracy": 8,
     "handling": -2
    }
   },
@@ -225,7 +226,7 @@
    "id": "vgd-11-flash",
    "level": 35,
    "change": {
-    "accuracy": 3
+    "accuracy": 2
    }
   },
   {
@@ -234,27 +235,27 @@
    "change": {
     "range": -7,
     "accuracy": -1,
-    "mobility": 7,
-    "handling": 6
+    "mobility": 6,
+    "handling": 8
    }
   },
   {
    "id": "exp-388-xl-24-5",
    "level": 12,
    "change": {
-    "range": 13,
+    "range": 12,
     "accuracy": 2,
     "mobility": -4,
-    "handling": -5
+    "handling": -6
    }
   },
   {
    "id": "sa-slipstream-14-3",
    "level": 36,
    "change": {
-    "accuracy": -6,
-    "mobility": 10,
-    "handling": 4
+    "accuracy": -7,
+    "mobility": 8,
+    "handling": 3
    }
   },
   {
@@ -264,7 +265,7 @@
     "range": 3,
     "accuracy": 10,
     "mobility": -5,
-    "handling": -4
+    "handling": -5
    }
   },
   {
@@ -282,22 +283,23 @@
   {
    "id": "ftac-combat-grip",
    "change": {
-    "accuracy": 7
+    "accuracy": 5
    }
   },
   {
    "id": "30-round-belt",
    "level": 9,
    "change": {
-    "mobility": 4,
-    "handling": 6
-   }
+    "mobility": 3,
+    "handling": 8
+   },
+   "rounds": 30
   },
   {
    "id": "sa-winder-5-grip",
    "level": 51,
    "change": {
-    "accuracy": -3,
+    "accuracy": -2,
     "handling": 3
    }
   },
@@ -305,8 +307,8 @@
    "id": "fss-tcb-1-grip",
    "level": 7,
    "change": {
-    "accuracy": 4,
-    "handling": -2
+    "accuracy": 5,
+    "handling": -3
    }
   },
   {
@@ -314,7 +316,7 @@
    "level": 26,
    "change": {
     "accuracy": 8,
-    "mobility": -2,
+    "mobility": -1,
     "handling": -1
    }
   },
@@ -322,9 +324,9 @@
    "id": "no-stock",
    "level": 33,
    "change": {
-    "accuracy": -9,
+    "accuracy": -10,
     "mobility": 11,
-    "handling": 7
+    "handling": 12
    }
   },
   {
@@ -332,7 +334,7 @@
    "level": 47,
    "change": {
     "accuracy": -3,
-    "handling": 4
+    "handling": 7
    }
   },
   {
@@ -340,7 +342,7 @@
    "level": 15,
    "change": {
     "accuracy": -3,
-    "mobility": 9
+    "mobility": 8
    }
   },
   {
@@ -348,7 +350,7 @@
    "level": 5,
    "change": {
     "accuracy": 6,
-    "mobility": -2
+    "mobility": -1
    }
   },
   {
@@ -361,19 +363,19 @@
   {
    "id": "corio-odspr",
    "change": {
-    "accuracy": -1
+    "accuracy": -3
    }
   },
   {
    "id": "sa-laz-500",
    "change": {
-    "handling": 3
+    "handling": 2
    }
   },
   {
    "id": "corio-4dv-3",
    "change": {
-    "accuracy": 4,
+    "accuracy": 6,
     "mobility": 2
    }
   },
@@ -381,7 +383,7 @@
    "id": "338-magnum-armor-piercing",
    "level": 18,
    "change": {
-    "damage": 4
+    "damage": 5
    }
   },
   {
@@ -400,7 +402,7 @@
    "id": "338-magnum-frangible",
    "level": 3,
    "change": {
-    "damage": -2
+    "damage": -3
    }
   },
   {

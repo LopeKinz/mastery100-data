@@ -50,9 +50,9 @@ SCHEMA = {
     "Hint": "mode:str text:str",
     "Kind": FACT + "id:str name:str counts:str* not:str* modes:Hint* tips:str* equip:str?",
     "Kinds": "kinds:Kind*",
-    "Attachment": FACT + "id:str name:str slot:str type:str? traits:str*? blocks:str*? needs:str*? text:str? pros:str* cons:str* picture:Picture?",
+    "Attachment": FACT + "id:str name:str slot:str type:str? traits:str*? blocks:str*? needs:str*? how:str? text:str? pros:str* cons:str* picture:Picture?",
     "Attachments": "attachments:Attachment*",
-    "Fit": "id:str level:int? change:Stats? fireRate:int? rounds:int? reserve:int? details:Detail*?",
+    "Fit": "id:str level:int? change:Stats? fireRate:int? rounds:int? reserve:int? details:Detail*? needs:str*? elsewhere:bool?",
     "Fits": "weapon:str asOf:str standing:str note:str? sources:Source* attachments:Fit*",
     "Type": "id:str name:str slot:str text:str change:Stats? traits:str*?",
     "Types": FACT + "measuredOn:str types:Type*",
@@ -92,11 +92,12 @@ STANDING = {"official", "in-game", "two-sources", "one-source", "conflict"}
 NEEDS = {"official": 1, "in-game": 0, "two-sources": 2, "one-source": 1, "conflict": 2}
 SLOTS = {"optic", "muzzle", "barrel", "underbarrel", "magazine", "rear-grip", "comb", "stock", "laser", "ammunition", "bolt", "guard", "trigger-action", "cylinder", "fire-mods"}
 # What a wish can ask for by name ("with a suppressor", "no visible laser").
-TRAITS = {"suppressor", "scope", "thermal", "bipod", "launcher", "visible-laser", "large-magazine", "akimbo", "no-stock"}
+TRAITS = {"suppressor", "scope", "thermal", "bipod", "launcher", "underbarrel-shotgun", "visible-laser", "large-magazine", "akimbo", "no-stock"}
 
 
 def is_type(v, kind):
-    number = isinstance(v, (int, float)) and not isinstance(v, bool)
+    # Swift reads neither NaN nor numbers of any length, and then refuses everything.
+    number = isinstance(v, (int, float)) and not isinstance(v, bool) and abs(v) <= 1_000_000_000
     return {"str": isinstance(v, str), "bool": isinstance(v, bool), "int": number and isinstance(v, int), "num": number}[kind]
 
 
@@ -126,7 +127,8 @@ def load(rel, kind):
         for k, n in collections.Counter(k for k, _ in pairs).items():
             if n > 1: err(f"{rel}: '{k}' appears {n} times in one object")
         return dict(pairs)
-    try: d = json.loads((DATA / rel).read_text(encoding="utf-8"), object_pairs_hook=no_twins)
+    def no_constant(text): raise ValueError(f"{text} is no number")
+    try: d = json.loads((DATA / rel).read_text(encoding="utf-8"), object_pairs_hook=no_twins, parse_constant=no_constant)
     except (OSError, ValueError) as e: return err(f"{rel}: cannot read ({e})")
     check_shape(d, kind, rel)
     return d
@@ -253,6 +255,8 @@ for f, d in files.items():
         if x.get("unlockLevel") and not 1 <= x["unlockLevel"] <= 55: err(f"{w}: unlockLevel must be 1 to 55")
         for s in x["slots"]: known(s, SLOTS, f"{w}.slots")
         if len(set(x["slots"])) != len(x["slots"]): err(f"{w}: a slot is listed twice")
+        if x["maxLevel"] < 1: err(f"{w}: the highest level is at least 1")
+        if x.get("stats") is not None and any(x["stats"].get(b) is None for b in ("damage", "range", "accuracy", "mobility", "handling")): err(f"{w}.stats: all five bars or none")
         # Other sites print camos above the highest level of a weapon: that can never be right.
         m = x["military"]
         if len(m) not in (0, 8) or m != sorted(set(m)): err(f"{w}: military needs 8 rising levels, or none if they are not known")
@@ -261,6 +265,7 @@ for f, d in files.items():
         for s in x["special"]:
             v = f"{w}.{s['id']}"
             unique(f"{x['id']}.{s['id']}", v); standing(s, v, x["sources"]); task(s["task"], v); tint(s.get("tint"), v); picture(s.get("picture"), v)
+            if s["id"] in order: err(f"{v}: this id belongs to a camo that all weapons share")
             if s.get("level") is not None and not 1 <= s["level"] <= x["maxLevel"]: err(f"{v}: level {s['level']} lies above the highest level {x['maxLevel']}")
         # True for all 37 weapons so far. A lower number is usually what one player still had to unlock, not a level.
         if x["maxLevel"] not in [s.get("level") for s in x["special"]]: warn(f"{w}: no special camo opens at the highest level {x['maxLevel']}")
@@ -317,6 +322,25 @@ for f, d in files.items():
         if x and a.get("level") is not None and not 1 <= a["level"] <= x["maxLevel"]: err(f"{w}: level {a['level']} lies above the highest level {x['maxLevel']}")
         for k, n in (a.get("change") or {}).items():
             if n is not None and not -100 <= n <= 100: err(f"{w}: {k} {n} is outside the bar")
+    if not x: continue
+    here = {a["id"]: pool[a["id"]] for a in d["attachments"] if a["id"] in pool}
+    tops = {a["id"]: a for a in x["apex"]}
+
+    def shuts(a, b): return b["slot"] in (a.get("blocks") or []) or bool(set(a.get("blocks") or []) & set(b.get("traits") or []))
+    for a in d["attachments"]:
+        me = here.get(a["id"])
+        if me is None: continue
+        for needs in (a.get("needs"), me.get("needs")):
+            for n in needs or []: known(n, pool.keys() | tops.keys(), f"{f}:{a['id']}.needs")
+            if needs and not any(n in here and here[n]["slot"] != me["slot"] and not shuts(here[n], me) and not shuts(me, here[n]) or n in tops and me["slot"] not in tops[n]["blocks"] for n in needs):
+                err(f"{f}:{a['id']}: nothing it needs fits on this weapon together with it")
+    # A level opens one attachment; only at the highest one several have been seen.
+    for level, n in collections.Counter(a["level"] for a in d["attachments"] if a.get("level") is not None and a["level"] < x["maxLevel"]).items():
+        if n > 1: warn(f"{f}: {n} attachments at level {level}")
+    for s in x["slots"]:
+        if s not in {a["slot"] for a in here.values()}: warn(f"{f}: nothing listed for the slot '{s}'")
+for x in weapons.values():
+    if x["slots"] and f"attachments/{x['id']}.json" not in files: warn(f"{x['id']}: no attachments listed, the app then goes by what each kind does as a rule")
 
 # ---- Tasks, modes, maps
 modes = {m["id"] for m in (files.get("modes.json") or {"modes": []})["modes"]}
@@ -355,6 +379,7 @@ for e in files["events.json"]["events"]:
         elif m["standing"] != "unknown": err(f"{v}: no date, so its standing is 'unknown'")
         if m.get("time") and not (re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", m["time"]) and m.get("zone")): err(f"{v}: time is HH:MM and needs a zone")
         if m.get("zone"): known(m["zone"], {"America/Los_Angeles", "America/New_York", "Europe/London", "UTC"}, f"{v}.zone")
+    if e.get("every") is not None and not (e["every"] > 0 and e.get("repeats") and (e.get("start") or {}).get("date") and e["end"].get("date")): err(f"{w}: 'every' needs a number of days, 'repeats' in words and the days of one turn")
     if e.get("start") and e["start"].get("date") and e["end"].get("date") and e["start"]["date"] > e["end"]["date"]: err(f"{w}: ends before it starts")
 playlists = files["playlists.json"]
 standing(playlists, "playlists.json")

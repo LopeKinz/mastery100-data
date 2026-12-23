@@ -4,8 +4,9 @@ Save the page from the browser (https://www.callofduty.com/patchnotes, "Save as"
     python tools/read_notes.py season-1.html            one file or several, the oldest page first
     python tools/read_notes.py --test                   checks the reading itself
 
-It only reads files on this computer. Everything about a weapon that it does not understand is printed, and so is every
-old value that differs from ours: then something changed without being announced."""
+It only reads files on this computer, and it starts from the damage that the data has: a page only changes what it names.
+Everything about a weapon that it does not understand is printed, and so is every old value that differs from ours: then
+something changed without being announced."""
 import difflib
 import html.parser
 import json
@@ -20,7 +21,7 @@ HEADS = {"Damage Profiles", "Pre-patch", "Post-patch", "Pre", "Post", "% Change"
          "Weapon", "Adjustments", "Adjustments:", "Barrels", "Rear Grips", "Ammunition", "Not Specified", "→"}
 CLASSES = {"Assault Rifle": "ar", "SMG": "smg", "Shotgun": "shotgun", "LMG": "lmg", "Marksman Rifle": "marksman", "Sniper Rifle": "sniper", "Pistol": "pistol", "Launcher": "launcher"}
 ARMS, LEGS = ("Upper Arm", "Lower Arm", "Hand"), ("Upper Leg", "Lower Leg", "Foot")
-LOWER_IS_BETTER = re.compile(r"aim down|leave the sights|recoil|kick|flinch received|penalty", re.I)
+LOWER_IS_BETTER = re.compile(r"aim down|leave the sights|recoil|kick|flinch received|penalty|\btime\b|delay|spread|sway", re.I)
 CHANGE = re.compile(r"-|No Change|Removed|New|-?[\d.]+ ?%?[ ↑↓⇧⇩]*|%[↑↓]")
 
 
@@ -63,8 +64,9 @@ def value(label, text):
     if "Damage" in label and "Multiplier" not in label:
         n = number(text)
         if n is None: return text
-        if "Range" in label: return f"{short(round(n if text.endswith(' m') else n * 0.0254, 2))} m"
-        return short(round(n / 0.0254) if text.endswith(" m") else n)
+        metres = re.fullmatch(r"[\d.]+ ?m", text)
+        if "Range" in label: return f"{short(round(n if metres else n * 0.0254, 2))} m"
+        return short(round(n / 0.0254) if metres else n)
     unit = re.search(r" \((ms|m/s|%)\)$", label)
     return text + ("%" if unit[1] == "%" else f" {unit[1]}") if unit and re.fullmatch(r"[\d.]+", text) else re.sub(r"(?<=\d)(ms|s)$", r" \1", text)
 
@@ -96,7 +98,10 @@ class Notes:
         rest = re.sub(r"\s*\b(Weapon|Ap+ex|Attach[a-z]*|Ad[a-z]*ments?)\b", "", title).strip(" -")
         if re.search(r"\bAp+ex\b", title):
             own = lambda n: plain(n).replace(plain(weapon["name"]), "") or plain(n)
-            return weapon["id"], max(weapon["apex"], key=lambda a: difflib.SequenceMatcher(None, own(a["name"]), own(rest)).ratio())["id"], None
+            alike = lambda a: difflib.SequenceMatcher(None, own(a["name"]), own(rest)).ratio()
+            best = max(weapon["apex"], key=alike, default=None)
+            # One that our data does not have yet must not end up under the name of another.
+            return (weapon["id"], best["id"], None) if best and alike(best) > 0.6 else None
         if m := re.search(r"only apply to the (.+?)\.?$", title): return weapon["id"], None, m[1]
         # Their spelling varies ("Cronent Squall").
         same = " - " not in rest and difflib.SequenceMatcher(None, plain(rest), plain(weapon["name"])).ratio() > 0.8
@@ -133,6 +138,7 @@ class Notes:
                 continue
             elif weapon and (after in ("Damage Profiles", "Pre-patch", "Pre", "Location Modifiers", "Hit Location Modifiers") and t not in HEADS or re.search(r"(Ad[a-z]*ments|Attach[a-z]*)$", t) and t not in HEADS or t.startswith("The below changes only apply to")):
                 flush(); target = self.target(weapon, t)
+                if not target: self.unread.append((day, f"unknown Apex attachment {t!r}"))
             elif target and (m := re.fullmatch(r"(.+?) (?:in|de)creased from (.+?) to (.+?)\.?", t)): rows[m[1]] = (m[2], m[3])
             elif target and (m := re.fullmatch(r"(.+?) (in|de)creased by ([\d.]+) ?%\.?", t)): rows[m[1]] = (None, ("+" if m[2] == "in" else "-") + m[3] + "%")
             elif target and target[0] == "attachments" and (m := re.fullmatch(r"(In|De)crease to (.+) by ([\d.]+)%", after)):
@@ -142,6 +148,22 @@ class Notes:
             i += 1
         flush()
 
+    def stored(self, wid, apex):
+        """The profile as the data has it, so that a page only changes what it names. `since`: what is older is in there already."""
+        weapon = next((w for w in self.weapons if w["id"] == wid), {})
+        damage = (next((a for a in weapon.get("apex", []) if a["id"] == apex), {}) if apex else weapon).get("damage")
+        p = {"amount": {}, "until": {}, "times": {}, "day": "", "full": False, "since": ""}
+        if not damage: return p
+        for n, s in enumerate(damage["steps"]):
+            key = 99 if n == len(damage["steps"]) - 1 else n
+            p["amount"][key] = s["amount"]
+            if s.get("until") is not None: p["until"][key] = s["until"]
+        for name, n in (damage.get("times") or {}).items():
+            joints = {"arms": ARMS, "legs": LEGS}.get(name)
+            for j in [f"{side} {j}" for side in ("Left", "Right") for j in joints] if joints else [{"chest": "Upper Torso", "stomach": "Lower Torso"}.get(name, name.capitalize())]: p["times"][j] = n
+        source = ((weapon.get("values") or {}).get("damage") or {}).get("sources") or [{"date": ""}]
+        return p | {"full": True, "since": source[0]["date"], "day": source[0]["date"]}
+
     def finish(self):
         """Oldest day first, while a page starts with the newest."""
         for day, target, rows in sorted(self.tables, key=lambda t: t[0]): self.take(day, target, rows)
@@ -149,7 +171,11 @@ class Notes:
     def take(self, day, target, rows):
         """One table: keeps what changed, and carries the damage profile on."""
         wid, apex, part = target
-        profile = self.profiles.setdefault((wid, apex), {"amount": {}, "until": {}, "times": {}, "day": day, "full": False}) if part is None and not wid.startswith("class-") and wid != "attachments" else None
+        profile = None
+        if part is None and not wid.startswith("class-") and wid != "attachments":
+            if (wid, apex) not in self.profiles: self.profiles[(wid, apex)] = self.stored(wid, apex)
+            profile = self.profiles[(wid, apex)]
+            if day < profile["since"]: profile = None
         found = []
         for text, (old, new) in rows.items():
             name, place = label(text)
@@ -157,7 +183,7 @@ class Notes:
             if place and profile is not None:
                 kind, key = place
                 known = profile[kind].get(key)
-                if known is not None and a is not None and known != number(a): self.surprises.append(f"{day} {wid}{'/' + apex if apex else ''} {name}: we had {short(known)}, the notes start from {a}")
+                if known is not None and a is not None and known not in (number(a), number(b or "")): self.surprises.append(f"{day} {wid}{'/' + apex if apex else ''} {name}: we had {short(known)}, the notes start from {a}")
                 if b is None: profile[kind].pop(key, None)
                 else: profile[kind][key] = number(b)
                 if key == 0 and kind == "amount": profile["full"] = True
@@ -188,6 +214,8 @@ class Notes:
         times = {}
         for name, n in p["times"].items():
             joint = name.split(" ", 1)[-1]
+            # A change of the upper arms alone is no value of the whole arm.
+            if any(joint in all_ and not all(f"{side} {j}" in p["times"] for side in ("Left", "Right") for j in all_) for all_ in (ARMS, LEGS)): continue
             times.setdefault("arms" if joint in ARMS else "legs" if joint in LEGS else {"Upper Torso": "chest", "Lower Torso": "stomach"}.get(name, name.lower()), set()).add(n)
         return {"steps": [{"amount": int(p["amount"][s]), **({"until": p["until"][s]} if s != 99 else {})} for s in steps],
                 **({"times": {k: v.pop() for k, v in sorted(times.items()) if len(v) == 1}} if times else {})}
@@ -206,9 +234,12 @@ def main(paths):
     for d in files.values():
         for w in d["weapons"]:
             for owner, key in [(w, (w["id"], None))] + [(a, (w["id"], a["id"])) for a in w["apex"]]:
-                if (damage := notes.damage(key)) is None: continue
+                if (damage := notes.damage(key)) is None:
+                    if (key in notes.profiles) and any(notes.profiles[key][k] for k in ("amount", "until", "times")): print("NOT CARRIED OVER", *filter(None, key), "the notes name single values, but not the whole damage by distance")
+                    continue
                 owner["damage"] = damage
                 day = notes.profiles[key]["day"]
+                if day not in url: continue
                 if owner is w: w["values"] = dict(sorted({**(w.get("values") or {}), "damage": {"standing": "official", "sources": [{"url": url[day], "date": day}]}}.items()))
     path = DATA / "patches.json"
     patches = json.loads(path.read_text(encoding="utf-8"))
@@ -216,8 +247,10 @@ def main(paths):
         patch = next((p for p in patches["patches"] if p["date"] == day), None)
         if patch is None: patches["patches"].append(patch := {"date": day, "title": "Weapon tuning", "url": "", "affects": []})
         patch["url"] = url[day]
-        patch["affects"] = sorted({r["id"] for r in rows}) + [a for a in patch["affects"] if a == "maps"]
-        patch["changes"] = rows
+        # What somebody added by hand stays.
+        patch["affects"] = sorted({r["id"] for r in rows}) + [a for a in patch["affects"] if a not in {r["id"] for r in rows}]
+        named = lambda r: (r["id"], r.get("apex"), r.get("part"), r["name"])
+        patch["changes"] = rows + [c for c in patch.get("changes") or [] if named(c) not in {named(r) for r in rows}]
     patches["patches"].sort(key=lambda p: p["date"], reverse=True)
     for p, d in [*files.items(), (path, patches)]: p.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     for s in notes.surprises: print("UNANNOUNCED", s)

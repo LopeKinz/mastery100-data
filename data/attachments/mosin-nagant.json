@@ -2,7 +2,7 @@
  "weapon": "mosin-nagant",
  "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others.",
  "sources": [
   {
    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/mosin-nagant/stats",
@@ -153,7 +153,7 @@
    "id": "ds-rkt-90-mosin-nagant",
    "level": 22,
    "change": {
-    "accuracy": 1,
+    "accuracy": 3,
     "handling": -3
    }
   },
@@ -162,7 +162,7 @@
    "level": 35,
    "change": {
     "range": 10,
-    "accuracy": 4,
+    "accuracy": 5,
     "mobility": -4,
     "handling": -5
    }
@@ -170,8 +170,7 @@
   {
    "id": "770-underbite",
    "change": {
-    "damage": 6,
-    "range": 2
+    "damage": 6
    }
   },
   {
@@ -179,7 +178,7 @@
    "level": 38,
    "change": {
     "range": -3,
-    "accuracy": 1
+    "accuracy": 2
    }
   },
   {
@@ -194,24 +193,24 @@
    "id": "field-tac-1-4-comp",
    "level": 11,
    "change": {
-    "accuracy": 5,
+    "accuracy": 8,
     "handling": -2
    }
   },
   {
    "id": "usenko-308-1l",
    "change": {
-    "accuracy": 3
+    "accuracy": 2
    }
   },
   {
    "id": "mosin-s762-barrel",
    "level": 61,
    "change": {
-    "range": -8,
+    "range": -11,
     "accuracy": -1,
     "mobility": 6,
-    "handling": 6
+    "handling": 8
    }
   },
   {
@@ -221,25 +220,25 @@
     "range": 13,
     "accuracy": 2,
     "mobility": -4,
-    "handling": -5
+    "handling": -6
    }
   },
   {
    "id": "762-dozor-barrel",
    "level": 42,
    "change": {
-    "accuracy": -6,
-    "mobility": 9,
-    "handling": 4
+    "accuracy": -7,
+    "mobility": 8,
+    "handling": 3
    }
   },
   {
    "id": "sa-lyr-762-barrel",
    "level": 14,
    "change": {
-    "accuracy": 11,
+    "accuracy": 12,
     "mobility": -4,
-    "handling": -2
+    "handling": -3
    }
   },
   {
@@ -288,38 +287,44 @@
    "change": {
     "mobility": -2,
     "handling": -1
-   }
+   },
+   "rounds": 7,
+   "reserve": 28
   },
   {
    "id": "10-round-mag-mosin-nagant",
    "level": 10,
    "change": {
-    "mobility": -3,
-    "handling": -1
-   }
+    "mobility": -2,
+    "handling": -2
+   },
+   "rounds": 10,
+   "reserve": 40
   },
   {
    "id": "tv-light-7-bolt",
-   "level": 58
+   "level": 58,
+   "fireRate": 55
   },
   {
    "id": "mn-bch3-heavy-bolt",
-   "level": 8
+   "level": 8,
+   "fireRate": 42
   },
   {
    "id": "no-stock-mosin-nagant",
    "level": 50,
    "change": {
     "accuracy": -10,
-    "mobility": 8,
-    "handling": 8
+    "mobility": 10,
+    "handling": 10
    }
   },
   {
    "id": "lockwood-eagle-stock",
    "level": 28,
    "change": {
-    "accuracy": 6,
+    "accuracy": 7,
     "handling": -3
    }
   },
@@ -328,7 +333,7 @@
    "level": 6,
    "change": {
     "accuracy": -3,
-    "handling": 4
+    "handling": 5
    }
   },
   {
@@ -364,7 +369,7 @@
   {
    "id": "7-62x54mmr-armor-piercing",
    "change": {
-    "damage": 3
+    "damage": 5
    }
   },
   {
@@ -382,7 +387,7 @@
   {
    "id": "7-62x54mmr-frangible",
    "change": {
-    "damage": -2
+    "damage": -3
    }
   },
   {

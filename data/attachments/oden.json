@@ -2,7 +2,7 @@
  "weapon": "oden",
  "asOf": "2026-12-19",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from what the Gunsmith prints under them. Checked with example builds of this weapon: a whole build is off by about one point per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon: what 129 example builds fix is taken from them, the rest follows from what the Gunsmith prints. The builds of this weapon then come out exactly.",
  "sources": [
   {
    "url": "https://codcentral.net/mw4-weapons/oden/",
@@ -183,7 +183,7 @@
    "id": "schlager-operator-s70",
    "level": 28,
    "change": {
-    "accuracy": 1,
+    "accuracy": 3,
     "handling": -3
    }
   },
@@ -191,8 +191,8 @@
    "id": "tv-multical-77",
    "change": {
     "range": 10,
-    "accuracy": 4,
-    "mobility": -3,
+    "accuracy": 5,
+    "mobility": -4,
     "handling": -5
    }
   },
@@ -200,8 +200,7 @@
    "id": "brch-9-v-2",
    "level": 42,
    "change": {
-    "damage": 6,
-    "range": 2
+    "damage": 6
    }
   },
   {
@@ -223,14 +222,14 @@
   {
    "id": "k41a2-comp",
    "change": {
-    "accuracy": 7,
+    "accuracy": 8,
     "handling": -2
    }
   },
   {
    "id": "vgd-11-flash",
    "change": {
-    "accuracy": 3
+    "accuracy": 2
    }
   },
   {
@@ -238,7 +237,7 @@
    "level": 33,
    "change": {
     "range": -8,
-    "accuracy": -1,
+    "accuracy": -2,
     "mobility": 6,
     "handling": 6
    }
@@ -247,10 +246,10 @@
    "id": "gl-block-12",
    "level": 56,
    "change": {
-    "range": 11,
+    "range": 13,
     "accuracy": 2,
-    "mobility": -3,
-    "handling": -4
+    "mobility": -4,
+    "handling": -5
    }
   },
   {
@@ -258,7 +257,7 @@
    "level": 5,
    "change": {
     "range": 11,
-    "accuracy": 8,
+    "accuracy": 7,
     "mobility": -6,
     "handling": -7
    }
@@ -318,7 +317,9 @@
    "change": {
     "mobility": -3,
     "handling": -2
-   }
+   },
+   "rounds": 30,
+   "reserve": 120
   },
   {
    "id": "kv-r98-comb",
@@ -332,7 +333,7 @@
    "id": "nxk-9f-comb",
    "level": 2,
    "change": {
-    "accuracy": 6,
+    "accuracy": 5,
     "mobility": -1
    }
   },
@@ -340,7 +341,7 @@
    "id": "gl-hox-20-stock",
    "level": 44,
    "change": {
-    "accuracy": -4,
+    "accuracy": -3,
     "mobility": 6
    }
   },
@@ -357,7 +358,7 @@
    "level": 3,
    "change": {
     "accuracy": 6,
-    "mobility": -2
+    "mobility": -1
    }
   },
   {

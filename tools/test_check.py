@@ -51,6 +51,17 @@ MISTAKES = [
     ("camos.json", lambda d: d["stages"].pop(8), "the app needs 'gold'"),
     ("cards.json", lambda d: first(d)["cards"][0].update(tiers=[20, 60, 50, 300]), "tiers must rise"),
     ("tasks.json", lambda d: d["kinds"][0].update(tips=["Siehe https://example.com"]), "leftover"),
+    ("weapons/launcher.json", lambda d: weapon("pila")(d).update(maxLevel=0), "the highest level is at least 1"),
+    ("weapons/ar.json", lambda d: weapon("m4")(d).update(stats={"damage": 26, "range": 45}), "all five bars or none"),
+    ("weapons/ar.json", lambda d: weapon("han-86")(d)["special"][0].update(id="gold"), "belongs to a camo that all weapons share"),
+    ("weapons/ar.json", lambda d: weapon("han-86")(d)["damage"]["steps"][0].update(until=float("nan")), "NaN is no number"),
+    ("weapons/ar.json", lambda d: weapon("m4")(d).update(fireRate=10 ** 20), "must be int"),
+    ("attachments/m4.json", lambda d: d["attachments"][0].update(id="no-such-part"), "unknown 'no-such-part'"),
+    ("attachments/m4.json", lambda d: d["attachments"][0].update(level=99), "lies above the highest level 72"),
+    ("attachments/m4.json", lambda d: d["attachments"][0].update(needs=["hanbit-lightning-7-465mm"]), "nothing it needs fits on this weapon"),
+    ("attachments/m4.json", lambda d: d["attachments"].append(dict(d["attachments"][0])), "listed twice"),
+    ("attachments.json", lambda d: by_id(d["attachments"], "akimbo").update(blocks=["optics"]), "unknown 'optics'"),
+    ("events.json", lambda d: by_id(d["events"], "joint-fire").pop("repeats"), "'every' needs"),
 ]
 
 

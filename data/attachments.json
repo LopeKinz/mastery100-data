@@ -5,6 +5,7 @@
    "name": "Slimline Elite",
    "slot": "optic",
    "type": "Mini Reflex",
+   "text": "1x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -29,6 +30,7 @@
    "name": "IOTA-D",
    "slot": "optic",
    "type": "Mini Reflex",
+   "text": "1x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -53,6 +55,7 @@
    "name": "ZLR Type C",
    "slot": "optic",
    "type": "Mini Reflex",
+   "text": "1x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -77,6 +80,7 @@
    "name": "SZ Prima-4 Dot",
    "slot": "optic",
    "type": "Mini Reflex",
+   "text": "1x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -101,6 +105,7 @@
    "name": "SZ Micro D-3",
    "slot": "optic",
    "type": "Reflex",
+   "text": "1x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -125,6 +130,7 @@
    "name": "VLK Trimmer",
    "slot": "optic",
    "type": "Reflex",
+   "text": "1x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -149,6 +155,7 @@
    "name": "SZ SRE-7",
    "slot": "optic",
    "type": "Reflex",
+   "text": "1x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -173,6 +180,7 @@
    "name": "FJX 708 Pro",
    "slot": "optic",
    "type": "Reflex",
+   "text": "1x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -459,6 +467,7 @@
    "traits": [
     "scope"
    ],
+   "text": "7x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -486,6 +495,7 @@
    "traits": [
     "scope"
    ],
+   "text": "8x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -514,6 +524,7 @@
     "scope",
     "thermal"
    ],
+   "text": "7x zoom. Shows enemies by their heat.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -541,6 +552,7 @@
    "traits": [
     "scope"
    ],
+   "text": "4x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -568,6 +580,7 @@
    "traits": [
     "scope"
    ],
+   "text": "7x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -1033,7 +1046,7 @@
    "slot": "underbarrel",
    "type": "Underbarrel Shotgun",
    "traits": [
-    "launcher"
+    "underbarrel-shotgun"
    ],
    "pros": [],
    "cons": [],
@@ -1519,12 +1532,13 @@
   },
   {
    "id": "bruen-field-op",
-   "name": "Bruen Field-Op",
+   "name": "Bruen Field-OP",
    "slot": "optic",
    "type": "Pistol Scope",
    "traits": [
     "scope"
    ],
+   "text": "4x zoom.",
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -1859,7 +1873,8 @@
    "blocks": [
     "barrel"
    ],
-   "text": "Reward of an event in Season 1 Reloaded.",
+   "how": "Wager Match event of Season 1. It is over, but the Armory still has it.",
+   "text": "Rebuilds the pistol and adds a rail for sights.",
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -2706,6 +2721,7 @@
    "traits": [
     "scope"
    ],
+   "text": "10x zoom.",
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -2725,6 +2741,7 @@
    "traits": [
     "scope"
    ],
+   "text": "9x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -2749,6 +2766,7 @@
     "scope",
     "thermal"
    ],
+   "text": "8x zoom. Shows enemies by their heat.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -2796,6 +2814,7 @@
     "scope",
     "thermal"
    ],
+   "text": "12x zoom. Shows enemies by their heat.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -2819,6 +2838,7 @@
    "traits": [
     "scope"
    ],
+   "text": "12x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -2884,6 +2904,7 @@
    "traits": [
     "scope"
    ],
+   "text": "4x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -2907,6 +2928,7 @@
    "traits": [
     "scope"
    ],
+   "text": "9x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -2930,6 +2952,7 @@
    "traits": [
     "scope"
    ],
+   "text": "8x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -2953,6 +2976,7 @@
    "traits": [
     "scope"
    ],
+   "text": "9x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -2976,6 +3000,7 @@
    "traits": [
     "scope"
    ],
+   "text": "4x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -3419,7 +3444,7 @@
    "slot": "underbarrel",
    "type": "Underbarrel Shotgun",
    "traits": [
-    "launcher"
+    "underbarrel-shotgun"
    ],
    "pros": [],
    "cons": [],
@@ -3811,7 +3836,7 @@
    "slot": "underbarrel",
    "type": "Underbarrel Shotgun",
    "traits": [
-    "launcher"
+    "underbarrel-shotgun"
    ],
    "pros": [],
    "cons": [],
@@ -4384,7 +4409,7 @@
    "slot": "underbarrel",
    "type": "Underbarrel Shotgun",
    "traits": [
-    "launcher"
+    "underbarrel-shotgun"
    ],
    "pros": [],
    "cons": [],
@@ -5213,6 +5238,7 @@
    "slot": "guard",
    "type": "Tactical Guard",
    "traits": [
+    "scope",
     "thermal"
    ],
    "blocks": [
@@ -5358,7 +5384,7 @@
   },
   {
    "id": "75-round-box-mag",
-   "name": "75 Round BOX Mag",
+   "name": "75 Round Box Mag",
    "slot": "magazine",
    "type": "Small Magazine",
    "pros": [],
@@ -5378,7 +5404,7 @@
   },
   {
    "id": "150-round-box-mag",
-   "name": "150 Round BOX Mag",
+   "name": "150 Round Box Mag",
    "slot": "magazine",
    "type": "Extended Magazine",
    "traits": [
@@ -5524,7 +5550,7 @@
   },
   {
    "id": "chainsaw-grip",
-   "name": "Chainsaw Grip",
+   "name": "ChainSAW Grip",
    "slot": "stock",
    "type": "Chainsaw Grip",
    "blocks": [
@@ -5533,7 +5559,7 @@
     "rear-grip",
     "underbarrel"
    ],
-   "text": "Reward of an event in Season 1 Reloaded.",
+   "how": "Wager Match event of Season 1. It is over, but the Armory still has it.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -5658,7 +5684,7 @@
    "slot": "underbarrel",
    "type": "Underbarrel Shotgun",
    "traits": [
-    "launcher"
+    "underbarrel-shotgun"
    ],
    "pros": [],
    "cons": [],
@@ -6287,6 +6313,7 @@
    "traits": [
     "scope"
    ],
+   "text": "5x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -6477,7 +6504,7 @@
   },
   {
    "id": "sa-one-tap",
-   "name": "SA ONE TAP",
+   "name": "SA One Tap",
    "slot": "muzzle",
    "type": "Flash Hider",
    "pros": [],
@@ -6915,7 +6942,8 @@
    "name": "Hanbit 74U 206mm",
    "slot": "barrel",
    "type": "Short Barrel",
-   "text": "Reward of an event in Season 1 Reloaded.",
+   "how": "Wager Match event of Season 1, which is over.",
+   "text": "Belongs to the Kastov 545.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -6976,7 +7004,8 @@
    "name": "Stovl 206mm Agro",
    "slot": "barrel",
    "type": "Light Short Barrel",
-   "text": "Reward of an event in Season 1 Reloaded.",
+   "how": "Wager Match event of Season 1, which is over.",
+   "text": "Belongs to the Kastov 545.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -7067,7 +7096,7 @@
    "slot": "underbarrel",
    "type": "Underbarrel Shotgun",
    "traits": [
-    "launcher"
+    "underbarrel-shotgun"
    ],
    "pros": [],
    "cons": [],
@@ -7484,6 +7513,7 @@
    "name": "Custom Ironsights",
    "slot": "optic",
    "type": "Iron Sights",
+   "text": "1x zoom.",
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -8355,7 +8385,7 @@
    "slot": "underbarrel",
    "type": "Underbarrel Shotgun",
    "traits": [
-    "launcher"
+    "underbarrel-shotgun"
    ],
    "pros": [],
    "cons": [],
@@ -8965,6 +8995,7 @@
    "name": "KV Corsac Holo",
    "slot": "optic",
    "type": "Holo",
+   "text": "3x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -9188,6 +9219,7 @@
    "name": "CP37 Grip",
    "slot": "rear-grip",
    "type": "Tactical Grip",
+   "text": "Takes away the single action mode.",
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -9351,6 +9383,7 @@
    "traits": [
     "scope"
    ],
+   "text": "9x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -9374,6 +9407,7 @@
    "traits": [
     "scope"
    ],
+   "text": "9x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -9901,7 +9935,7 @@
    "slot": "underbarrel",
    "type": "Underbarrel Shotgun",
    "traits": [
-    "launcher"
+    "underbarrel-shotgun"
    ],
    "pros": [],
    "cons": [],
@@ -10150,6 +10184,7 @@
     "scope",
     "thermal"
    ],
+   "text": "8x zoom. Shows enemies by their heat.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -10173,6 +10208,7 @@
    "traits": [
     "scope"
    ],
+   "text": "9x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -11347,9 +11383,6 @@
    "name": "Bryson Sidewinder",
    "slot": "comb",
    "type": "Ammo Comb",
-   "needs": [
-    "tv-xr-14-kilo"
-   ],
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -11366,9 +11399,6 @@
    "name": "LM Stock Sleeve",
    "slot": "comb",
    "type": "Ergonomic Comb",
-   "needs": [
-    "tv-xr-14-kilo"
-   ],
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -11385,9 +11415,6 @@
    "name": "Sakin V14 Tactical",
    "slot": "comb",
    "type": "Heavy Comb",
-   "needs": [
-    "tv-xr-14-kilo"
-   ],
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -11515,6 +11542,9 @@
    "name": "Rushline L-Watt20",
    "slot": "guard",
    "type": "Tactical Guard",
+   "traits": [
+    "visible-laser"
+   ],
    "blocks": [
     "laser"
    ],
@@ -11756,6 +11786,9 @@
    "type": "Akimbo",
    "traits": [
     "akimbo"
+   ],
+   "blocks": [
+    "optic"
    ],
    "pros": [],
    "cons": [],
@@ -13060,6 +13093,7 @@
    "traits": [
     "scope"
    ],
+   "text": "4x zoom.",
    "pros": [],
    "cons": [],
    "standing": "two-sources",
@@ -13112,6 +13146,7 @@
    "name": "Ballistarc Dreadline 80",
    "slot": "barrel",
    "type": "Heavy Barrel",
+   "text": "Has a rail for an underbarrel.",
    "pros": [],
    "cons": [],
    "standing": "one-source",
@@ -13579,6 +13614,48 @@
    "sources": [
     {
      "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/x-58-nyx/stats",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "hurricane-grip",
+   "name": "Hurricane Grip",
+   "slot": "underbarrel",
+   "type": "Custom Grip",
+   "text": "Only for the M4 Hurricane.",
+   "pros": [],
+   "cons": [],
+   "standing": "two-sources",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/m4/",
+     "date": "2026-12-19"
+    },
+    {
+     "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/m4/stats",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "id": "hurricane-stock",
+   "name": "Hurricane Stock",
+   "slot": "stock",
+   "type": "Custom Stock",
+   "text": "Only for the M4 Hurricane.",
+   "pros": [],
+   "cons": [],
+   "standing": "two-sources",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://codcentral.net/mw4-weapons/m4/",
+     "date": "2026-12-19"
+    },
+    {
+     "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/m4/stats",
      "date": "2026-12-15"
     }
    ]

@@ -13,7 +13,7 @@
    "stats": {
     "damage": 27,
     "range": 49,
-    "accuracy": 57,
+    "accuracy": 55,
     "mobility": 58,
     "handling": 62
    },
@@ -64,7 +64,7 @@
       "barrel"
      ],
      "change": {
-      "accuracy": 18,
+      "accuracy": 17,
       "mobility": -4,
       "handling": -13
      },
@@ -189,6 +189,20 @@
       {
        "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
        "date": "2026-12-14"
+      }
+     ]
+    },
+    "stats": {
+     "standing": "one-source",
+     "note": "Accuracy was 57 until early December. COD Central saw it change, the patch notes do not name it.",
+     "sources": [
+      {
+       "url": "https://codcentral.net/mw4-weapons/han-86/",
+       "date": "2026-12-19"
+      },
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/",
+       "date": "2026-12-22"
       }
      ]
     }
@@ -501,13 +515,18 @@
         "amount": 20
        }
       ]
-     }
+     },
+     "change": {
+      "damage": 7,
+      "range": -4
+     },
+     "note": "Its change of the bars is calculated from example builds."
     },
     {
      "id": "hyeon-auto",
      "name": "Hyeon Auto",
      "text": "Makes the Hyeon Burst fully automatic.",
-     "how": "Wager Match event, Season 1",
+     "how": "Wager Match event of Season 1. It is over, but the Armory still has it.",
      "blocks": [],
      "damage": {
       "steps": [
@@ -941,7 +960,7 @@
      "id": "kastov-545",
      "name": "Kastov 545",
      "text": "Rebuilds the rifle for 5.45x39mm: smoother handling and faster follow-up shots.",
-     "how": "Wager Match event, Season 1",
+     "how": "Wager Match event of Season 1. It is over, but the Armory still has it.",
      "blocks": [],
      "damage": {
       "steps": [
@@ -957,7 +976,15 @@
         "amount": 19
        }
       ]
-     }
+     },
+     "change": {
+      "damage": -2,
+      "range": -6,
+      "accuracy": 6,
+      "mobility": 7,
+      "handling": 6
+     },
+     "note": "Its change of the bars is calculated from example builds."
     }
    ],
    "military": [

@@ -2,7 +2,7 @@
  "weapon": "signal-50",
  "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others.",
  "sources": [
   {
    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/signal-50/stats",
@@ -29,7 +29,7 @@
    "id": "gw-lowe-55",
    "level": 15,
    "change": {
-    "accuracy": -9,
+    "accuracy": -8,
     "handling": 1
    }
   },
@@ -37,7 +37,7 @@
    "id": "corio-d51-scope",
    "level": 26,
    "change": {
-    "accuracy": -9,
+    "accuracy": -8,
     "handling": 1
    }
   },
@@ -65,8 +65,8 @@
    "id": "corvus-avis-0",
    "level": 62,
    "change": {
-    "accuracy": -9,
-    "handling": 3
+    "accuracy": -8,
+    "handling": 7
    }
   },
   {
@@ -82,7 +82,7 @@
    "id": "luca-stormwatch",
    "level": 50,
    "change": {
-    "accuracy": -9,
+    "accuracy": -8,
     "handling": 1
    }
   },
@@ -94,7 +94,7 @@
   {
    "id": "schlager-indigo-rf",
    "change": {
-    "accuracy": -9,
+    "accuracy": -8,
     "handling": 1
    }
   },
@@ -107,7 +107,7 @@
    "id": "hanbit-3080-fireline",
    "level": 16,
    "change": {
-    "handling": 3
+    "handling": 7
    }
   },
   {
@@ -188,14 +188,14 @@
    "level": 2,
    "change": {
     "accuracy": 6,
-    "handling": -1
+    "handling": -2
    }
   },
   {
    "id": "fss-des-tac70",
    "level": 13,
    "change": {
-    "accuracy": 2,
+    "accuracy": 3,
     "handling": -3
    }
   },
@@ -204,55 +204,54 @@
    "level": 60,
    "change": {
     "range": 10,
-    "accuracy": 4,
+    "accuracy": 5,
     "mobility": -4,
-    "handling": -4
+    "handling": -5
    }
   },
   {
    "id": "cronen-jab-60",
    "level": 17,
    "change": {
-    "damage": 6,
-    "range": 2
+    "damage": 6
    }
   },
   {
    "id": "fss-moodkiller",
    "change": {
     "range": -3,
-    "accuracy": 1
+    "accuracy": 2
    }
   },
   {
    "id": "lm-deadstop-99",
    "change": {
     "accuracy": 7,
-    "handling": -1
+    "handling": -2
    }
   },
   {
    "id": "bl-a5-comp",
    "level": 24,
    "change": {
-    "accuracy": 7,
-    "handling": -1
+    "accuracy": 8,
+    "handling": -2
    }
   },
   {
    "id": "ds-op-67m-flash",
    "change": {
-    "accuracy": 3
+    "accuracy": 2
    }
   },
   {
    "id": "s50-sb-gen-2-22",
    "level": 39,
    "change": {
-    "range": -8,
+    "range": -9,
     "accuracy": -1,
-    "mobility": 7,
-    "handling": 6
+    "mobility": 6,
+    "handling": 10
    }
   },
   {
@@ -261,17 +260,17 @@
    "change": {
     "range": 13,
     "accuracy": 2,
-    "mobility": -5,
-    "handling": -6
+    "mobility": -4,
+    "handling": -10
    }
   },
   {
    "id": "tv-icarus-50-24-5",
    "level": 57,
    "change": {
-    "accuracy": -6,
-    "mobility": 10,
-    "handling": 4
+    "accuracy": -7,
+    "mobility": 8,
+    "handling": 3
    }
   },
   {
@@ -280,15 +279,15 @@
    "change": {
     "range": 3,
     "accuracy": 10,
-    "mobility": -6,
-    "handling": -5
+    "mobility": -5,
+    "handling": -8
    }
   },
   {
    "id": "fss-fireline-grip",
    "change": {
     "accuracy": 7,
-    "handling": -2
+    "handling": -4
    }
   },
   {
@@ -296,7 +295,7 @@
    "change": {
     "accuracy": 6,
     "mobility": 2,
-    "handling": -1
+    "handling": -3
    }
   },
   {
@@ -316,7 +315,7 @@
    "change": {
     "accuracy": 5,
     "mobility": 3,
-    "handling": -1
+    "handling": -2
    }
   },
   {
@@ -328,17 +327,21 @@
    "id": "5-round-mag",
    "level": 52,
    "change": {
-    "mobility": 2,
+    "mobility": 1,
     "handling": 4
-   }
+   },
+   "rounds": 5,
+   "reserve": 25
   },
   {
    "id": "8-round-mag",
    "level": 10,
    "change": {
     "mobility": -1,
-    "handling": -1
-   }
+    "handling": -2
+   },
+   "rounds": 8,
+   "reserve": 32
   },
   {
    "id": "exp-trim-54f",
@@ -352,8 +355,8 @@
    "id": "corvus-op-one-v-4",
    "level": 23,
    "change": {
-    "accuracy": 4,
-    "handling": -2
+    "accuracy": 5,
+    "handling": -3
    }
   },
   {
@@ -368,7 +371,7 @@
    "level": 47,
    "change": {
     "accuracy": -3,
-    "mobility": 10
+    "mobility": 8
    }
   },
   {
@@ -384,7 +387,7 @@
    "level": 9,
    "change": {
     "accuracy": 6,
-    "mobility": -2
+    "mobility": -1
    }
   },
   {
@@ -418,14 +421,14 @@
    "id": "50-cal-armor-piercing",
    "level": 6,
    "change": {
-    "damage": 6
+    "damage": 5
    }
   },
   {
    "id": "50-cal-frangible",
    "level": 31,
    "change": {
-    "damage": -2
+    "damage": -3
    }
   },
   {

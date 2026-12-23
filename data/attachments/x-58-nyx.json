@@ -2,7 +2,7 @@
  "weapon": "x-58-nyx",
  "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others.",
  "sources": [
   {
    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/x-58-nyx/stats",
@@ -134,7 +134,7 @@
    "change": {
     "range": -7,
     "accuracy": -1,
-    "mobility": 5,
+    "mobility": 6,
     "handling": 6
    }
   },
@@ -144,7 +144,7 @@
    "change": {
     "range": 13,
     "accuracy": 2,
-    "mobility": -3,
+    "mobility": -4,
     "handling": -6
    }
   },
@@ -152,9 +152,9 @@
    "id": "doksa-4f-305mm",
    "level": 37,
    "change": {
-    "accuracy": -6,
+    "accuracy": -7,
     "mobility": 8,
-    "handling": 4
+    "handling": 3
    }
   },
   {
@@ -163,15 +163,15 @@
    "change": {
     "range": 3,
     "accuracy": 10,
-    "mobility": -5,
-    "handling": -5
+    "mobility": -6,
+    "handling": -4
    }
   },
   {
    "id": "fss-fireline-grip",
    "change": {
     "accuracy": 7,
-    "handling": -5
+    "handling": -4
    }
   },
   {
@@ -198,15 +198,17 @@
    "id": "60-round-mag-x-58-nyx",
    "level": 9,
    "change": {
-    "mobility": -4,
-    "handling": -4
-   }
+    "mobility": -3,
+    "handling": -3
+   },
+   "rounds": 60,
+   "reserve": 240
   },
   {
    "id": "bok-980",
    "level": 20,
    "change": {
-    "accuracy": -3,
+    "accuracy": -2,
     "handling": 3
    }
   },
@@ -214,7 +216,7 @@
    "id": "mugi-050-t-grip",
    "level": 6,
    "change": {
-    "accuracy": 4,
+    "accuracy": 5,
     "handling": -3
    }
   },
@@ -229,9 +231,9 @@
    "id": "no-stock-x-58-nyx",
    "level": 17,
    "change": {
-    "accuracy": -9,
-    "mobility": 7,
-    "handling": 8
+    "accuracy": -10,
+    "mobility": 10,
+    "handling": 7
    }
   },
   {
@@ -247,7 +249,7 @@
    "level": 3,
    "change": {
     "accuracy": -3,
-    "mobility": 7
+    "mobility": 8
    }
   },
   {
@@ -319,9 +321,7 @@
   {
    "id": "5-8x21mm-frangible",
    "level": 49,
-   "change": {
-    "damage": -3
-   }
+   "change": {}
   },
   {
    "id": "5-8x21mm-overpressured",

@@ -199,7 +199,24 @@
        "date": "2026-12-03"
       }
      ]
+    },
+    "stats": {
+     "standing": "one-source",
+     "note": "As the weapon came out. Tunings since then may have moved a bar.",
+     "sources": [
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/",
+       "date": "2026-12-22"
+      }
+     ]
     }
+   },
+   "stats": {
+    "damage": 54,
+    "range": 47,
+    "accuracy": 64,
+    "mobility": 46,
+    "handling": 46
    }
   },
   {
@@ -388,7 +405,24 @@
        "date": "2026-12-03"
       }
      ]
+    },
+    "stats": {
+     "standing": "one-source",
+     "note": "As the weapon came out. Tunings since then may have moved a bar.",
+     "sources": [
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/",
+       "date": "2026-12-22"
+      }
+     ]
     }
+   },
+   "stats": {
+    "damage": 78,
+    "range": 37,
+    "accuracy": 68,
+    "mobility": 62,
+    "handling": 65
    }
   },
   {
@@ -572,7 +606,24 @@
        "date": "2026-12-03"
       }
      ]
+    },
+    "stats": {
+     "standing": "one-source",
+     "note": "As the weapon came out. Tunings since then may have moved a bar.",
+     "sources": [
+      {
+       "url": "https://www.gamesatlas.com/cod-modern-warfare-4/weapons/",
+       "date": "2026-12-22"
+      }
+     ]
     }
+   },
+   "stats": {
+    "damage": 83,
+    "range": 59,
+    "accuracy": 71,
+    "mobility": 50,
+    "handling": 42
    }
   }
  ]

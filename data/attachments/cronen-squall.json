@@ -2,7 +2,7 @@
  "weapon": "cronen-squall",
  "asOf": "2026-12-19",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from what the Gunsmith prints under them. Checked with example builds of this weapon: a whole build is off by about one point per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon: what 129 example builds fix is taken from them, the rest follows from what the Gunsmith prints. The builds of this weapon then come out exactly.",
  "sources": [
   {
    "url": "https://codcentral.net/mw4-weapons/cronen-squall/",
@@ -141,7 +141,7 @@
   },
   {
    "id": "sz-micro-d-3",
-   "level": 23,
+   "level": 22,
    "change": {}
   },
   {
@@ -183,7 +183,7 @@
   {
    "id": "zlr-cold-echo",
    "change": {
-    "accuracy": 2,
+    "accuracy": 3,
     "handling": -3
    }
   },
@@ -192,7 +192,7 @@
    "level": 23,
    "change": {
     "range": 10,
-    "accuracy": 4,
+    "accuracy": 5,
     "mobility": -4,
     "handling": -5
    }
@@ -200,40 +200,39 @@
   {
    "id": "tv-bitelock",
    "change": {
-    "damage": 6,
-    "range": 2
+    "damage": 6
    }
   },
   {
    "id": "cronen-viel-68-suppressor",
    "level": 48,
    "change": {
-    "range": 11,
-    "accuracy": 1,
-    "mobility": -3,
-    "handling": -7
+    "range": 10,
+    "accuracy": 3,
+    "mobility": -2,
+    "handling": -4
    }
   },
   {
    "id": "sq68-large-brake",
    "level": 14,
    "change": {
-    "accuracy": 10,
-    "handling": -5
+    "accuracy": 6,
+    "handling": -8
    }
   },
   {
    "id": "het-s6-comp",
    "level": 2,
    "change": {
-    "accuracy": 6,
+    "accuracy": 8,
     "handling": -2
    }
   },
   {
    "id": "matuzek-blackveil",
    "change": {
-    "accuracy": 3
+    "accuracy": 2
    }
   },
   {
@@ -243,7 +242,7 @@
     "range": -9,
     "accuracy": -2,
     "mobility": 6,
-    "handling": 7
+    "handling": 6
    }
   },
   {
@@ -251,7 +250,7 @@
    "level": 35,
    "change": {
     "range": 4,
-    "accuracy": 11,
+    "accuracy": 10,
     "mobility": -5,
     "handling": -5
    }
@@ -262,7 +261,7 @@
    "change": {
     "accuracy": -7,
     "mobility": 8,
-    "handling": 4
+    "handling": 3
    }
   },
   {
@@ -270,7 +269,7 @@
    "level": 54,
    "change": {
     "range": 10,
-    "accuracy": 8,
+    "accuracy": 7,
     "mobility": -7,
     "handling": -7
    }
@@ -331,15 +330,20 @@
    "change": {
     "mobility": -2,
     "handling": -2
-   }
+   },
+   "rounds": 30,
+   "reserve": 120
   },
   {
    "id": "60-round-drum-cronen-squall",
    "level": 39,
    "change": {
-    "mobility": -3,
-    "handling": -2
-   }
+    "accuracy": 1,
+    "mobility": -5,
+    "handling": -5
+   },
+   "rounds": 60,
+   "reserve": 180
   },
   {
    "id": "exp-fco-44",
@@ -361,7 +365,7 @@
    "id": "bryson-n40-comb",
    "level": 7,
    "change": {
-    "accuracy": 4,
+    "accuracy": 5,
     "mobility": -1
    }
   },
@@ -370,65 +374,67 @@
    "level": 4,
    "change": {
     "accuracy": -4,
-    "handling": 5
+    "handling": 6
    }
   },
   {
    "id": "fss-grip-50",
    "level": 24,
    "change": {
-    "accuracy": 3,
-    "handling": -2
+    "accuracy": 5,
+    "handling": -3
    }
   },
   {
    "id": "fss-sq-xt2",
    "level": 60,
    "change": {
-    "accuracy": 4
+    "accuracy": 5
    }
   },
   {
    "id": "sz-gen-6-peq",
    "change": {
-    "accuracy": 2,
+    "accuracy": 1,
     "handling": 7
    }
   },
   {
    "id": "expedite-intra-5b",
-   "change": {}
+   "change": {
+    "accuracy": -3
+   }
   },
   {
    "id": "corio-odspr",
    "level": 13,
    "change": {
-    "accuracy": -1
+    "accuracy": -3
    }
   },
   {
    "id": "stovl-irx-6",
    "change": {
-    "accuracy": 6
+    "accuracy": 4
    }
   },
   {
    "id": "sa-laz-500",
    "change": {
-    "handling": 3
+    "handling": 2
    }
   },
   {
    "id": "bruen-22-lpw",
    "change": {
-    "accuracy": 8,
+    "accuracy": 7,
     "handling": 3
    }
   },
   {
    "id": "corio-4dv-3",
    "change": {
-    "accuracy": 4,
+    "accuracy": 6,
     "mobility": 2
    }
   },

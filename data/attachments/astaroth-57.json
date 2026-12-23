@@ -2,7 +2,7 @@
  "weapon": "astaroth-57",
  "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others.",
  "sources": [
   {
    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/astaroth-57/stats",
@@ -31,22 +31,24 @@
    "id": "schlager-indigo-rf",
    "level": 18,
    "change": {
-    "accuracy": -9
+    "accuracy": -8,
+    "handling": 1
    }
   },
   {
    "id": "corvus-avis-0",
    "level": 53,
    "change": {
-    "accuracy": -9,
-    "handling": 3
+    "accuracy": -8,
+    "handling": 7
    }
   },
   {
    "id": "luca-stormwatch",
    "level": 47,
    "change": {
-    "accuracy": -9
+    "accuracy": -8,
+    "handling": 1
    }
   },
   {
@@ -71,7 +73,7 @@
    "id": "hanbit-3080-fireline-astaroth-57",
    "level": 36,
    "change": {
-    "handling": 3
+    "handling": 7
    }
   },
   {
@@ -86,7 +88,8 @@
    "id": "gw-lowe-55",
    "level": 11,
    "change": {
-    "accuracy": -9
+    "accuracy": -8,
+    "handling": 1
    }
   },
   {
@@ -105,7 +108,8 @@
    "id": "corio-d51-scope",
    "level": 25,
    "change": {
-    "accuracy": -9
+    "accuracy": -8,
+    "handling": 1
    }
   },
   {
@@ -131,13 +135,13 @@
    "id": "ta-honeypot-670",
    "change": {
     "accuracy": 6,
-    "handling": -1
+    "handling": -2
    }
   },
   {
    "id": "fss-des-tac70",
    "change": {
-    "accuracy": 2,
+    "accuracy": 3,
     "handling": -3
    }
   },
@@ -146,16 +150,15 @@
    "level": 34,
    "change": {
     "range": 10,
-    "accuracy": 1,
-    "mobility": -2,
+    "accuracy": 3,
+    "mobility": -1,
     "handling": -4
    }
   },
   {
    "id": "cronen-jab-60",
    "change": {
-    "damage": 6,
-    "range": 2
+    "damage": 6
    }
   },
   {
@@ -163,7 +166,7 @@
    "level": 5,
    "change": {
     "range": -3,
-    "accuracy": 1
+    "accuracy": 2
    }
   },
   {
@@ -171,41 +174,41 @@
    "level": 43,
    "change": {
     "accuracy": 7,
-    "handling": -1
+    "handling": -2
    }
   },
   {
    "id": "bl-a5-comp",
    "change": {
-    "accuracy": 7,
-    "handling": -1
+    "accuracy": 8,
+    "handling": -2
    }
   },
   {
    "id": "ds-op-67m-flash",
    "level": 13,
    "change": {
-    "accuracy": 3
+    "accuracy": 2
    }
   },
   {
    "id": "ftac-crosswind-30",
    "level": 4,
    "change": {
-    "range": -8,
+    "range": -9,
     "accuracy": -1,
-    "mobility": 7,
-    "handling": 6
+    "mobility": 6,
+    "handling": 10
    }
   },
   {
    "id": "ftac-harbinger-45",
    "level": 23,
    "change": {
-    "range": 13,
+    "range": 12,
     "accuracy": 2,
-    "mobility": -5,
-    "handling": -4
+    "mobility": -4,
+    "handling": -6
    }
   },
   {
@@ -214,16 +217,16 @@
    "change": {
     "range": 3,
     "accuracy": 10,
-    "mobility": -6,
-    "handling": -4
+    "mobility": -5,
+    "handling": -5
    }
   },
   {
    "id": "fss-centre-grip",
    "level": 7,
    "change": {
-    "accuracy": 4,
-    "handling": -2
+    "accuracy": 5,
+    "handling": -3
    }
   },
   {
@@ -231,7 +234,7 @@
    "level": 45,
    "change": {
     "accuracy": 8,
-    "mobility": -2,
+    "mobility": -1,
     "handling": -1
    }
   },
@@ -248,7 +251,7 @@
    "level": 29,
    "change": {
     "accuracy": 6,
-    "mobility": -2
+    "mobility": -1
    }
   },
   {
@@ -256,7 +259,7 @@
    "level": 12,
    "change": {
     "accuracy": 5,
-    "handling": -2
+    "handling": -3
    }
   },
   {
@@ -290,7 +293,7 @@
    "id": "57-cal-frangible",
    "level": 8,
    "change": {
-    "damage": -2
+    "damage": -3
    }
   },
   {

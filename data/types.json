@@ -147,8 +147,8 @@
    "change": {
     "range": -8,
     "accuracy": -1,
-    "mobility": 5,
-    "handling": 4
+    "mobility": 6,
+    "handling": 5
    }
   },
   {
@@ -292,7 +292,7 @@
    "text": "A shotgun under the barrel.",
    "change": {},
    "traits": [
-    "launcher"
+    "underbarrel-shotgun"
    ]
   },
   {
@@ -452,7 +452,7 @@
    "id": "type-flashlight",
    "name": "Flashlight",
    "slot": "laser",
-   "text": "Blinds up close and shows where you are.",
+   "text": "Marks enemies for your team for a moment. They see the light as well.",
    "change": {
     "accuracy": 6,
     "mobility": 2
@@ -523,7 +523,6 @@
    "text": "A little more range, with a bipod built in.",
    "change": {
     "range": 4,
-    "accuracy": 1,
     "mobility": -2,
     "handling": -2
    },
@@ -537,10 +536,10 @@
    "slot": "barrel",
    "text": "Quick while aiming and steadier from the hip. Costs a lot of range.",
    "change": {
-    "range": -9,
+    "range": -8,
     "accuracy": 1,
-    "mobility": 3,
-    "handling": 1
+    "mobility": 6,
+    "handling": 3
    }
   },
   {
@@ -549,10 +548,10 @@
    "slot": "barrel",
    "text": "The quickest barrel. Costs range and control.",
    "change": {
-    "range": -4,
+    "range": -3,
     "accuracy": -4,
-    "mobility": 6,
-    "handling": 7
+    "mobility": 7,
+    "handling": 6
    }
   },
   {
@@ -561,9 +560,9 @@
    "slot": "barrel",
    "text": "Much less recoil, a little slower. Takes no muzzle.",
    "change": {
-    "accuracy": 11,
+    "accuracy": 12,
     "mobility": -4,
-    "handling": -2
+    "handling": -3
    }
   },
   {
@@ -651,20 +650,15 @@
    "text": "Faster on foot, more recoil.",
    "change": {
     "accuracy": -6,
-    "mobility": 7,
-    "handling": 3
+    "mobility": 8,
+    "handling": 4
    }
   },
   {
    "id": "type-tactical-guard",
    "name": "Tactical Guard",
    "slot": "guard",
-   "text": "Comes with a sight or a laser of its own.",
-   "change": {
-    "accuracy": 8,
-    "mobility": -2,
-    "handling": -2
-   }
+   "text": "Comes with a sight or a laser of its own."
   },
   {
    "id": "type-small-magazine",
@@ -673,7 +667,7 @@
    "text": "Fewer rounds, but a quicker reload.",
    "change": {
     "mobility": 3,
-    "handling": 6
+    "handling": 5
    }
   },
   {
@@ -683,7 +677,7 @@
    "text": "Keeps the pellets closer together, for more range.",
    "change": {
     "range": 4,
-    "accuracy": 3,
+    "accuracy": 4,
     "handling": -2
    }
   },
@@ -706,7 +700,7 @@
    "id": "type-marksman-scope",
    "name": "Marksman Scope",
    "slot": "optic",
-   "text": "Strong zoom, made for marksman and sniper rifles.",
+   "text": "Strong zoom, made for marksman and sniper rifles. Its glint gives you away.",
    "traits": [
     "scope"
    ]
@@ -715,7 +709,7 @@
    "id": "type-pistol-scope",
    "name": "Pistol Scope",
    "slot": "optic",
-   "text": "4x zoom for a pistol.",
+   "text": "4x zoom for a pistol. Its glint gives you away.",
    "traits": [
     "scope"
    ]
@@ -724,11 +718,11 @@
    "id": "type-shotgun-scope",
    "name": "Shotgun Scope",
    "slot": "optic",
-   "text": "Zoom and less kick, slower to aim.",
+   "text": "Zoom and less kick, slower to aim. Its glint gives you away.",
    "change": {
-    "accuracy": 8,
-    "mobility": -3,
-    "handling": -5
+    "accuracy": 11,
+    "mobility": -5,
+    "handling": -8
    },
    "traits": [
     "scope"
@@ -738,7 +732,7 @@
    "id": "type-sniper-scope",
    "name": "Sniper Scope",
    "slot": "optic",
-   "text": "The strongest zoom, for sniper rifles.",
+   "text": "The strongest zoom, for sniper rifles. Its glint gives you away.",
    "change": {
     "handling": 1
    },
@@ -751,9 +745,6 @@
    "name": "Akimbo",
    "slot": "rear-grip",
    "text": "One pistol in each hand. More fire, no aiming.",
-   "change": {
-    "handling": -9
-   },
    "traits": [
     "akimbo"
    ]
@@ -798,7 +789,7 @@
    "text": "Hits you take shake the aim far less.",
    "change": {
     "accuracy": 8,
-    "mobility": -2,
+    "mobility": -1,
     "handling": -1
    }
   },
@@ -808,8 +799,8 @@
    "slot": "stock",
    "text": "Steady from the hip and quick. Kicks while aiming.",
    "change": {
-    "accuracy": 4,
-    "mobility": 6,
+    "accuracy": 12,
+    "mobility": 7,
     "handling": 6
    }
   },
@@ -819,8 +810,8 @@
    "slot": "stock",
    "text": "Much steadier while aiming, slower.",
    "change": {
-    "accuracy": 13,
-    "mobility": -4,
+    "accuracy": 9,
+    "mobility": -3,
     "handling": -3
    }
   },
@@ -832,7 +823,7 @@
    "change": {
     "accuracy": 3,
     "mobility": -2,
-    "handling": -3
+    "handling": -2
    }
   },
   {
@@ -851,9 +842,9 @@
    "slot": "stock",
    "text": "Quicker on foot and to aim, more recoil.",
    "change": {
-    "accuracy": -5,
-    "mobility": 5,
-    "handling": 4
+    "accuracy": -6,
+    "mobility": 6,
+    "handling": 3
    }
   },
   {
@@ -862,9 +853,9 @@
    "slot": "stock",
    "text": "The quickest choice, with the most recoil while aiming.",
    "change": {
-    "accuracy": -9,
-    "mobility": 8,
-    "handling": 7
+    "accuracy": -10,
+    "mobility": 10,
+    "handling": 8
    },
    "traits": [
     "no-stock"
@@ -876,8 +867,8 @@
    "slot": "stock",
    "text": "Quicker on foot and to aim, a little more recoil.",
    "change": {
-    "accuracy": -4,
-    "mobility": 4,
+    "accuracy": -3,
+    "mobility": 3,
     "handling": 3
    }
   },
@@ -893,7 +884,7 @@
    "slot": "trigger-action",
    "text": "Steadier and quicker to aim, a lower rate of fire.",
    "change": {
-    "handling": 3
+    "handling": 2
    }
   },
   {
@@ -908,8 +899,8 @@
    "slot": "underbarrel",
    "text": "Steadier from the hip and faster on foot, slower to aim.",
    "change": {
-    "accuracy": 4,
-    "mobility": 3,
+    "accuracy": 6,
+    "mobility": 4,
     "handling": -3
    }
   },
@@ -931,6 +922,18 @@
    "change": {
     "accuracy": 7
    }
+  },
+  {
+   "id": "type-custom-grip",
+   "name": "Custom Grip",
+   "slot": "underbarrel",
+   "text": "Made for one Apex attachment."
+  },
+  {
+   "id": "type-custom-stock",
+   "name": "Custom Stock",
+   "slot": "stock",
+   "text": "Made for one Apex attachment."
   }
  ],
  "measuredOn": "han-86",

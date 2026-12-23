@@ -2,7 +2,7 @@
  "weapon": "wz-55-striga",
  "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others.",
  "sources": [
   {
    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/wz55-striga/stats",
@@ -49,7 +49,7 @@
    "change": {
     "accuracy": 6,
     "mobility": -2,
-    "handling": -5
+    "handling": -4
    }
   },
   {
@@ -63,7 +63,7 @@
    "change": {
     "accuracy": 6,
     "mobility": -2,
-    "handling": -5
+    "handling": -4
    }
   },
   {
@@ -107,7 +107,7 @@
    "change": {
     "accuracy": 6,
     "mobility": -3,
-    "handling": -7
+    "handling": -6
    }
   },
   {
@@ -121,32 +121,31 @@
    "id": "330tc2-gridlock",
    "level": 28,
    "change": {
-    "accuracy": 2,
-    "handling": -4
+    "accuracy": 3,
+    "handling": -3
    }
   },
   {
    "id": "ftac-silent-recon",
    "change": {
     "range": 10,
-    "accuracy": 4,
+    "accuracy": 5,
     "mobility": -4,
-    "handling": -6
+    "handling": -5
    }
   },
   {
    "id": "xrk-rampage",
    "level": 14,
    "change": {
-    "damage": 6,
-    "range": 2
+    "damage": 6
    }
   },
   {
    "id": "haebang-bam70",
    "change": {
     "range": -3,
-    "accuracy": 1
+    "accuracy": 2
    }
   },
   {
@@ -161,7 +160,7 @@
    "id": "full-port-comp",
    "level": 3,
    "change": {
-    "accuracy": 7,
+    "accuracy": 8,
     "handling": -2
    }
   },
@@ -169,16 +168,16 @@
    "id": "rx-5-overstrike",
    "level": 40,
    "change": {
-    "accuracy": 3
+    "accuracy": 2
    }
   },
   {
    "id": "ds-9x18-pro",
    "level": 44,
    "change": {
-    "accuracy": -6,
+    "accuracy": -7,
     "mobility": 8,
-    "handling": 4
+    "handling": 3
    }
   },
   {
@@ -187,8 +186,8 @@
    "change": {
     "range": 13,
     "accuracy": 2,
-    "mobility": -3,
-    "handling": -7
+    "mobility": -4,
+    "handling": -6
    }
   },
   {
@@ -197,8 +196,8 @@
    "change": {
     "range": 3,
     "accuracy": 10,
-    "mobility": -5,
-    "handling": -5
+    "mobility": -6,
+    "handling": -4
    }
   },
   {
@@ -206,7 +205,10 @@
    "change": {
     "accuracy": 7,
     "handling": -4
-   }
+   },
+   "needs": [
+    "ballistarc-dreadline-80"
+   ]
   },
   {
    "id": "mire-50-tac-grip",
@@ -214,41 +216,55 @@
     "accuracy": 5,
     "mobility": 3,
     "handling": -2
-   }
+   },
+   "needs": [
+    "ballistarc-dreadline-80"
+   ]
   },
   {
    "id": "fss-tac90-grip",
    "change": {
     "accuracy": 6
-   }
+   },
+   "needs": [
+    "ballistarc-dreadline-80"
+   ]
   },
   {
    "id": "gw-domi-9",
    "change": {
     "accuracy": 7
-   }
+   },
+   "needs": [
+    "ballistarc-dreadline-80"
+   ]
   },
   {
    "id": "35-round-mag-wz-55-striga",
    "level": 10,
    "change": {
     "mobility": -3,
-    "handling": -3
-   }
+    "handling": -2
+   },
+   "rounds": 35,
+   "reserve": 140
   },
   {
    "id": "50-round-drum-mag-wz-55-striga",
    "level": 49,
    "change": {
-    "mobility": -6,
-    "handling": -7
-   }
+    "accuracy": 1,
+    "mobility": -7,
+    "handling": -6
+   },
+   "rounds": 50,
+   "reserve": 200
   },
   {
    "id": "matuzek-532-l-grip",
    "level": 15,
    "change": {
-    "accuracy": -3,
+    "accuracy": -2,
     "handling": 4
    }
   },
@@ -256,7 +272,7 @@
    "id": "ftac-guard5",
    "level": 34,
    "change": {
-    "accuracy": 4,
+    "accuracy": 5,
     "handling": -3
    }
   },
@@ -269,30 +285,15 @@
   },
   {
    "id": "wire-stock",
-   "level": 52,
-   "change": {
-    "accuracy": -4,
-    "mobility": 2,
-    "handling": -3
-   }
+   "level": 52
   },
   {
    "id": "exp-narrow-lite",
-   "level": 2,
-   "change": {
-    "accuracy": -2,
-    "mobility": -5,
-    "handling": 3
-   }
+   "level": 2
   },
   {
    "id": "exp-calvary-ii-stock",
-   "level": 20,
-   "change": {
-    "accuracy": 5,
-    "mobility": -6,
-    "handling": -3
-   }
+   "level": 20
   },
   {
    "id": "schlager-visiv-5",
@@ -343,7 +344,7 @@
    "id": "9mm-makarov-armor-piercing",
    "level": 57,
    "change": {
-    "damage": 12
+    "damage": 5
    }
   },
   {
@@ -354,9 +355,7 @@
   {
    "id": "9mm-makarov-frangible",
    "level": 39,
-   "change": {
-    "damage": -3
-   }
+   "change": {}
   },
   {
    "id": "9mm-makarov-overpressured",

@@ -2,7 +2,7 @@
  "weapon": "iso-nightshade",
  "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Calculated, not read in the game. A part that the Han 86 has as well counts as it was read there, the others follow from the same kind on other weapons. Tested on weapons that were left out: a whole build is off by one to two points per bar.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others.",
  "sources": [
   {
    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/iso-nightshade/stats",
@@ -139,7 +139,7 @@
    "id": "xrk-herder-40",
    "level": 17,
    "change": {
-    "accuracy": 2,
+    "accuracy": 3,
     "handling": -3
    }
   },
@@ -147,7 +147,7 @@
    "id": "fss-crackdown",
    "change": {
     "range": 10,
-    "accuracy": 4,
+    "accuracy": 5,
     "mobility": -4,
     "handling": -5
    }
@@ -155,8 +155,7 @@
   {
    "id": "hanbit-chevron",
    "change": {
-    "damage": 6,
-    "range": 2
+    "damage": 6
    }
   },
   {
@@ -164,7 +163,7 @@
    "level": 40,
    "change": {
     "range": -3,
-    "accuracy": 1
+    "accuracy": 2
    }
   },
   {
@@ -178,7 +177,7 @@
   {
    "id": "ta-tacpro-56",
    "change": {
-    "accuracy": 7,
+    "accuracy": 8,
     "handling": -2
    }
   },
@@ -186,35 +185,35 @@
    "id": "ta-lightning-r3m",
    "level": 11,
    "change": {
-    "accuracy": 3
+    "accuracy": 2
    }
   },
   {
    "id": "zlr-mag-z-9",
    "level": 2,
    "change": {
-    "range": -7,
+    "range": -8,
     "accuracy": -1,
-    "mobility": 5,
-    "handling": 6
+    "mobility": 6,
+    "handling": 5
    }
   },
   {
    "id": "rt-outride-x-8",
    "level": 22,
    "change": {
-    "accuracy": -6,
+    "accuracy": -7,
     "mobility": 8,
-    "handling": 4
+    "handling": 3
    }
   },
   {
    "id": "zlr-carbon-900",
    "level": 41,
    "change": {
-    "range": 13,
+    "range": 12,
     "accuracy": 2,
-    "mobility": -3,
+    "mobility": -4,
     "handling": -6
    }
   },
@@ -222,7 +221,7 @@
    "id": "fss-fireline-grip",
    "change": {
     "accuracy": 7,
-    "handling": -5
+    "handling": -4
    }
   },
   {
@@ -251,21 +250,26 @@
    "change": {
     "mobility": -2,
     "handling": -2
-   }
+   },
+   "rounds": 40,
+   "reserve": 160
   },
   {
    "id": "50-round-drum-mag",
    "level": 53,
    "change": {
-    "mobility": -4,
-    "handling": -3
-   }
+    "accuracy": 1,
+    "mobility": -5,
+    "handling": -4
+   },
+   "rounds": 50,
+   "reserve": 200
   },
   {
    "id": "demo-stp-1",
    "level": 6,
    "change": {
-    "accuracy": -3,
+    "accuracy": -2,
     "handling": 3
    }
   },
@@ -273,7 +277,7 @@
    "id": "bruen-mod3",
    "level": 35,
    "change": {
-    "accuracy": 4,
+    "accuracy": 5,
     "handling": -3
    }
   },
@@ -288,9 +292,9 @@
    "id": "no-stock-iso-nightshade",
    "level": 28,
    "change": {
-    "accuracy": -9,
-    "mobility": 7,
-    "handling": 6
+    "accuracy": -10,
+    "mobility": 10,
+    "handling": 5
    }
   },
   {
@@ -367,7 +371,7 @@
   {
    "id": "9mm-parabellum-armor-piercing",
    "change": {
-    "damage": 9
+    "damage": 5
    }
   },
   {
@@ -389,7 +393,7 @@
   {
    "id": "9mm-parabellum-overpressured",
    "change": {
-    "damage": 4
+    "damage": 2
    }
   }
  ]

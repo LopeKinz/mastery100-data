@@ -2,7 +2,7 @@
  "weapon": "han-86",
  "asOf": "2026-11-14",
  "standing": "one-source",
- "note": "Read in the game by toryuengine. The two losses of the 60 Round Drum are corrected: the reading has them as gains. Since early December the Locus PX3 Canted costs one point more handling, as COD Central found.",
+ "note": "Read in the game by toryuengine. Corrected are the two losses of the 60 Round Drum, which the reading has as gains, the Hanbit Combat-S 264mm by one point, as example builds show, and the Locus PX3 Canted, which costs one point more handling since early December.",
  "sources": [
   {
    "url": "https://github.com/toryuengine/mw4-data-analysis",
@@ -235,8 +235,8 @@
    "change": {
     "range": -8,
     "accuracy": -1,
-    "mobility": 5,
-    "handling": 4
+    "mobility": 6,
+    "handling": 5
    }
   },
   {
@@ -343,7 +343,9 @@
     "accuracy": 1,
     "mobility": -3,
     "handling": -3
-   }
+   },
+   "rounds": 45,
+   "reserve": 180
   },
   {
    "id": "60-round-drum",
@@ -352,7 +354,9 @@
     "accuracy": 1,
     "mobility": -5,
     "handling": -4
-   }
+   },
+   "rounds": 60,
+   "reserve": 180
   },
   {
    "id": "xrk-justice-ii-grip",
