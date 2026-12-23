@@ -2,7 +2,7 @@
  "weapon": "astaroth-57",
  "asOf": "2026-12-15",
  "standing": "estimated",
- "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others.",
+ "note": "Calculated, not read in the game. An attachment does the same on every weapon, the others follow from what the Gunsmith prints. Tested on weapons that were left out: a whole build is off by about one point per bar, in accuracy by one on assault rifles and by three on others. Its scopes are the least certain, because no example build has one.",
  "sources": [
   {
    "url": "https://ggranked.com/games/call-of-duty-modern-warfare-4/meta/weapons/astaroth-57/stats",
@@ -114,22 +114,39 @@
   },
   {
    "id": "schlager-7x",
-   "level": 9
+   "level": 9,
+   "change": {
+    "accuracy": -14,
+    "handling": 5
+   }
   },
   {
    "id": "rvx9-thermo",
-   "level": 35
+   "level": 35,
+   "change": {
+    "accuracy": -14,
+    "handling": 5
+   }
   },
   {
    "id": "vlk-rize-40",
    "level": 24
   },
   {
-   "id": "schlager-dogfight-gi"
+   "id": "schlager-dogfight-gi",
+   "change": {
+    "accuracy": -14,
+    "handling": 5
+   }
   },
   {
    "id": "locus-px3-canted-astaroth-57",
-   "level": 46
+   "level": 46,
+   "change": {
+    "accuracy": -14,
+    "mobility": 1,
+    "handling": 7
+   }
   },
   {
    "id": "ta-honeypot-670",
