@@ -1,487 +1,1534 @@
 {
  "kinds": [
   {
-   "id": "headshot",
-   "name": "Headshot",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
+   "id": "any",
+   "name": "Every task",
+   "counts": [
+    "Kills in Ground War count as well.",
+    "Kills in Hardcore count as well. Weapons need fewer hits there."
+   ],
+   "not": [
+    "Kills from before the task opened. Each one opens at its own weapon level.",
+    "Computer opponents. In Multiplayer only players count.",
+    "Private matches, says one tracker site."
+   ],
+   "modes": [
+    {
+     "mode": "any",
+     "text": "Small maps such as Shipment, often in the playlist Shransit. After a death you are back in seconds."
+    },
+    {
+     "mode": "hardpoint",
+     "text": "Everybody runs to the same hill, so there is always an enemy near."
+    },
+    {
+     "mode": "domination",
+     "text": "No time limit, and enemies stand still at the flags. Good for slow weapons."
+    }
+   ],
+   "tips": [
+    "Level the weapon until two or three special tasks are open. Then play them together.",
+    "Leave out Gunfight, Collateral and Gun Game. They hand you other weapons.",
+    "Your camo tasks are in the pause menu. If a number stands still, look again after the match."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
      "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
      "date": "2026-10-19"
+    },
+    {
+     "url": "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes",
+     "date": "2026-11-02"
     }
-   ]
+   ],
+   "values": {
+    "counts": {
+     "standing": "one-source",
+     "note": "That Ground War counts follows from a patch note of Activision. Hardcore is what players recommend; Activision has not said it.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes",
+       "date": "2026-11-02"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-modern-warfare-4-cod-mw4-best-way-complete-longshot-challenges/",
+       "date": "2026-11-12"
+      }
+     ]
+    },
+    "not": {
+     "standing": "one-source",
+     "note": "The first two are Activision's own words. On private matches there is only one tracker site.",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+       "date": "2026-10-19"
+      },
+      {
+       "url": "https://mw4tools.com/camo-tracker",
+       "date": "2026-11-27"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "headshot",
+   "name": "Headshot",
+   "counts": [
+    "Kills of players with a hit to the head."
+   ],
+   "not": [],
+   "modes": [
+    {
+     "mode": "domination",
+     "text": "Enemies stand still while they take a flag, so the head is easy to line up."
+    },
+    {
+     "mode": "hardpoint",
+     "text": "Enemies use the same doors to the hill. Keep your sight at head height there."
+    },
+    {
+     "mode": "any",
+     "text": "In Hardcore one hit is often enough. Fire single shots, and only at the head."
+    }
+   ],
+   "tips": [
+    "Keep the sight at head height while you walk. Then you hardly have to correct.",
+    "Fire short bursts. A long burst climbs over the head.",
+    "Take attachments that calm the recoil."
+   ],
+   "standing": "official",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    },
+    {
+     "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
+     "date": "2026-12-03"
+    }
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Nobody has confirmed whether only the last hit has to be the head."
+    }
+   }
   },
   {
    "id": "from-behind",
    "name": "From behind",
-   "counts": [],
+   "counts": [
+    "Shots into the back. Since 16 November they also count from a wider angle.",
+    "Knife kills from behind."
+   ],
    "not": [],
-   "modes": [],
-   "tips": [],
+   "modes": [
+    {
+     "mode": "domination",
+     "text": "Players who hold a flag or watch a lane all look the same way."
+    },
+    {
+     "mode": "hardpoint",
+     "text": "Everybody looks at the hill. Walk around it and come from the other side."
+    },
+    {
+     "mode": "frontline",
+     "text": "Enemies always run from their own base to the front. Let them pass, then shoot."
+    }
+   ],
+   "tips": [
+    "Shoot from close by, so they fall before they can turn round.",
+    "Take Ghost, Ninja and Cold-Blooded against UAVs, loud steps and High Alert.",
+    "A suppressor keeps your shots off the minimap, so the others do not turn to you."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
      "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
      "date": "2026-10-19"
+    },
+    {
+     "url": "https://www.callofduty.com/patchnotes/2026/11/call-of-duty-modern-warfare-4-season-1-patch-notes",
+     "date": "2026-12-14"
+    },
+    {
+     "url": "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes",
+     "date": "2026-11-02"
     }
-   ]
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "The exact angle has not been published."
+    }
+   }
   },
   {
    "id": "hipfire",
    "name": "Hipfire",
-   "counts": [],
+   "counts": [
+    "Kills while you fire from the hip, without aiming down sights."
+   ],
    "not": [],
-   "modes": [],
-   "tips": [],
+   "modes": [
+    {
+     "mode": "hardpoint",
+     "text": "Fights on the hill are close enough to hit from the hip."
+    },
+    {
+     "mode": "kill-confirmed",
+     "text": "Enemies run to the dog tags and straight into your range."
+    },
+    {
+     "mode": "any",
+     "text": "Small maps such as Shipment. Shots from the hip need short distances."
+    }
+   ],
+   "tips": [
+    "Fit a laser for the hip. It keeps the shots together and shows where the barrel points.",
+    "Shots go where the barrel points. Move it onto the enemy before you fire.",
+    "Wait for the enemy at a corner instead of firing across the room."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
      "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
      "date": "2026-10-19"
+    },
+    {
+     "url": "https://www.gamer.org/mw4-natural-concealment-event-camo-challenges/",
+     "date": "2026-11-17"
+    },
+    {
+     "url": "https://metaradar.gg/modernwarfare4/camos/patriot-xmr",
+     "date": "2026-12-23"
     }
-   ]
+   ],
+   "values": {
+    "counts": {
+     "standing": "two-sources",
+     "note": "Not confirmed: canted aiming, and two pistols at once.",
+     "sources": [
+      {
+       "url": "https://www.gamer.org/mw4-natural-concealment-event-camo-challenges/",
+       "date": "2026-11-17"
+      },
+      {
+       "url": "https://metaradar.gg/modernwarfare4/camos/patriot-xmr",
+       "date": "2026-12-23"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "without-reloading",
    "name": "Without reloading",
-   "counts": [],
+   "counts": [
+    "All kills of a set without a reload in between. The task names no time limit."
+   ],
    "not": [],
-   "modes": [],
-   "tips": [],
+   "modes": [
+    {
+     "mode": "hardpoint",
+     "text": "The next enemy is never far away, so one magazine is enough for two."
+    },
+    {
+     "mode": "domination",
+     "text": "At the middle flag several enemies come at once."
+    },
+    {
+     "mode": "any",
+     "text": "In Hardcore one or two bullets kill, so one magazine is enough for several enemies."
+    }
+   ],
+   "tips": [
+    "Do not reload out of habit. After the first kill look for the second enemy.",
+    "Take the biggest magazine the weapon can hold.",
+    "Reload between two fights, so you always go in with a full magazine."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
      "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
      "date": "2026-10-19"
     }
-   ]
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Not confirmed: whether topping up single rounds counts as a reload, for example with the Mosin-Nagant."
+    }
+   }
   },
   {
    "id": "without-dying",
    "name": "Without dying",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
+   "counts": [
+    "All kills of a set in one life. Getting hit is fine, only a death ends it."
+   ],
+   "not": [
+    "Kills from before a death. In the next life the set starts again."
+   ],
+   "modes": [
+    {
+     "mode": "tdm",
+     "text": "No objective pulls you into the open, so you can stay behind cover."
+    },
+    {
+     "mode": "domination",
+     "text": "Guard a flag you already own. The enemy has to come to you."
+    },
+    {
+     "mode": "frontline",
+     "text": "Both teams always return to their own base, so enemies rarely appear behind you."
+    }
+   ],
+   "tips": [
+    "After each kill reload and heal in cover before you look for the next one.",
+    "Once the set is full a death costs nothing. Then you can play fast again.",
+    "The perk Quick Fix starts healing as soon as you get a kill."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
      "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
      "date": "2026-10-19"
     }
-   ]
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Not confirmed: whether six kills in one life are two sets of three."
+    },
+    "not": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://mw4.mgn.gg/mastery-camos",
+       "date": "2026-12-22"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "without-damage",
    "name": "Without damage",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
+   "counts": [
+    "All kills of a set without being hit in between."
+   ],
+   "not": [
+    "A set in which you are hit, even if you survive."
+   ],
+   "modes": [
+    {
+     "mode": "combat-outpost",
+     "text": "Long lines of sight. A sniper can hit from where nobody aims back."
+    },
+    {
+     "mode": "domination",
+     "text": "Fire a launcher at the flag from cover. Often two enemies stand on it."
+    },
+    {
+     "mode": "any",
+     "text": "In Hardcore a hit mostly kills you anyway, so nearly every short streak is free of damage."
+    }
+   ],
+   "tips": [
+    "Once you are hit the set is gone. Get into cover first, then begin a new one.",
+    "Shoot only at enemies who have not seen you yet.",
+    "The PM-40 Anvil fires three rounds in a row, the other launchers reload after each shot."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
      "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
      "date": "2026-10-19"
+    },
+    {
+     "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
+     "date": "2026-12-03"
     }
-   ]
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Not confirmed: damage by your own explosives or by a fall."
+    },
+    "not": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://mw4tools.com/camo-not-tracking",
+       "date": "2026-11-27"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "without-releasing",
    "name": "Trigger held",
-   "counts": [],
+   "counts": [
+    "The trigger stays down from the first kill of a set to the last."
+   ],
    "not": [],
-   "modes": [],
-   "tips": [],
+   "modes": [
+    {
+     "mode": "hardpoint",
+     "text": "Keep firing at the way into the hill. They come through one after another."
+    },
+    {
+     "mode": "domination",
+     "text": "Mount the weapon with a view of the middle flag and sweep across it."
+    },
+    {
+     "mode": "combat-outpost",
+     "text": "48 players on open ground. There is nearly always a second target."
+    }
+   ],
+   "tips": [
+    "Mount the weapon. The recoil stays small while you keep firing.",
+    "Start with a full belt and take the largest one, so the weapon does not run dry.",
+    "Leave off the Apex attachments Praetor (single shots) and FiNN Adverse (overheats)."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
      "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
      "date": "2026-10-19"
+    },
+    {
+     "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
+     "date": "2026-12-03"
     }
    ]
   },
   {
    "id": "prone",
    "name": "Prone",
-   "counts": [],
+   "counts": [
+    "Kills of players while you lie flat on the ground."
+   ],
    "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
-   "sources": [
+   "modes": [
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
-    }
-   ]
-  },
-  {
-   "id": "one-shot",
-   "name": "One shot",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
-   "sources": [
+     "mode": "domination",
+     "text": "Lie where you can see a flag. Enemies have to come to it and stand still there."
+    },
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
-    }
-   ]
-  },
-  {
-   "id": "in-one-match",
-   "name": "In one match",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
-   "sources": [
+     "mode": "combat-outpost",
+     "text": "Big maps with long views, so fewer enemies surprise you from close by."
+    },
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
+     "mode": "hardpoint",
+     "text": "For an SMG or a shotgun: lie in a corner of the hill and watch the door."
     }
-   ]
-  },
-  {
-   "id": "double-kill",
-   "name": "Double kill",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
+   ],
+   "tips": [
+    "Be flat on the ground before you shoot. Dropping in the middle of a fight costs time.",
+    "With a bipod you can mount while you lie. That takes most of the kick out of the weapon.",
+    "Move to a new spot after two or three kills. The players you shot know where you lie."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
-   "sources": [
-    {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
-    }
-   ]
-  },
-  {
-   "id": "mounted",
-   "name": "Mounted",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
-   "sources": [
-    {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
-    }
-   ]
-  },
-  {
-   "id": "suppressed",
-   "name": "Suppressed",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
      "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
      "date": "2026-10-19"
     }
    ],
-   "equip": "Any suppressor"
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Not confirmed: the dive itself, and lying on your back after a long slide."
+    }
+   }
   },
   {
-   "id": "point-blank",
-   "name": "Point blank",
-   "counts": [],
+   "id": "one-shot",
+   "name": "One shot",
+   "counts": [
+    "One hit has to kill. It need not be the head."
+   ],
    "not": [],
-   "modes": [],
-   "tips": [],
+   "modes": [
+    {
+     "mode": "any",
+     "text": "In Hardcore one hit from a marksman rifle or a revolver is enough."
+    },
+    {
+     "mode": "domination",
+     "text": "Enemies stand still on the flag. Take your time for the first shot."
+    },
+    {
+     "mode": "frontline",
+     "text": "Enemies always start from their own base, so you can hold one long lane."
+    }
+   ],
+   "tips": [
+    "Aim at the chest or the head, not at arms and legs.",
+    "Stay inside the distance of full damage. The page of the weapon shows it.",
+    "Outside Hardcore the MAR-9 needs at least two hits to the body. Take it to Hardcore for this."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
      "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
      "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "counts": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://metaradar.gg/modernwarfare4/camos/mosin-nagant",
+       "date": "2026-12-23"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "in-one-match",
+   "name": "In one match",
+   "counts": [
+    "All kills of a set in the same match. You may die in between.",
+    "For Gold only kills with this one weapon."
+   ],
+   "not": [
+    "Assists and killstreak kills usually do not count, says one tracker site."
+   ],
+   "modes": [
+    {
+     "mode": "domination",
+     "text": "There is no time limit, so a slow weapon has longer to get there."
+    },
+    {
+     "mode": "hardpoint",
+     "text": "Matches of five minutes. Good for ten kills in one match, 250 times."
+    },
+    {
+     "mode": "any",
+     "text": "Small maps such as Shipment. The fights hardly ever stop."
+    }
+   ],
+   "tips": [
+    "Hold the weapon from the first minute and stay until the match is over.",
+    "Leave out Search & Destroy. With one life per round you rarely reach 10 or 15 kills.",
+    "The perk Scavenger brings no launcher ammo. Try the Munitions Box."
+   ],
+   "standing": "official",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Not confirmed: whether 20 kills in one match are two sets of ten."
+    },
+    "not": {
+     "standing": "one-source",
+     "note": "Activision writes eliminations for Gold, so assists might count there. Do not rely on it.",
+     "sources": [
+      {
+       "url": "https://mw4tools.com/camo-not-tracking",
+       "date": "2026-11-27"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "double-kill",
+   "name": "Double kill",
+   "counts": [
+    "Two kills right after each other. How many seconds you have is not published."
+   ],
+   "not": [],
+   "modes": [
+    {
+     "mode": "hardpoint",
+     "text": "Enemies stand close together in the hill and come back in pairs."
+    },
+    {
+     "mode": "domination",
+     "text": "The fight for the middle flag brings several of them to one spot."
+    },
+    {
+     "mode": "any",
+     "text": "Small maps such as Shipment, or 10v10. The second enemy is never far away."
+    }
+   ],
+   "tips": [
+    "Stay at the spot after the first kill. The next enemy is usually right behind.",
+    "Let two come into view before you fire. With a launcher aim between them.",
+    "Go in with a full magazine, so you do not have to reload before the second kill."
+   ],
+   "standing": "official",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Not confirmed: whether a triple kill counts as well."
+    }
+   }
+  },
+  {
+   "id": "mounted",
+   "name": "Mounted",
+   "counts": [
+    "A wall is enough: low walls, ledges and corners all work, without any attachment.",
+    "With a bipod you can also mount while you lie on the ground.",
+    "Behind your own planted Riot Shield, too."
+   ],
+   "not": [
+    "Aiming over cover without mounting.",
+    "Kills after you have left the mount.",
+    "Just lying down with a bipod. You still have to press mount."
+   ],
+   "modes": [
+    {
+     "mode": "hardpoint",
+     "text": "Mount on an edge with a view of the hill. Enemies keep running in."
+    },
+    {
+     "mode": "domination",
+     "text": "Mount on a window or a corner that looks at a flag."
+    },
+    {
+     "mode": "frontline",
+     "text": "Enemies always start from their own base. Mount where you can watch that way."
+    }
+   ],
+   "tips": [
+    "On a controller: aim next to an edge, then press melee. A sign shows where it works.",
+    "In the settings you can give Weapon Mount Exit a delay, so a small nudge does not end it.",
+    "The bipod is in the slot Underbarrel. Not every weapon can carry one."
+   ],
+   "standing": "official",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    },
+    {
+     "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-mounted-kills-how-to-get-camo-challenge/",
+     "date": "2026-10-22"
+    },
+    {
+     "url": "https://www.gamer.org/modern-warfare-4-how-to-get-mounted-kills-special-camos/",
+     "date": "2026-10-23"
+    }
+   ],
+   "values": {
+    "counts": {
+     "standing": "two-sources",
+     "note": "The Riot Shield comes from a post of Activision before the release.",
+     "sources": [
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-mounted-kills-how-to-get-camo-challenge/",
+       "date": "2026-10-22"
+      },
+      {
+       "url": "https://www.gamer.org/modern-warfare-4-how-to-get-mounted-kills-special-camos/",
+       "date": "2026-10-23"
+      },
+      {
+       "url": "https://www.callofduty.com/blog/2026/08/call-of-duty-modern-warfare-4-next-highlights-multiplayer-gameplay-systems",
+       "date": "2026-08-21"
+      }
+     ]
+    },
+    "not": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://www.gamer.org/modern-warfare-4-how-to-get-mounted-kills-special-camos/",
+       "date": "2026-10-23"
+      },
+      {
+       "url": "https://gamingpromax.com/how-to-get-mounted-kills-cod-modern-warfare-4/",
+       "date": "2026-10-24"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "suppressed",
+   "name": "Suppressed",
+   "counts": [
+    "Kills with a suppressor on the weapon. The game calls it silencer."
+   ],
+   "not": [],
+   "modes": [
+    {
+     "mode": "any",
+     "text": "Works everywhere. Keep it on and play what you like."
+    },
+    {
+     "mode": "free-for-all",
+     "text": "Everybody follows the red dots on the map, and your shots make none."
+    },
+    {
+     "mode": "hardpoint",
+     "text": "Walk around the hill and shoot from the side without being noticed at once."
+    }
+   ],
+   "tips": [
+    "Put a silencer into the muzzle slot of this weapon. That is the safe choice.",
+    "Combine it with headshots, longshots or kills from behind if those are open too.",
+    "Finish this before you prestige the weapon. Prestige locks the silencer again."
+   ],
+   "equip": "Any suppressor",
+   "standing": "official",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Not confirmed: a silenced barrel without a silencer on the muzzle."
+    }
+   }
+  },
+  {
+   "id": "point-blank",
+   "name": "Point blank",
+   "counts": [
+    "Kills from very close. There is a limit, but the game names no number.",
+    "Infinity Ward raised the limit on 28 October."
+   ],
+   "not": [],
+   "modes": [
+    {
+     "mode": "hardpoint",
+     "text": "Everybody squeezes into one hill. Wait in a corner or beside the door."
+    },
+    {
+     "mode": "kill-confirmed",
+     "text": "Stay close to a fresh dog tag. Somebody usually comes to pick it up."
+    },
+    {
+     "mode": "any",
+     "text": "Small maps such as Shipment keep every fight close."
+    }
+   ],
+   "tips": [
+    "Let enemies come to you. Corners and doorways work better than running after people.",
+    "Throw a flash grenade first, then walk right up to the enemy.",
+    "Do not fire too early. Every step closer makes it safer that the kill counts."
+   ],
+   "standing": "official",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes",
+     "date": "2026-11-02"
+    },
+    {
+     "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
+     "date": "2026-12-03"
     }
    ]
   },
   {
    "id": "longshot",
    "name": "Longshot",
-   "counts": [],
+   "counts": [
+    "Kills from far enough away. How far depends on the class: farthest with sniper rifles, nearest with shotguns.",
+    "Infinity Ward shortened the distance on 28 October. The game names no number."
+   ],
    "not": [],
-   "modes": [],
-   "tips": [],
+   "modes": [
+    {
+     "mode": "combat-outpost",
+     "text": "Ground War has the longest sightlines. The best place for sniper rifles."
+    },
+    {
+     "mode": "frontline",
+     "text": "Both teams start from their own base, so one long lane keeps bringing new targets."
+    },
+    {
+     "mode": "any",
+     "text": "In Hardcore one or two hits are enough, even from far away."
+    }
+   ],
+   "tips": [
+    "When a kill counts, ping that spot. The ping shows the distance, so you know how far is enough.",
+    "Vote for maps with long lanes, for example Coal, Silkworm, Canyon or Backstab.",
+    "If a kill does not count, go a few steps farther back."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
      "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
      "date": "2026-10-19"
+    },
+    {
+     "url": "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes",
+     "date": "2026-11-02"
     }
-   ]
+   ],
+   "values": {
+    "counts": {
+     "standing": "two-sources",
+     "note": "Guides give distances in metres, but most of them are from before they were shortened.",
+     "sources": [
+      {
+       "url": "https://gamerant.com/call-of-duty-modern-warfare-4-cod-mw4-best-way-complete-longshot-challenges/",
+       "date": "2026-11-12"
+      },
+      {
+       "url": "https://www.gamer.org/modern-warfare-4-longshot-kills-challenges-best-maps/",
+       "date": "2026-11-13"
+      },
+      {
+       "url": "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes",
+       "date": "2026-11-02"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "ads",
    "name": "Aiming down sights",
-   "counts": [],
+   "counts": [
+    "Every kill while you aim down sights."
+   ],
    "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
-   "sources": [
+   "modes": [
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
-    }
-   ]
-  },
-  {
-   "id": "jumping",
-   "name": "Jumping",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
-   "sources": [
+     "mode": "any",
+     "text": "Comes along in every normal match. Pick the mode that suits your other task."
+    },
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
-    }
-   ]
-  },
-  {
-   "id": "moving",
-   "name": "Moving",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
-   "sources": [
+     "mode": "tdm",
+     "text": "Fights at medium distance, where you aim anyway."
+    },
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
+     "mode": "domination",
+     "text": "Aim at a flag and wait for whoever takes it."
     }
-   ]
-  },
-  {
-   "id": "crouched",
-   "name": "Crouched",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
+   ],
+   "tips": [
+    "Do it together with headshots, longshots or kills with a suppressor.",
+    "Aim before you go around a corner, so your first shot is already an aimed one.",
+    "The same kills also unlock reticles for the sight you use."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
-   "sources": [
-    {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
-    }
-   ]
-  },
-  {
-   "id": "quickscope",
-   "name": "Quickscope",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
-   "sources": [
-    {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
-    }
-   ]
-  },
-  {
-   "id": "focused",
-   "name": "Focused",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
-   "sources": [
-    {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
-    }
-   ]
-  },
-  {
-   "id": "akimbo",
-   "name": "Akimbo",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
      "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
      "date": "2026-10-19"
     }
    ],
-   "equip": "Akimbo"
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Not confirmed: canted aiming."
+    }
+   }
+  },
+  {
+   "id": "jumping",
+   "name": "Jumping",
+   "counts": [
+    "Every kill while you are in the air."
+   ],
+   "not": [],
+   "modes": [
+    {
+     "mode": "hardpoint",
+     "text": "Enemies stand close together on the hill. Jump in around the corner."
+    },
+    {
+     "mode": "domination",
+     "text": "Whoever takes a flag stands still. That makes them easy to hit from a jump."
+    },
+    {
+     "mode": "any",
+     "text": "Choose a small map. The weapons with this task work at short range."
+    }
+   ],
+   "tips": [
+    "Jump first, then shoot or stab, so it all happens in the air.",
+    "Turn off Automatic Airborne Mantle. Then you do not climb onto things by accident.",
+    "In Hardcore one hit from the air is more often enough."
+   ],
+   "standing": "official",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/guides/modernwarfare4/weapons/shotgun/s1/jak-12",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://www.callofduty.com/guides/modernwarfare4/weapons/knife/s1/zlr-talonhawk",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://bestmw4.com/weapons/jak-12",
+     "date": "2026-12-23"
+    }
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Not confirmed: dropping off an edge without a jump."
+    }
+   }
+  },
+  {
+   "id": "moving",
+   "name": "Moving",
+   "counts": [
+    "Kills of players while you are moving."
+   ],
+   "not": [],
+   "modes": [
+    {
+     "mode": "kill-confirmed",
+     "text": "You run from tag to tag, and enemies come to the same tags."
+    },
+    {
+     "mode": "hardpoint",
+     "text": "The hill moves every minute, so everybody is always on the way."
+    },
+    {
+     "mode": "any",
+     "text": "Small maps such as Shipment. You run into enemies without looking for them."
+    }
+   ],
+   "tips": [
+    "Hold the stick to one side while you fire. Many players stop for a moment to aim.",
+    "Build the weapon for Mobility, so you stay quick while you aim.",
+    "Do not stop at corners. Walk through and shoot."
+   ],
+   "standing": "official",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/guides/modernwarfare4/weapons/smg/s1/csg-35",
+     "date": "2026-11-12"
+    }
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "How fast you have to be has not been published."
+    }
+   }
+  },
+  {
+   "id": "crouched",
+   "name": "Crouched",
+   "counts": [
+    "Kills of players while you crouch."
+   ],
+   "not": [],
+   "modes": [
+    {
+     "mode": "domination",
+     "text": "Kneel behind cover near a flag and wait for whoever wants to take it."
+    },
+    {
+     "mode": "hardpoint",
+     "text": "Hold the hill from one knee behind cover. Everybody runs in to you."
+    },
+    {
+     "mode": "frontline",
+     "text": "Enemies always start from their own base, so low cover in front of you is enough."
+    }
+   ],
+   "tips": [
+    "Crouch before the enemy appears. In the middle of a fight it is too late.",
+    "Low walls and window sills hide most of you while you kneel.",
+    "Put crouch on a button that you reach without letting go of the stick."
+   ],
+   "standing": "two-sources",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+     "date": "2026-12-08"
+    }
+   ],
+   "values": {
+    "counts": {
+     "standing": "two-sources",
+     "note": "Not confirmed: a slide, and the moment while you go down to prone."
+    }
+   }
+  },
+  {
+   "id": "quickscope",
+   "name": "Quickscope",
+   "counts": [
+    "You raise the scope and fire right away, in one go."
+   ],
+   "not": [],
+   "modes": [
+    {
+     "mode": "tdm",
+     "text": "Many single fights at medium distance, each good for one quick shot."
+    },
+    {
+     "mode": "hardpoint",
+     "text": "You know the doors enemies use, so you can raise the scope at the right moment."
+    },
+    {
+     "mode": "any",
+     "text": "Small, busy maps give you the most chances in a short time."
+    }
+   ],
+   "tips": [
+    "Put the centre of the screen on the enemy first, then aim and fire in one movement.",
+    "Build for fast aiming: short barrel, tactical stock and a laser for aiming.",
+    "If the shot misses, lower the rifle and start again. Do not stay in the scope."
+   ],
+   "standing": "two-sources",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://metaradar.gg/modernwarfare4/camos/oris-8-6",
+     "date": "2026-12-23"
+    }
+   ],
+   "values": {
+    "counts": {
+     "standing": "one-source",
+     "note": "How much time you have between aiming and firing has not been published.",
+     "sources": [
+      {
+       "url": "https://metaradar.gg/modernwarfare4/camos/oris-8-6",
+       "date": "2026-12-23"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "focused",
+   "name": "Focused",
+   "counts": [
+    "Kills while you aim and use Focus, which steadies the weapon like holding your breath."
+   ],
+   "not": [],
+   "modes": [
+    {
+     "mode": "domination",
+     "text": "Enemies stand still on the flags, so there is time to steady the rifle."
+    },
+    {
+     "mode": "frontline",
+     "text": "Enemies always start from their own base. Watch one long lane that leads there."
+    },
+    {
+     "mode": "combat-outpost",
+     "text": "Long distances and quiet corners, good for a marksman rifle."
+    }
+   ],
+   "tips": [
+    "Focus is on the sprint button: Shift on PC, a left stick click on most controllers.",
+    "Start Focus before the enemy appears, not after.",
+    "If kills do not count, look in the settings which button Focus is on."
+   ],
+   "standing": "two-sources",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://metaradar.gg/modernwarfare4/camos/mosin-nagant",
+     "date": "2026-12-23"
+    }
+   ],
+   "values": {
+    "counts": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://metaradar.gg/modernwarfare4/camos/mosin-nagant",
+       "date": "2026-12-23"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "akimbo",
+   "name": "Akimbo",
+   "counts": [
+    "Kills with the SANG 9mm while the Akimbo grip is on it."
+   ],
+   "not": [
+    "Kills with other double weapons. The task belongs to the SANG 9mm."
+   ],
+   "modes": [
+    {
+     "mode": "hardpoint",
+     "text": "In the hill everybody is close, just right for two pistols."
+    },
+    {
+     "mode": "kill-confirmed",
+     "text": "Wait next to a tag. Whoever fetches it comes right up to you."
+    },
+    {
+     "mode": "any",
+     "text": "In Hardcore one bullet mostly kills, so the wide spread hardly matters."
+    }
+   ],
+   "tips": [
+    "Akimbo is a rear grip. The Attachments page of the SANG 9mm shows when it opens.",
+    "Go close before you fire. Two pistols are not accurate.",
+    "Finish this before you prestige the pistol. Prestige locks Akimbo again."
+   ],
+   "equip": "Akimbo",
+   "standing": "official",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
+     "date": "2026-10-19"
+    }
+   ]
   },
   {
    "id": "ledge",
    "name": "Hanging on a ledge",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
+   "counts": [
+    "Kills of players while you hang from a ledge."
+   ],
+   "not": [
+    "Kills from ladders and pipes, according to players."
+   ],
+   "modes": [
+    {
+     "mode": "hardpoint",
+     "text": "Look for an edge with a view of the hill. Few players expect a shot from there."
+    },
+    {
+     "mode": "domination",
+     "text": "Hang near a flag. Whoever takes it stands still for you."
+    },
+    {
+     "mode": "any",
+     "text": "Small maps with containers, such as Shipment, have edges everywhere."
+    }
+   ],
+   "tips": [
+    "Jump without sprinting and let go of the stick as soon as you grab the edge.",
+    "Turn off Mantle Assist and Automatic Airborne Mantle, so you climb up less often.",
+    "Aim while you hang. You can then lean out and turn all the way round."
+   ],
+   "standing": "two-sources",
+   "checked": "2026-12-23",
    "sources": [
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
+     "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+     "date": "2026-12-08"
     }
-   ]
+   ],
+   "values": {
+    "not": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://tposegaming.com/mw4-ledge-hang/",
+       "date": "2026-10-26"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "direct-hit",
    "name": "Direct hit",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
+   "counts": [
+    "The missile or grenade itself hits the player and kills."
+   ],
+   "not": [
+    "Kills by the blast after a hit on the ground next to the enemy."
+   ],
+   "modes": [
+    {
+     "mode": "domination",
+     "text": "A player who takes a flag stands still. That makes a direct hit much easier."
+    },
+    {
+     "mode": "hardpoint",
+     "text": "Enemies crowd into a small hill, so a shot into the group finds somebody."
+    },
+    {
+     "mode": "grind",
+     "text": "Enemies wait in groups at the two banks."
+    }
+   ],
+   "tips": [
+    "Do not fire the PILA or the RPG-8 from very close. The missile first has to fly a few metres before it is armed.",
+    "Aim at the body, and a little ahead of running enemies.",
+    "The PM-40 Anvil holds three shells. Use the first to find the range, then correct."
+   ],
+   "standing": "two-sources",
+   "checked": "2026-12-23",
    "sources": [
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
+     "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+     "date": "2026-12-08"
+    },
+    {
+     "url": "https://metaradar.gg/modernwarfare4/camos/pila",
+     "date": "2026-12-23"
     }
-   ]
+   ],
+   "values": {
+    "counts": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://metaradar.gg/modernwarfare4/camos/pila",
+       "date": "2026-12-23"
+      }
+     ]
+    },
+    "not": {
+     "standing": "one-source",
+     "sources": [
+      {
+       "url": "https://metaradar.gg/modernwarfare4/camos/pila",
+       "date": "2026-12-23"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "destroy",
    "name": "Killstreaks and vehicles",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
+   "counts": [
+    "Enemy killstreaks and enemy vehicles, mixed as you like."
+   ],
+   "not": [
+    "Vehicles of your own team. They counted by mistake until 2 November."
+   ],
+   "modes": [
+    {
+     "mode": "combat-outpost",
+     "text": "JLTVs, IFVs and light tanks drive here, and you can refill supplies at your outposts."
+    },
+    {
+     "mode": "drop-zone",
+     "text": "Killstreaks fall from the sky, so the enemy uses many of them."
+    },
+    {
+     "mode": "domination",
+     "text": "Flags fill the streak meter, so the enemy calls UAVs again and again."
+    }
+   ],
+   "tips": [
+    "Carry the launcher as second weapon in every match and shoot down each UAV.",
+    "PILA and JOKR lock on, the RPG-8 does not. Nothing locks on to the Advanced UAV.",
+    "The perk Combat Grid shows enemy killstreaks and vehicles through walls."
+   ],
+   "standing": "two-sources",
+   "checked": "2026-12-23",
    "sources": [
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
+     "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+     "date": "2026-12-08"
     }
-   ]
+   ],
+   "values": {
+    "counts": {
+     "standing": "two-sources",
+     "note": "Not confirmed: Recon Drones, turrets and other field upgrades."
+    },
+    "not": {
+     "standing": "official",
+     "sources": [
+      {
+       "url": "https://www.callofduty.com/patchnotes/2026/10/call-of-duty-modern-warfare-4-launch-patch-notes",
+       "date": "2026-11-02"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "heavy-finisher",
    "name": "Heavy melee finisher",
    "counts": [],
    "not": [],
-   "modes": [],
-   "tips": [],
+   "modes": [
+    {
+     "mode": "hardpoint",
+     "text": "Enemies stand close together in a small space. Come in from the side."
+    },
+    {
+     "mode": "domination",
+     "text": "Whoever takes a flag stands still. Come from behind."
+    },
+    {
+     "mode": "any",
+     "text": "Small maps such as Shipment. The way to the next enemy is short enough for a knife."
+    }
+   ],
+   "tips": [
+    "Hold melee to take the knife in your hand. A short tap is only a quick hit.",
+    "Ghost, Ninja and Cold-Blooded make it easier to get close.",
+    "Do not run straight at enemies across open ground. Use corners and smoke."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
+     "url": "https://www.callofduty.com/guides/modernwarfare4/weapons/knife/s1/zlr-talonhawk",
+     "date": "2026-11-19"
+    },
+    {
+     "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
+     "date": "2026-12-03"
     }
-   ]
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Activision only writes that the kill needs the Heavy Melee Finisher. Nobody has confirmed how to do it on purpose."
+    }
+   }
   },
   {
    "id": "rapid",
    "name": "Rapid kills",
-   "counts": [],
+   "counts": [
+    "Two kills with no more than 5 seconds in between."
+   ],
    "not": [],
-   "modes": [],
-   "tips": [],
+   "modes": [
+    {
+     "mode": "hardpoint",
+     "text": "The hill always holds several enemies, so the second target is close."
+    },
+    {
+     "mode": "domination",
+     "text": "Wait until they capture the middle flag together, then go in."
+    },
+    {
+     "mode": "combat-outpost",
+     "text": "For snipers: groups stand at the outposts and around the vehicles."
+    }
+   ],
+   "tips": [
+    "Take your time to aim. Even the slow Astaroth .57 fires again after about two seconds.",
+    "With a knife come from the side while two enemies are busy with your team.",
+    "Wait until you see two enemies before you fire at the first."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
+     "url": "https://www.callofduty.com/guides/modernwarfare4/weapons/knife/s1/zlr-talonhawk",
+     "date": "2026-11-19"
     }
-   ]
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Not confirmed: whether three kills within 5 seconds count twice."
+    }
+   }
   },
   {
    "id": "stationary",
    "name": "Standing still",
-   "counts": [],
+   "counts": [
+    "Kills of players while you do not move."
+   ],
    "not": [],
-   "modes": [],
-   "tips": [],
+   "modes": [
+    {
+     "mode": "hardpoint",
+     "text": "Stand in a corner of the hill and watch the door. Enemies come to you."
+    },
+    {
+     "mode": "domination",
+     "text": "Stand next to your own flag. Somebody will come to take it."
+    },
+    {
+     "mode": "grind",
+     "text": "There are only two banks. Wait right beside one."
+    }
+   ],
+   "tips": [
+    "Let go of the stick before you shoot. One small step can be too much.",
+    "Mount the weapon on a corner or a low wall. That keeps you on the spot.",
+    "The field upgrade Razor Wire Trap stops enemies right in front of you."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
+     "url": "https://www.callofduty.com/guides/modernwarfare4/weapons/shotgun/s1/jak-12",
+     "date": "2026-11-19"
     }
-   ]
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Not confirmed: whether you may turn, crouch, lie or mount meanwhile."
+    }
+   }
   },
   {
    "id": "sliding",
    "name": "Sliding",
-   "counts": [],
+   "counts": [
+    "Kills of players while the slide is going on."
+   ],
    "not": [],
-   "modes": [],
-   "tips": [],
+   "modes": [
+    {
+     "mode": "hardpoint",
+     "text": "Slide into the hill. Enemies there are close enough for a shotgun."
+    },
+    {
+     "mode": "kill-confirmed",
+     "text": "Slide to the tags. Enemies come for them as well."
+    },
+    {
+     "mode": "any",
+     "text": "Choose a small map with many corners, so each slide ends close to somebody."
+    }
+   ],
+   "tips": [
+    "Sprint first, then press crouch. Fire as soon as the slide starts.",
+    "Pressing crouch twice gives a longer slide on your back. Check with one kill if it counts.",
+    "Slide through doors and around corners, not across open ground."
+   ],
    "standing": "official",
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "sources": [
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
+     "url": "https://www.callofduty.com/guides/modernwarfare4/weapons/shotgun/s1/jak-12",
+     "date": "2026-11-19"
     }
-   ]
+   ],
+   "values": {
+    "counts": {
+     "standing": "official",
+     "note": "Not confirmed: the long slide on your back."
+    }
+   }
   },
   {
    "id": "grenade-launcher",
    "name": "Grenade launcher",
-   "counts": [],
-   "not": [],
-   "modes": [],
-   "tips": [],
-   "standing": "official",
-   "checked": "2026-12-22",
-   "sources": [
+   "counts": [
+    "Kills with the grenades of the Miri 40mm."
+   ],
+   "not": [
+    "Kills with the rifle that carries it.",
+    "Kills with other launchers, such as the PM-40 Anvil."
+   ],
+   "modes": [
     {
-     "url": "https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-ready-for-launch-progression-prestige",
-     "date": "2026-10-19"
+     "mode": "hardpoint",
+     "text": "A grenade into the hill nearly always finds somebody."
+    },
+    {
+     "mode": "domination",
+     "text": "Fire at the flag while they capture it. Nobody there moves much."
+    },
+    {
+     "mode": "grind",
+     "text": "Enemies gather at the two banks, so one grenade can hit several."
     }
    ],
-   "equip": "Miri 40mm"
+   "tips": [
+    "Shoot with the rifle first, then the splash of the grenade is enough.",
+    "On the Axion leave off the Apex attachment Reaver. It blocks the slot of the Miri.",
+    "Once it is unlocked on one rifle, the Miri fits every rifle that can carry it."
+   ],
+   "equip": "Miri 40mm",
+   "standing": "two-sources",
+   "checked": "2026-12-23",
+   "sources": [
+    {
+     "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
+     "date": "2026-12-03"
+    },
+    {
+     "url": "https://docs.google.com/spreadsheets/d/1bTeaSbvtP4tEiKPoqLKznznqnu3AzlhVouOJh1gM53w/edit",
+     "date": "2026-12-08"
+    }
+   ],
+   "values": {
+    "not": {
+     "standing": "two-sources",
+     "sources": [
+      {
+       "url": "https://metaradar.gg/modernwarfare4/camos/oden",
+       "date": "2026-12-23"
+      },
+      {
+       "url": "https://gamerant.com/call-of-duty-cod-modern-warfare-4-mw4-all-mastery-camo-challenges-checklist/",
+       "date": "2026-12-03"
+      }
+     ]
+    }
+   }
   }
  ]
 }

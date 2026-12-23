@@ -20,6 +20,7 @@ LINKED = {
     "github.com", "codmunity.gg", "codcentral.net", "gamerant.com", "www.gamerfuzion.com", "mw4.gg", "gamesatlas.com", "www.gamesatlas.com", "ggranked.com", "www.breakingpoint.gg", "breakingpoint.gg",
     "docs.google.com", "rankkd.com", "www.rankkd.com", "hub.eeht.ch", "conquestcapped.com", "www.conquestcapped.com", "www.pcgamesn.com", "www.dexerto.com", "game8.co", "callofduty.fandom.com",
     "wzstats.gg", "wzhub.gg", "senseos.gg", "metaradar.gg", "codexhq.gg", "bestloadout.com", "www.2ndshift.gg", "happygamer.com", "www.theclick.gg", "twistedvoxel.com",
+    "www.gamer.org", "gamingpromax.com", "tposegaming.com", "bestmw4.com", "mw4tools.com", "mw4.mgn.gg",
     "gaminghq.eu", "patchbot.io", "www.gamesradar.com", "dotesports.com", "www.charlieintel.com", "insider-gaming.com", "news.xbox.com", "truegamedata.com",
 }
 
@@ -56,7 +57,7 @@ SCHEMA = {
     "Type": "id:str name:str slot:str text:str change:Stats? traits:str*?",
     "Types": FACT + "measuredOn:str types:Type*",
     "Moment": "date:str? time:str? zone:str? standing:str note:str?",
-    "Event": FACT + "id:str name:str start:Moment? end:Moment text:str task:Task? counts:str? rewards:str* repeats:str?",
+    "Event": FACT + "id:str name:str start:Moment? end:Moment text:str task:Task? counts:str? rewards:str* repeats:str? every:int?",
     "Events": "events:Event*",
     "Playlist": "name:str text:str? maps:str* good:str*",
     "Playlists": "checked:str standing:str sources:Source* playlists:Playlist*",

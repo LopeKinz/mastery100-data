@@ -100,6 +100,7 @@
     "Squad Work (Hyeon Burst blueprint) for all nine rewards"
    ],
    "repeats": "Every Friday of Season 1",
+   "every": 7,
    "standing": "official",
    "checked": "2026-12-22",
    "sources": [

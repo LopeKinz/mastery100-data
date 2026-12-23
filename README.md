@@ -14,7 +14,7 @@ All three can be edited on GitHub, also on an iPhone: open the file, tap the pen
 { "name": "Shransit", "maps": ["shipment", "shoot-house", "transit-213"], "good": ["any"] }
 ```
 
-**`data/events.json`**: what ends when. A countdown only appears if `date`, `time` and `zone` are there and `standing` is `official` or `in-game`. If only the day is known, leave `time` out.
+**`data/events.json`**: what ends when. A countdown only appears if `date`, `time` and `zone` are there and `standing` is `official` or `in-game`. If only the day is known, leave `time` out. For an event that comes back, `every` says after how many days; the app then moves on to the next turn by itself for two weeks.
 
 ```json
 "end": { "date": "2027-01-05", "time": "09:00", "zone": "America/Los_Angeles", "standing": "in-game" }
